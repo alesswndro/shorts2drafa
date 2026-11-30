@@ -40,5 +40,5 @@ Comenta aí: A ou B.
 ## Decisões
 - Placar: "A maioria escolheu A" (usuário não informou se foi apertado).
 - Perdão vira lealdade: Biel chega primeiro, vende o dobro, devolve aos poucos.
-- Plano de temporada: **fechar no EP12** (recomendação; usuário ainda não confirmou):
+- Plano de temporada: **fechar no EP12** (confirmado pelo usuário):
   EP10 crise do freezer · EP11 encomenda grande / virada · EP12 final (paga o aluguel e sobra bem mais).

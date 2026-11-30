@@ -54,3 +54,6 @@
 - Dia 11 · guardado **R$ 336** (376 − 40: Rafa cobriu os R$ 40 do Biel pra Dona Graça) · despejo 20 dias · meta R$ 78.
 - Sociedade: Dona Graça faz (custo R$ 0,50), Rafa vende; preço R$ 2; lucro R$ 1,50 dividido meio a meio; meninos ganham R$ 0,30/un.
 - Capacidade: ~200/dia. Último "aaah": EP08 (próximo sugerido: EP11/12).
+
+## Temporada
+- **Temporada 1 termina no EP12** (confirmado). EP11: virada + oportunidade; EP12: aluguel pago e sobra bem mais + voto pra temporada 2.

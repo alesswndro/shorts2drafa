@@ -27,7 +27,7 @@ Saltos de tempo resolvem os dias (chip "DIA 6 → DIA 12"). Voto A/B no final de
 - EP09 — Encomenda grande / quase lá: corrida contra o prazo do aluguel.
 - EP10 — Final de temporada: paga o aluguel antes do prazo e sobra bem mais. Voto pra temporada 2 (ex.: carrinho próprio vs ponto fixo).
 
-## Replanejado (2026-11-30) — fechar no EP12 (recomendação; aguardando confirmação do usuário)
+## Replanejado (2026-11-30) — fechar no EP12 (CONFIRMADO pelo usuário)
 - EP09 (feito): sociedade, time de 3 revendedores, Biel e os R$ 40.
 - EP10: perdão → lealdade; salto de 5 dias até R$ 1.036; crise: freezer da Dona Graça queima.
 - EP11: virada (freezer novo ou gelo com sal) + encomenda grande / oportunidade.
