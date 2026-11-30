@@ -59,6 +59,7 @@ Processo de produção: skill `.claude/skills/rafa-shorts`. Estado atual: `serie
 | 7 "Gelo com sal" | 7→8 | R$ 218 (−40 +110) | 23 (meta R$ 69, batida) | Gelo com sal na caixa do Bené; vende 55 na saída do colégio; a senhora: "esse ponto aqui é meu". Voto: A) outro ponto, longe da escola / B) fica e vende a R$ 1,50 |
 | 8 "Guerra de preço" | 9→10 | R$ 244 (282 no dia 9) | 21 (meta R$ 73) | R$ 1,50: vende 80 e ganha R$ 64; a senhora baixa pra R$ 1 (custo dela R$ 0,50); proposta: "eu tenho freezer e faço barato, tu tem perna e tem freguês". Voto: A) sócio dela, divide o lucro / B) recusa, segue na guerra de preço |
 | 9 "A sociedade" | 11 | R$ 336 (376 − 40) | 20 (meta R$ 78) | Sócio da Dona Graça; Kauã, Duda e Biel revendem (R$ 0,30/un); 200 vendidos, R$ 132 pro Rafa; Biel volta sem R$ 40 (remédio da irmã). Voto: A) perdoa, paga aos poucos / B) tira o Biel do time |
+| 10 "O freezer queimou" (capa: R$ 1.036 · QUASE LÁ... · ATÉ MEIA-NOITE) | 12→16 | R$ 1.036 | 15 (meta R$ 51) | Biel leal; 5 dias a R$ 132; freezer da Dona Graça queima à meia-noite. Voto: A) R$ 600 num freezer novo / B) volta pro gelo com sal |
 
 ## Roteiros
 ### EP01 (do flow ElevenLabs)
@@ -275,3 +276,27 @@ B: ou tira o Biel do time... pra não perder mais?
 Comenta aí: A ou B.
 ```
 A senhora agora tem nome: **Dona Graça**. Biel tem uma irmã (estava com febre).
+
+### EP10 (final — take `_1`, 80,4 s de voz, vídeo ≈ 83,4 s)
+```
+[excited] R$ 1.036. Pela primeira vez, a conta tava fechando.
+[warmly] A maioria escolheu A: o Rafa perdoou o Biel.
+Se você chegou agora: o Rafa tem 19 dias pra juntar R$ 1.800... ou a família perde a casa.
+"Tu paga aos poucos, Biel. E cuida da tua irmã."
+[softly] O Biel não respondeu. Só apertou a mão dele.
+[excited] No outro dia, ele chegou antes de todo mundo. 5 da manhã.
+Vendeu o dobro... e ainda devolveu R$ 8.
+E foi assim a semana inteira.
+[dramatically] Cinco dias. 200 geladinhos por dia. R$ 132 por dia.
+O caderno do Rafa nunca tinha visto tanto número verde.
+[warmly] Dia 16: R$ 1.036 guardados. Faltavam 764... e ainda tinha 15 dias.
+Pela primeira vez, a mãe dormiu tranquila.
+[nervous] Até o telefone tocar. Meia-noite.
+Era a Dona Graça. Chorando.
+"Rafa... o freezer queimou."
+[sighs] 200 geladinhos derretendo. E amanhã, nenhum pra vender.
+[curious] E agora, você decide:
+A: o Rafa tira R$ 600 do que juntou... e compra um freezer novo.
+B: ou volta pro gelo com sal... e vende bem menos?
+Comenta aí: A ou B.
+```

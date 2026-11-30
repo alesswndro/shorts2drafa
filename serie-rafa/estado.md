@@ -1,7 +1,7 @@
 # Estado atual da série
 
 **Último episódio publicado:** EP04 — "6 entregas antes da escola"
-**Publicado:** EP05 · **Publicado:** EP08 · **Pronto pra publicar:** EP09 "A sociedade" (`remotion/out/rafa-ep09.mp4`, ≈ 87 s) — "R$ 215 de atraso": roteiro v7, voz do usuário (take sem sufixo, 87,3 s), vídeo ≈ 90 s, vídeo em `remotion/` → `remotion/out/rafa-ep05.mp4` (não versionado)
+**Publicado:** EP05 · **Publicado:** EP09 · **Pronto pra publicar:** EP10 "O freezer queimou" (`remotion/out/rafa-ep10.mp4`, ≈ 83 s) — "R$ 215 de atraso": roteiro v7, voz do usuário (take sem sufixo, 87,3 s), vídeo ≈ 90 s, vídeo em `remotion/` → `remotion/out/rafa-ep05.mp4` (não versionado)
 
 ## Números (fim do EP04)
 - Dia: 5 de 30 (novembro)
@@ -57,3 +57,8 @@
 
 ## Temporada
 - **Temporada 1 termina no EP12** (confirmado). EP11: virada + oportunidade; EP12: aluguel pago e sobra bem mais + voto pra temporada 2.
+
+## Números (fim do EP10)
+- Dia 16 · guardado **R$ 1.036** · despejo 15 dias · meta R$ 51 (amarela, folgada).
+- Crise: freezer da Dona Graça queimou; produção zero no dia 17. Voto EP10 pendente (A: R$ 600 freezer novo → R$ 436 / B: gelo com sal).
+- HUD formata milhar (R$ 1.036,00) e reduz a fonte do valor quando passa de 10 caracteres.

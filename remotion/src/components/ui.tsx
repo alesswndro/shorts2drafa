@@ -30,7 +30,7 @@ const HudCard: React.FC<{x: number; w: number; icon: 'clock' | 'money' | 'house'
       <HudIcon kind={icon} />
     </div>
     <div style={{position: 'absolute', left: 124, top: 27, fontFamily: FONT, fontWeight: 500, fontSize: 27.5, lineHeight: 1, color: HUD.label, whiteSpace: 'nowrap'}}>{label}</div>
-    <div style={{position: 'absolute', left: 122, top: 61, fontFamily: FONT, fontWeight: 700, fontSize: 45, lineHeight: 1, color: valueColor, whiteSpace: 'nowrap'}}>{value}</div>
+    <div style={{position: 'absolute', left: 122, top: value.length > 10 ? 64 : 61, fontFamily: FONT, fontWeight: 700, fontSize: value.length > 10 ? 40 : 45, lineHeight: 1, color: valueColor, whiteSpace: 'nowrap'}}>{value}</div>
   </div>
 );
 
@@ -57,7 +57,7 @@ export const Hud: React.FC<{s: HudState; enterAt: number}> = ({s, enterAt}) => {
   return (
     <AbsoluteFill style={{pointerEvents: 'none'}}>
       <HudCard x={32} w={296} icon="clock" iconBg={HUD.teal} label="BELÉM" value={`DIA ${s.dia}`} s={pop(f, enterAt, 14)} />
-      <HudCard x={338} w={344} icon="money" iconBg={HUD.green} label="GUARDADO" value={`R$ ${s.guardado},00`} valueColor={HUD.green} s={pop(f, enterAt + 4, 14)} dx={sx} />
+      <HudCard x={338} w={344} icon="money" iconBg={HUD.green} label="GUARDADO" value={`R$ ${String(s.guardado).replace(/\B(?=(\d{3})+(?!\d))/g, '.')},00`} valueColor={HUD.green} s={pop(f, enterAt + 4, 14)} dx={sx} />
       <HudCard x={692} w={356} icon="house" iconBg={blink ? HUD.red : HUD.purple} label="DESPEJO" value={`${s.despejo} DIAS`} valueColor={blink ? HUD.red : HUD.ink} s={pop(f, enterAt + 8, 14)} />
       {!s.hideMeta && (
         <div style={{position: 'absolute', left: 304, top: 324, transform: `scale(${m})`}}>

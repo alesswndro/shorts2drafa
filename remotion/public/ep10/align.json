@@ -1,0 +1,1567 @@
+{
+ "duration": 80.352625,
+ "segments": [
+  [
+   0.0,
+   4.75147
+  ],
+  [
+   5.26204,
+   6.80508
+  ],
+  [
+   7.10626,
+   8.87698
+  ],
+  [
+   9.33104,
+   10.4218
+  ],
+  [
+   10.7009,
+   14.7751
+  ],
+  [
+   15.0768,
+   16.7989
+  ],
+  [
+   17.198,
+   18.5882
+  ],
+  [
+   18.8647,
+   19.9279
+  ],
+  [
+   20.3975,
+   21.6779
+  ],
+  [
+   22.0687,
+   23.3546
+  ],
+  [
+   23.746,
+   27.4105
+  ],
+  [
+   27.7075,
+   30.7648
+  ],
+  [
+   31.0314,
+   36.1157
+  ],
+  [
+   36.3326,
+   38.7117
+  ],
+  [
+   39.0206,
+   42.5642
+  ],
+  [
+   42.8587,
+   44.0926
+  ],
+  [
+   44.3051,
+   46.7673
+  ],
+  [
+   46.996,
+   49.2791
+  ],
+  [
+   49.5002,
+   51.2991
+  ],
+  [
+   51.5647,
+   54.3517
+  ],
+  [
+   54.682,
+   56.1862
+  ],
+  [
+   56.4702,
+   57.1915
+  ],
+  [
+   57.5821,
+   58.4738
+  ],
+  [
+   58.7766,
+   59.3961
+  ],
+  [
+   59.7029,
+   60.3561
+  ],
+  [
+   60.6668,
+   61.9293
+  ],
+  [
+   62.3032,
+   65.0422
+  ],
+  [
+   65.3444,
+   65.9324
+  ],
+  [
+   66.1609,
+   67.2762
+  ],
+  [
+   67.648,
+   69.3314
+  ],
+  [
+   69.6481,
+   69.8679
+  ],
+  [
+   70.1396,
+   74.1979
+  ],
+  [
+   74.4562,
+   74.7904
+  ],
+  [
+   75.0508,
+   78.286
+  ],
+  [
+   78.5232,
+   79.0988
+  ],
+  [
+   79.3625,
+   80.1437
+  ]
+ ],
+ "words": [
+  {
+   "w": "R$",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "w": "1.036.",
+   "line": 0,
+   "quote": false,
+   "s": 8,
+   "start": 0.42,
+   "end": 1.81
+  },
+  {
+   "w": "Pela",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.81,
+   "end": 2.23
+  },
+  {
+   "w": "primeira",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 2.23,
+   "end": 2.812
+  },
+  {
+   "w": "vez,",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 2.812,
+   "end": 3.071
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 3.071,
+   "end": 3.329
+  },
+  {
+   "w": "conta",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.329,
+   "end": 3.749
+  },
+  {
+   "w": "tava",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.749,
+   "end": 4.17
+  },
+  {
+   "w": "fechando.",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 4.17,
+   "end": 4.751
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 5.262,
+   "end": 5.525
+  },
+  {
+   "w": "maioria",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 5.525,
+   "end": 5.951
+  },
+  {
+   "w": "escolheu",
+   "line": 1,
+   "quote": false,
+   "s": 3,
+   "start": 5.951,
+   "end": 6.542
+  },
+  {
+   "w": "A:",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 6.542,
+   "end": 6.805
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 7.106,
+   "end": 7.39
+  },
+  {
+   "w": "Rafa",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 7.39,
+   "end": 7.85
+  },
+  {
+   "w": "perdoou",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 7.85,
+   "end": 8.31
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 8.31,
+   "end": 8.594
+  },
+  {
+   "w": "Biel.",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 8.594,
+   "end": 8.877
+  },
+  {
+   "w": "Se",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 9.331,
+   "end": 9.499
+  },
+  {
+   "w": "você",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 9.499,
+   "end": 9.772
+  },
+  {
+   "w": "chegou",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 9.772,
+   "end": 10.044
+  },
+  {
+   "w": "agora:",
+   "line": 2,
+   "quote": false,
+   "s": 3,
+   "start": 10.044,
+   "end": 10.422
+  },
+  {
+   "w": "o",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 10.701,
+   "end": 10.979
+  },
+  {
+   "w": "Rafa",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 10.979,
+   "end": 11.432
+  },
+  {
+   "w": "tem",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 11.432,
+   "end": 11.711
+  },
+  {
+   "w": "19",
+   "line": 2,
+   "quote": false,
+   "s": 4,
+   "start": 11.711,
+   "end": 12.512
+  },
+  {
+   "w": "dias",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 12.512,
+   "end": 12.79
+  },
+  {
+   "w": "pra",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 12.79,
+   "end": 13.069
+  },
+  {
+   "w": "juntar",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.069,
+   "end": 13.522
+  },
+  {
+   "w": "R$",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.522,
+   "end": 13.974
+  },
+  {
+   "w": "1.800...",
+   "line": 2,
+   "quote": false,
+   "s": 4,
+   "start": 13.974,
+   "end": 14.775
+  },
+  {
+   "w": "ou",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 15.077,
+   "end": 15.279
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 15.279,
+   "end": 15.482
+  },
+  {
+   "w": "família",
+   "line": 2,
+   "quote": false,
+   "s": 3,
+   "start": 15.482,
+   "end": 15.938
+  },
+  {
+   "w": "perde",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 15.938,
+   "end": 16.267
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 16.267,
+   "end": 16.47
+  },
+  {
+   "w": "casa.",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 16.47,
+   "end": 16.799
+  },
+  {
+   "w": "\"Tu",
+   "line": 3,
+   "quote": true,
+   "s": 1,
+   "start": 17.198,
+   "end": 17.42
+  },
+  {
+   "w": "paga",
+   "line": 3,
+   "quote": true,
+   "s": 2,
+   "start": 17.42,
+   "end": 17.782
+  },
+  {
+   "w": "aos",
+   "line": 3,
+   "quote": true,
+   "s": 1,
+   "start": 17.782,
+   "end": 18.004
+  },
+  {
+   "w": "poucos,",
+   "line": 3,
+   "quote": true,
+   "s": 2,
+   "start": 18.004,
+   "end": 18.366
+  },
+  {
+   "w": "Biel.",
+   "line": 3,
+   "quote": true,
+   "s": 1,
+   "start": 18.366,
+   "end": 18.588
+  },
+  {
+   "w": "E",
+   "line": 3,
+   "quote": true,
+   "s": 1,
+   "start": 18.865,
+   "end": 19.035
+  },
+  {
+   "w": "cuida",
+   "line": 3,
+   "quote": true,
+   "s": 2,
+   "start": 19.035,
+   "end": 19.311
+  },
+  {
+   "w": "da",
+   "line": 3,
+   "quote": true,
+   "s": 1,
+   "start": 19.311,
+   "end": 19.481
+  },
+  {
+   "w": "tua",
+   "line": 3,
+   "quote": true,
+   "s": 1,
+   "start": 19.481,
+   "end": 19.651
+  },
+  {
+   "w": "irmã.\"",
+   "line": 3,
+   "quote": true,
+   "s": 2,
+   "start": 19.651,
+   "end": 19.928
+  },
+  {
+   "w": "O",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 20.398,
+   "end": 20.641
+  },
+  {
+   "w": "Biel",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 20.641,
+   "end": 20.885
+  },
+  {
+   "w": "não",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 20.885,
+   "end": 21.129
+  },
+  {
+   "w": "respondeu.",
+   "line": 4,
+   "quote": false,
+   "s": 3,
+   "start": 21.129,
+   "end": 21.678
+  },
+  {
+   "w": "Só",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 22.069,
+   "end": 22.256
+  },
+  {
+   "w": "apertou",
+   "line": 4,
+   "quote": false,
+   "s": 3,
+   "start": 22.256,
+   "end": 22.677
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 22.677,
+   "end": 22.864
+  },
+  {
+   "w": "mão",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 22.864,
+   "end": 23.051
+  },
+  {
+   "w": "dele.",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 23.051,
+   "end": 23.355
+  },
+  {
+   "w": "No",
+   "line": 5,
+   "quote": false,
+   "s": 1,
+   "start": 23.746,
+   "end": 23.962
+  },
+  {
+   "w": "outro",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 23.962,
+   "end": 24.312
+  },
+  {
+   "w": "dia,",
+   "line": 5,
+   "quote": false,
+   "s": 1,
+   "start": 24.312,
+   "end": 24.527
+  },
+  {
+   "w": "ele",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 24.527,
+   "end": 24.878
+  },
+  {
+   "w": "chegou",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 24.878,
+   "end": 25.228
+  },
+  {
+   "w": "antes",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 25.228,
+   "end": 25.578
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "quote": false,
+   "s": 1,
+   "start": 25.578,
+   "end": 25.794
+  },
+  {
+   "w": "todo",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 25.794,
+   "end": 26.144
+  },
+  {
+   "w": "mundo.",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 26.144,
+   "end": 26.494
+  },
+  {
+   "w": "5",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 26.494,
+   "end": 26.845
+  },
+  {
+   "w": "da",
+   "line": 5,
+   "quote": false,
+   "s": 1,
+   "start": 26.845,
+   "end": 27.06
+  },
+  {
+   "w": "manhã.",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 27.06,
+   "end": 27.411
+  },
+  {
+   "w": "Vendeu",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 27.707,
+   "end": 28.109
+  },
+  {
+   "w": "o",
+   "line": 6,
+   "quote": false,
+   "s": 1,
+   "start": 28.109,
+   "end": 28.356
+  },
+  {
+   "w": "dobro...",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 28.356,
+   "end": 28.757
+  },
+  {
+   "w": "e",
+   "line": 6,
+   "quote": false,
+   "s": 1,
+   "start": 28.757,
+   "end": 29.005
+  },
+  {
+   "w": "ainda",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 29.005,
+   "end": 29.406
+  },
+  {
+   "w": "devolveu",
+   "line": 6,
+   "quote": false,
+   "s": 3,
+   "start": 29.406,
+   "end": 29.962
+  },
+  {
+   "w": "R$",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 29.962,
+   "end": 30.363
+  },
+  {
+   "w": "8.",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 30.363,
+   "end": 30.765
+  },
+  {
+   "w": "E",
+   "line": 7,
+   "quote": false,
+   "s": 1,
+   "start": 31.031,
+   "end": 31.276
+  },
+  {
+   "w": "foi",
+   "line": 7,
+   "quote": false,
+   "s": 1,
+   "start": 31.276,
+   "end": 31.521
+  },
+  {
+   "w": "assim",
+   "line": 7,
+   "quote": false,
+   "s": 2,
+   "start": 31.521,
+   "end": 31.92
+  },
+  {
+   "w": "a",
+   "line": 7,
+   "quote": false,
+   "s": 1,
+   "start": 31.92,
+   "end": 32.165
+  },
+  {
+   "w": "semana",
+   "line": 7,
+   "quote": false,
+   "s": 3,
+   "start": 32.165,
+   "end": 32.716
+  },
+  {
+   "w": "inteira.",
+   "line": 7,
+   "quote": false,
+   "s": 3,
+   "start": 32.716,
+   "end": 33.267
+  },
+  {
+   "w": "Cinco",
+   "line": 8,
+   "quote": false,
+   "s": 2,
+   "start": 33.267,
+   "end": 33.665
+  },
+  {
+   "w": "dias.",
+   "line": 8,
+   "quote": false,
+   "s": 1,
+   "start": 33.665,
+   "end": 33.91
+  },
+  {
+   "w": "200",
+   "line": 8,
+   "quote": false,
+   "s": 6,
+   "start": 33.91,
+   "end": 34.921
+  },
+  {
+   "w": "geladinhos",
+   "line": 8,
+   "quote": false,
+   "s": 4,
+   "start": 34.921,
+   "end": 35.626
+  },
+  {
+   "w": "por",
+   "line": 8,
+   "quote": false,
+   "s": 1,
+   "start": 35.626,
+   "end": 35.871
+  },
+  {
+   "w": "dia.",
+   "line": 8,
+   "quote": false,
+   "s": 1,
+   "start": 35.871,
+   "end": 36.116
+  },
+  {
+   "w": "R$",
+   "line": 8,
+   "quote": false,
+   "s": 2,
+   "start": 36.333,
+   "end": 36.831
+  },
+  {
+   "w": "132",
+   "line": 8,
+   "quote": false,
+   "s": 6,
+   "start": 36.831,
+   "end": 38.098
+  },
+  {
+   "w": "por",
+   "line": 8,
+   "quote": false,
+   "s": 1,
+   "start": 38.098,
+   "end": 38.405
+  },
+  {
+   "w": "dia.",
+   "line": 8,
+   "quote": false,
+   "s": 1,
+   "start": 38.405,
+   "end": 38.712
+  },
+  {
+   "w": "O",
+   "line": 9,
+   "quote": false,
+   "s": 1,
+   "start": 39.021,
+   "end": 39.239
+  },
+  {
+   "w": "caderno",
+   "line": 9,
+   "quote": false,
+   "s": 3,
+   "start": 39.239,
+   "end": 39.729
+  },
+  {
+   "w": "do",
+   "line": 9,
+   "quote": false,
+   "s": 1,
+   "start": 39.729,
+   "end": 39.947
+  },
+  {
+   "w": "Rafa",
+   "line": 9,
+   "quote": false,
+   "s": 2,
+   "start": 39.947,
+   "end": 40.302
+  },
+  {
+   "w": "nunca",
+   "line": 9,
+   "quote": false,
+   "s": 2,
+   "start": 40.302,
+   "end": 40.656
+  },
+  {
+   "w": "tinha",
+   "line": 9,
+   "quote": false,
+   "s": 2,
+   "start": 40.656,
+   "end": 41.01
+  },
+  {
+   "w": "visto",
+   "line": 9,
+   "quote": false,
+   "s": 2,
+   "start": 41.01,
+   "end": 41.365
+  },
+  {
+   "w": "tanto",
+   "line": 9,
+   "quote": false,
+   "s": 2,
+   "start": 41.365,
+   "end": 41.719
+  },
+  {
+   "w": "número",
+   "line": 9,
+   "quote": false,
+   "s": 3,
+   "start": 41.719,
+   "end": 42.21
+  },
+  {
+   "w": "verde.",
+   "line": 9,
+   "quote": false,
+   "s": 2,
+   "start": 42.21,
+   "end": 42.564
+  },
+  {
+   "w": "Dia",
+   "line": 10,
+   "quote": false,
+   "s": 1,
+   "start": 42.859,
+   "end": 43.177
+  },
+  {
+   "w": "16:",
+   "line": 10,
+   "quote": false,
+   "s": 4,
+   "start": 43.177,
+   "end": 44.093
+  },
+  {
+   "w": "R$",
+   "line": 10,
+   "quote": false,
+   "s": 2,
+   "start": 44.305,
+   "end": 44.738
+  },
+  {
+   "w": "1.036",
+   "line": 10,
+   "quote": false,
+   "s": 8,
+   "start": 44.738,
+   "end": 46.168
+  },
+  {
+   "w": "guardados.",
+   "line": 10,
+   "quote": false,
+   "s": 3,
+   "start": 46.168,
+   "end": 46.767
+  },
+  {
+   "w": "Faltavam",
+   "line": 10,
+   "quote": false,
+   "s": 3,
+   "start": 46.996,
+   "end": 47.802
+  },
+  {
+   "w": "764...",
+   "line": 10,
+   "quote": false,
+   "s": 6,
+   "start": 47.802,
+   "end": 49.279
+  },
+  {
+   "w": "e",
+   "line": 10,
+   "quote": false,
+   "s": 1,
+   "start": 49.5,
+   "end": 49.722
+  },
+  {
+   "w": "ainda",
+   "line": 10,
+   "quote": false,
+   "s": 2,
+   "start": 49.722,
+   "end": 50.081
+  },
+  {
+   "w": "tinha",
+   "line": 10,
+   "quote": false,
+   "s": 2,
+   "start": 50.081,
+   "end": 50.441
+  },
+  {
+   "w": "15",
+   "line": 10,
+   "quote": false,
+   "s": 4,
+   "start": 50.441,
+   "end": 51.078
+  },
+  {
+   "w": "dias.",
+   "line": 10,
+   "quote": false,
+   "s": 1,
+   "start": 51.078,
+   "end": 51.299
+  },
+  {
+   "w": "Pela",
+   "line": 11,
+   "quote": false,
+   "s": 2,
+   "start": 51.565,
+   "end": 51.986
+  },
+  {
+   "w": "primeira",
+   "line": 11,
+   "quote": false,
+   "s": 3,
+   "start": 51.986,
+   "end": 52.569
+  },
+  {
+   "w": "vez,",
+   "line": 11,
+   "quote": false,
+   "s": 1,
+   "start": 52.569,
+   "end": 52.829
+  },
+  {
+   "w": "a",
+   "line": 11,
+   "quote": false,
+   "s": 1,
+   "start": 52.829,
+   "end": 53.088
+  },
+  {
+   "w": "mãe",
+   "line": 11,
+   "quote": false,
+   "s": 1,
+   "start": 53.088,
+   "end": 53.347
+  },
+  {
+   "w": "dormiu",
+   "line": 11,
+   "quote": false,
+   "s": 2,
+   "start": 53.347,
+   "end": 53.768
+  },
+  {
+   "w": "tranquila.",
+   "line": 11,
+   "quote": false,
+   "s": 3,
+   "start": 53.768,
+   "end": 54.352
+  },
+  {
+   "w": "Até",
+   "line": 12,
+   "quote": false,
+   "s": 2,
+   "start": 54.682,
+   "end": 55.025
+  },
+  {
+   "w": "o",
+   "line": 12,
+   "quote": false,
+   "s": 1,
+   "start": 55.025,
+   "end": 55.236
+  },
+  {
+   "w": "telefone",
+   "line": 12,
+   "quote": false,
+   "s": 4,
+   "start": 55.236,
+   "end": 55.843
+  },
+  {
+   "w": "tocar.",
+   "line": 12,
+   "quote": false,
+   "s": 2,
+   "start": 55.843,
+   "end": 56.186
+  },
+  {
+   "w": "Meia-noite.",
+   "line": 12,
+   "quote": false,
+   "s": 3,
+   "start": 56.47,
+   "end": 57.191
+  },
+  {
+   "w": "Era",
+   "line": 13,
+   "quote": false,
+   "s": 2,
+   "start": 57.582,
+   "end": 57.829
+  },
+  {
+   "w": "a",
+   "line": 13,
+   "quote": false,
+   "s": 1,
+   "start": 57.829,
+   "end": 57.981
+  },
+  {
+   "w": "Dona",
+   "line": 13,
+   "quote": false,
+   "s": 2,
+   "start": 57.981,
+   "end": 58.227
+  },
+  {
+   "w": "Graça.",
+   "line": 13,
+   "quote": false,
+   "s": 2,
+   "start": 58.227,
+   "end": 58.474
+  },
+  {
+   "w": "Chorando.",
+   "line": 13,
+   "quote": false,
+   "s": 3,
+   "start": 58.777,
+   "end": 59.396
+  },
+  {
+   "w": "\"Rafa...",
+   "line": 14,
+   "quote": true,
+   "s": 2,
+   "start": 59.703,
+   "end": 60.356
+  },
+  {
+   "w": "o",
+   "line": 14,
+   "quote": true,
+   "s": 1,
+   "start": 60.667,
+   "end": 60.964
+  },
+  {
+   "w": "freezer",
+   "line": 14,
+   "quote": true,
+   "s": 2,
+   "start": 60.964,
+   "end": 61.447
+  },
+  {
+   "w": "queimou.\"",
+   "line": 14,
+   "quote": true,
+   "s": 2,
+   "start": 61.447,
+   "end": 61.929
+  },
+  {
+   "w": "200",
+   "line": 15,
+   "quote": false,
+   "s": 6,
+   "start": 62.303,
+   "end": 63.447
+  },
+  {
+   "w": "geladinhos",
+   "line": 15,
+   "quote": false,
+   "s": 4,
+   "start": 63.447,
+   "end": 64.245
+  },
+  {
+   "w": "derretendo.",
+   "line": 15,
+   "quote": false,
+   "s": 4,
+   "start": 64.245,
+   "end": 65.042
+  },
+  {
+   "w": "E",
+   "line": 15,
+   "quote": false,
+   "s": 1,
+   "start": 65.344,
+   "end": 65.525
+  },
+  {
+   "w": "amanhã,",
+   "line": 15,
+   "quote": false,
+   "s": 3,
+   "start": 65.525,
+   "end": 65.932
+  },
+  {
+   "w": "nenhum",
+   "line": 15,
+   "quote": false,
+   "s": 2,
+   "start": 66.161,
+   "end": 66.587
+  },
+  {
+   "w": "pra",
+   "line": 15,
+   "quote": false,
+   "s": 1,
+   "start": 66.587,
+   "end": 66.85
+  },
+  {
+   "w": "vender.",
+   "line": 15,
+   "quote": false,
+   "s": 2,
+   "start": 66.85,
+   "end": 67.276
+  },
+  {
+   "w": "E",
+   "line": 16,
+   "quote": false,
+   "s": 1,
+   "start": 67.648,
+   "end": 67.884
+  },
+  {
+   "w": "agora,",
+   "line": 16,
+   "quote": false,
+   "s": 3,
+   "start": 67.884,
+   "end": 68.416
+  },
+  {
+   "w": "você",
+   "line": 16,
+   "quote": false,
+   "s": 2,
+   "start": 68.416,
+   "end": 68.8
+  },
+  {
+   "w": "decide:",
+   "line": 16,
+   "quote": false,
+   "s": 3,
+   "start": 68.8,
+   "end": 69.331
+  },
+  {
+   "w": "A:",
+   "line": 17,
+   "quote": false,
+   "s": 1,
+   "start": 69.648,
+   "end": 69.868
+  },
+  {
+   "w": "o",
+   "line": 17,
+   "quote": false,
+   "s": 1,
+   "start": 70.14,
+   "end": 70.338
+  },
+  {
+   "w": "Rafa",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 70.338,
+   "end": 70.659
+  },
+  {
+   "w": "tira",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 70.659,
+   "end": 70.981
+  },
+  {
+   "w": "R$",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 70.981,
+   "end": 71.303
+  },
+  {
+   "w": "600",
+   "line": 17,
+   "quote": false,
+   "s": 6,
+   "start": 71.303,
+   "end": 72.119
+  },
+  {
+   "w": "do",
+   "line": 17,
+   "quote": false,
+   "s": 1,
+   "start": 72.119,
+   "end": 72.317
+  },
+  {
+   "w": "que",
+   "line": 17,
+   "quote": false,
+   "s": 1,
+   "start": 72.317,
+   "end": 72.515
+  },
+  {
+   "w": "juntou...",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 72.515,
+   "end": 72.837
+  },
+  {
+   "w": "e",
+   "line": 17,
+   "quote": false,
+   "s": 1,
+   "start": 72.837,
+   "end": 73.035
+  },
+  {
+   "w": "compra",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 73.035,
+   "end": 73.357
+  },
+  {
+   "w": "um",
+   "line": 17,
+   "quote": false,
+   "s": 1,
+   "start": 73.357,
+   "end": 73.555
+  },
+  {
+   "w": "freezer",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 73.555,
+   "end": 73.876
+  },
+  {
+   "w": "novo.",
+   "line": 17,
+   "quote": false,
+   "s": 2,
+   "start": 73.876,
+   "end": 74.198
+  },
+  {
+   "w": "B:",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 74.456,
+   "end": 74.79
+  },
+  {
+   "w": "ou",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 75.051,
+   "end": 75.31
+  },
+  {
+   "w": "volta",
+   "line": 18,
+   "quote": false,
+   "s": 2,
+   "start": 75.31,
+   "end": 75.73
+  },
+  {
+   "w": "pro",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 75.73,
+   "end": 75.989
+  },
+  {
+   "w": "gelo",
+   "line": 18,
+   "quote": false,
+   "s": 2,
+   "start": 75.989,
+   "end": 76.41
+  },
+  {
+   "w": "com",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 76.41,
+   "end": 76.668
+  },
+  {
+   "w": "sal...",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 76.668,
+   "end": 76.927
+  },
+  {
+   "w": "e",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 76.927,
+   "end": 77.186
+  },
+  {
+   "w": "vende",
+   "line": 18,
+   "quote": false,
+   "s": 2,
+   "start": 77.186,
+   "end": 77.607
+  },
+  {
+   "w": "bem",
+   "line": 18,
+   "quote": false,
+   "s": 1,
+   "start": 77.607,
+   "end": 77.865
+  },
+  {
+   "w": "menos?",
+   "line": 18,
+   "quote": false,
+   "s": 2,
+   "start": 77.865,
+   "end": 78.286
+  },
+  {
+   "w": "Comenta",
+   "line": 19,
+   "quote": false,
+   "s": 3,
+   "start": 78.523,
+   "end": 78.922
+  },
+  {
+   "w": "aí:",
+   "line": 19,
+   "quote": false,
+   "s": 1,
+   "start": 78.922,
+   "end": 79.099
+  },
+  {
+   "w": "A",
+   "line": 19,
+   "quote": false,
+   "s": 1,
+   "start": 79.362,
+   "end": 79.623
+  },
+  {
+   "w": "ou",
+   "line": 19,
+   "quote": false,
+   "s": 1,
+   "start": 79.623,
+   "end": 79.883
+  },
+  {
+   "w": "B.",
+   "line": 19,
+   "quote": false,
+   "s": 1,
+   "start": 79.883,
+   "end": 80.144
+  }
+ ]
+}
