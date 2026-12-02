@@ -62,3 +62,5 @@
 - Dia 16 · guardado **R$ 1.036** · despejo 15 dias · meta R$ 51 (amarela, folgada).
 - Crise: freezer da Dona Graça queimou; produção zero no dia 17. Voto EP10 pendente (A: R$ 600 freezer novo → R$ 436 / B: gelo com sal).
 - HUD formata milhar (R$ 1.036,00) e reduz a fonte do valor quando passa de 10 caracteres.
+
+- 2026-12-02: engajamento caiu → proposta: **Temporada 1 termina no EP11** (virada "o menino da ponte" viraliza). Aguardando voto do EP10 e OK do usuário.
