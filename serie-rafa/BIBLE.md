@@ -60,6 +60,7 @@ Processo de produção: skill `.claude/skills/rafa-shorts`. Estado atual: `serie
 | 8 "Guerra de preço" | 9→10 | R$ 244 (282 no dia 9) | 21 (meta R$ 73) | R$ 1,50: vende 80 e ganha R$ 64; a senhora baixa pra R$ 1 (custo dela R$ 0,50); proposta: "eu tenho freezer e faço barato, tu tem perna e tem freguês". Voto: A) sócio dela, divide o lucro / B) recusa, segue na guerra de preço |
 | 9 "A sociedade" | 11 | R$ 336 (376 − 40) | 20 (meta R$ 78) | Sócio da Dona Graça; Kauã, Duda e Biel revendem (R$ 0,30/un); 200 vendidos, R$ 132 pro Rafa; Biel volta sem R$ 40 (remédio da irmã). Voto: A) perdoa, paga aos poucos / B) tira o Biel do time |
 | 10 "O freezer queimou" (capa: R$ 1.036 · QUASE LÁ... · ATÉ MEIA-NOITE) | 12→16 | R$ 1.036 | 15 (meta R$ 51) | Biel leal; 5 dias a R$ 132; freezer da Dona Graça queima à meia-noite. Voto: A) R$ 600 num freezer novo / B) volta pro gelo com sal |
+| 11 "O menino da ponte" (FINAL) | 17→21 | R$ 2.536 juntados; paga R$ 1.800 (sobra R$ 736) | PAGO, 10 dias antes | Vídeo da ponte viraliza (3 mi); bairro empresta freezer; 3.000 geladinhos; "Tu salvou a nossa casa, meu filho"; supermercado oferece R$ 30 mil pela marca. Pergunta final: "E se fosse você?" A) vende / B) abre a fábrica. FIM. |
 
 ## Roteiros
 ### EP01 (do flow ElevenLabs)
@@ -300,3 +301,32 @@ A: o Rafa tira R$ 600 do que juntou... e compra um freezer novo.
 B: ou volta pro gelo com sal... e vende bem menos?
 Comenta aí: A ou B.
 ```
+
+### EP11 — FINAL (take sem sufixo, 90,0 s de voz, vídeo ≈ 93 s)
+```
+[excited] 3 milhões de pessoas viram um menino atravessar uma ponte alagada... com uma sacola de insulina.
+[warmly] A maioria escolheu A: o Rafa tirou R$ 600 e comprou um freezer novo.
+Se você chegou agora: o Rafa tem 14 dias pra juntar R$ 1.800... ou a família perde a casa.
+[curious] Lembra da filha do Seu Raimundo? A da gorjeta de R$ 5?
+Ela tinha filmado o Rafa na ponte. Com a bicicleta no ombro.
+E postou: "Esse menino salvou meu pai. Hoje ele vende geladinho pra salvar a casa dele."
+[excited] De manhã: 3 milhões de visualizações.
+E uma fila na porta da Dona Graça que dobrava a esquina.
+Todo mundo queria o geladinho do menino da ponte.
+[dramatically] O bairro inteiro emprestou freezer.
+Quatro dias. Três mil geladinhos.
+[excited] No quinto dia, o Rafa bateu na porta do dono da casa... com R$ 1.800 na mão.
+Dez dias antes do prazo.
+[softly] Na volta, a mãe abriu o caderno. Primeira página: R$ 12.
+Última página: R$ 2.536.
+[warmly] "Tu salvou a nossa casa, meu filho."
+[pause] Aí o telefone tocou de novo.
+Um supermercado queria comprar a marca dele.
+Por R$ 30 mil.
+[curious] E se fosse você?
+A: vendia a marca... e ficava com R$ 30 mil.
+B: ou recusava... e abria a própria fábrica de geladinho?
+Comenta aí: A ou B.
+[warmly] Essa foi a história do Rafa. Obrigado por decidir com a gente.
+```
+**Fim da série.**

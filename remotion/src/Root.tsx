@@ -14,6 +14,8 @@ import {Ep09, EP09_DURATION} from './ep09/Ep09';
 import {CoverEp09} from './ep09/Cover';
 import {Ep10, EP10_DURATION} from './ep10/Ep10';
 import {CoverEp10} from './ep10/Cover';
+import {Ep11, EP11_DURATION} from './ep11/Ep11';
+import {CoverEp11} from './ep11/Cover';
 export const Root: React.FC = () => (
   <>
     <Composition id="EP05" component={Ep05} durationInFrames={EP05_DURATION} fps={30} width={1080} height={1920} />
@@ -34,6 +36,9 @@ export const Root: React.FC = () => (
     <Composition id="EP10" component={Ep10} durationInFrames={EP10_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="EP10-capa-9x16" component={CoverEp10} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="EP10-capa-3x4" component={CoverEp10} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="EP11" component={Ep11} durationInFrames={EP11_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="EP11-capa-9x16" component={CoverEp11} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="EP11-capa-3x4" component={CoverEp11} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="BikeTest" component={BikeTest} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="CastTest" component={CastTest} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>

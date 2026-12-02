@@ -1,7 +1,7 @@
 # Estado atual da série
 
 **Último episódio publicado:** EP04 — "6 entregas antes da escola"
-**Publicado:** EP05 · **Publicado:** EP09 · **Pronto pra publicar:** EP10 "O freezer queimou" (`remotion/out/rafa-ep10.mp4`, ≈ 83 s) — "R$ 215 de atraso": roteiro v7, voz do usuário (take sem sufixo, 87,3 s), vídeo ≈ 90 s, vídeo em `remotion/` → `remotion/out/rafa-ep05.mp4` (não versionado)
+**Publicado:** EP05 · **Publicado:** EP10 · **Pronto pra publicar:** EP11 "O menino da ponte" — FINAL (`remotion/out/rafa-ep11.mp4`, ≈ 93 s) — "R$ 215 de atraso": roteiro v7, voz do usuário (take sem sufixo, 87,3 s), vídeo ≈ 90 s, vídeo em `remotion/` → `remotion/out/rafa-ep05.mp4` (não versionado)
 
 ## Números (fim do EP04)
 - Dia: 5 de 30 (novembro)
