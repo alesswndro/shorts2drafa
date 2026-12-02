@@ -116,7 +116,7 @@ export const TitleCard: React.FC<{parte: number; big: string; bigColor: string; 
 };
 
 // ---------- enquete ----------
-export const Poll: React.FC<{parte: number; a: string; b: string; at: number; aAt: number; bAt: number; voteAt: number; cta?: string}> = ({parte, a, b, at, aAt, bAt, voteAt, cta = 'COMENTA AÍ: A OU B? ↓'}) => {
+export const Poll: React.FC<{parte: number; a: string; b: string; at: number; aAt: number; bAt: number; voteAt: number; cta?: string; title?: string; question?: string}> = ({parte, a, b, at, aAt, bAt, voteAt, cta = 'COMENTA AÍ: A OU B? ↓', title, question = 'O QUE O RAFA DEVE FAZER?'}) => {
   const f = useCurrentFrame();
   const dim = ramp(f, at, at + 10, 0, 0.62);
   const card = (letter: string, text: string, color: string, t: number) => {
@@ -132,8 +132,8 @@ export const Poll: React.FC<{parte: number; a: string; b: string; at: number; aA
     <AbsoluteFill style={{fontFamily: FONT, fontWeight: 700}}>
       <AbsoluteFill style={{background: `rgba(15,12,25,${dim})`}} />
       <AbsoluteFill style={{alignItems: 'center', paddingTop: 300, gap: 40}}>
-        <div style={{background: C.redPill, color: '#fff', border: `7px solid ${C.ink}`, borderRadius: 50, padding: '6px 44px', fontSize: 72, transform: `scale(${pop(f, at + 4, 12) * (1 + 0.03 * Math.sin(f / 6))})`}}>PARTE {parte}: VOCÊ DECIDE</div>
-        <div style={{fontSize: 70, color: '#fff', ...strokeText(16), opacity: ramp(f, at + 8, at + 14)}}>O QUE O RAFA DEVE FAZER?</div>
+        <div style={{background: C.redPill, color: '#fff', border: `7px solid ${C.ink}`, borderRadius: 50, padding: '6px 44px', fontSize: 72, transform: `scale(${pop(f, at + 4, 12) * (1 + 0.03 * Math.sin(f / 6))})`}}>{title ?? `PARTE ${parte}: VOCÊ DECIDE`}</div>
+        <div style={{fontSize: 70, color: '#fff', ...strokeText(16), opacity: ramp(f, at + 8, at + 14)}}>{question}</div>
         <div style={{height: 20}} />
         {card('A', a, C.orange, aAt)}
         {card('B', b, C.teal, bAt)}
