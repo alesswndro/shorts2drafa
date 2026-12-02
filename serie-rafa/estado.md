@@ -21,7 +21,7 @@
 | EP07 | O que o Rafa deve fazer? | Outro ponto, longe da escola (vende menos) | Fica e baixa pra R$ 1,50 (briga com a senhora) | **B** |
 | EP08 | O que o Rafa deve fazer? | Vira sócio da senhora (divide o lucro) | Recusa e segue sozinho na guerra de preço | **A** (acirrado) |
 | EP09 | O que o Rafa deve fazer? | Perdoa, Biel paga aos poucos | Tira o Biel do time | **A** |
-| EP10 | O que o Rafa deve fazer? | R$ 600 num freezer novo | Volta pro gelo com sal (vende menos) | pendente |
+| EP10 | O que o Rafa deve fazer? | R$ 600 num freezer novo | Volta pro gelo com sal (vende menos) | **A** |
 
 ## Fios soltos
 - A mãe "fingiu que não viu" o caderno no EP1 → pagar no EP5.
@@ -64,3 +64,6 @@
 - HUD formata milhar (R$ 1.036,00) e reduz a fonte do valor quando passa de 10 caracteres.
 
 - 2026-12-02: engajamento caiu → proposta: **Temporada 1 termina no EP11** (virada "o menino da ponte" viraliza). Aguardando voto do EP10 e OK do usuário.
+
+## FIM DA SÉRIE
+- 2026-12-02: usuário decidiu **encerrar a série no EP11** e mudar de nicho. EP11 = episódio final (sem temporada 2).

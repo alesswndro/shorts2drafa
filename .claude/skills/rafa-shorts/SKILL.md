@@ -127,3 +127,5 @@ Fonte da verdade (LEIA ANTES de escrever qualquer coisa):
   mas depois do carimbo ficou ruim → v2: no MEIO da palavra "casa" ("...ou a família perde a casa"), Rafa grita
   (`expr="scream"`, `armUp="both"`, "AAAH!") e CORTE SECO pra próxima cena. `sound.py` aceita `samples` de arquivo.
 - 2026-11-27 — Correção do usuário: profundidade — personagens do fundo atrás e menores (ver `references/visual.md`).
+- 2026-12-02 — Série encerrada no EP11 (usuário muda de nicho). Episódio final: voto vira "E se fosse você?" + despedida,
+  pra não prometer continuação. Ferramentas reaproveitáveis em outro nicho: `remotion/` (scene.tsx, align.py, sound.py).
