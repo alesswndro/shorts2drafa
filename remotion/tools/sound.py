@@ -133,14 +133,15 @@ for smpdef in cues.get("samples", []):
     if len(smpdef) >= 5:
         a = int(smpdef[3] * SR); smp = smp[a : a + int(smpdef[4] * SR)].copy()
         fd = min(int(0.08 * SR), len(smp) // 4)
-        smp[:fd] *= np.linspace(0, 1, fd); smp[-fd:] *= np.linspace(1, 0, fd)
+        fo = min(int((smpdef[5] if len(smpdef) >= 6 else 0.08) * SR), len(smp) // 2)  # fade out (s)
+        smp[:fd] *= np.linspace(0, 1, fd); smp[-fo:] *= np.linspace(1, 0, fo) ** 1.5
     smp *= ratio * np.abs(voice).max() / max(np.abs(smp).max(), 1e-9)
     i = int(t0 * SR); smp = smp[: max(0, N - i)]
     mix[i : i + len(smp)] += smp
 # ganho global pra média ≈ -19 dB (igual EP01–04) + limitador suave
 mean_db = 20 * np.log10(np.sqrt((mix ** 2).mean()))
 mix *= 10 ** ((cues.get("target_mean_db", -19) - mean_db) / 20)
-lim = 10 ** (-1.5 / 20)
+lim = 10 ** (cues.get("limit_db", -1.5) / 20)
 mix = np.where(np.abs(mix) > lim * 0.8, np.sign(mix) * (lim * 0.8 + (lim * 0.2) * np.tanh((np.abs(mix) - lim * 0.8) / (lim * 0.2))), mix)
 pcm = (np.clip(mix, -1, 1) * 32767).astype(np.int16)
 st = np.repeat(pcm[:, None], 2, axis=1)
