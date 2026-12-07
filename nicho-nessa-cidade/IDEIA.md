@@ -78,9 +78,20 @@
 - **Adesivo do carro**: discreto, fonte diferente do título, **branco**, bem pequeno, sem passar do limite do vidro/carro.
 - **Legenda**: fonte e estilo diferentes dos do Rafa.
 
-## Identidade visual do nicho (proposta Claude, v1)
+## Identidade visual do nicho (v1 aplicada no Jettão p1 — aguardando aprovação do usuário)
 - Fontes: Lilita One (títulos/legenda) + Permanent Marker (detalhes à mão: adesivos, placas). Nada de Oswald.
 - Legenda: branca, contorno preto grosso, sombra sólida colorida deslocada (magenta/ciano), leve inclinação.
 - Personagens/carros com contorno branco de "adesivo" + sombra dura (figurinha recortada).
 - Textura: retícula (halftone) nos fundos + granulado leve global.
 - Fundos de impacto: listras diagonais + retícula (não os raios de sol do Rafa).
+
+### Implementação do estilo (remotion/src/components/estilo2.tsx)
+- `F2` (Lilita One) e `MARKER` (Permanent Marker); paleta `P2` (magenta #FF3D8B, ciano #2EE6E6, amarelo #FFD23F).
+- `makeCaptions2` / `Caption2`: legenda em caixa alta, palavra a palavra, contorno preto 14px, sombra sólida
+  alternando magenta/ciano, inclinação ±2°.
+- `stickerFx()` / `Sticker`: contorno branco 5px + sombra dura (aplicado em todo ator via `At` local).
+  Objetos com sombra semitransparente interna ganham "anel" branco → não usar sombra interna em ator com sticker.
+- `Grain`: retícula 14px + granulado (feTurbulence) por cima de tudo. `PopBG`: listras diagonais + retícula.
+- `NameTag2` (etiqueta com fita), `Big2`, `Poll2` (chamada final).
+- Adesivo do carro: `Sedan sticker="Jettão Bengador"` em Permanent Marker branco, textLength 92 dentro do vidro traseiro.
+- Cenário: loja/padaria com a base em y≈1258 (topo da calçada) — nunca flutuando.

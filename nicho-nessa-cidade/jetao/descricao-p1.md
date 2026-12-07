@@ -1,4 +1,4 @@
-# Jetão Bengador — parte 1 — descrição
+# Jettão Bengador — parte 1 — descrição
 
 ## Principal
 Todo dono de Jetta conhece um Cleiton 😂 Comenta: Stage 3 ou vende o rim? #jetta #jettagli #kitpadaria #humor #fy

@@ -48,7 +48,6 @@ export const Sedan: React.FC<{w?: number; color?: string; lowered?: number; stic
   const dark = '#9E1A20';
   return (
     <svg viewBox="0 0 640 260" width={w} height={(w * 260) / 640} style={{overflow: 'visible', ...style}}>
-      <ellipse cx={320} cy={238} rx={300} ry={14} fill="rgba(0,0,0,0.35)" />
       <SportWheel cx={146} cy={196} r={46} rot={rot} />
       <SportWheel cx={504} cy={196} r={46} rot={rot} />
       <g transform={`translate(0 ${dy})`}>
@@ -74,7 +73,7 @@ export const Sedan: React.FC<{w?: number; color?: string; lowered?: number; stic
         <path d="M30,118 L60,112 L58,124 L30,128 Z" fill="#FF3B3B" stroke={INK} strokeWidth={4} />
         <path d="M60,116 L110,106" stroke="#FF3B3B" strokeWidth={3} />
         {sticker && (
-          <text x={246} y={82} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={20} fill="#F5C431" stroke={INK} strokeWidth={4} paintOrder="stroke">{sticker}</text>
+          <text x={244} y={80} textAnchor="middle" fontFamily="Permanent Marker, cursive" fontSize={12} fill="#FFFFFF" textLength={92} lengthAdjust="spacingAndGlyphs" opacity={0.92}>{sticker}</text>
         )}
         <rect x={548} y={128} width={30} height={12} rx={3} fill="#141319" />
         <text x={563} y={138} textAnchor="middle" fontFamily={FONT} fontWeight={700} fontSize={11} fill="#FF3B3B">GLI</text>
@@ -93,7 +92,6 @@ export const Sedan: React.FC<{w?: number; color?: string; lowered?: number; stic
 /** carro popular comum (hatch bege) */
 export const Hatch: React.FC<{w?: number; color?: string}> = ({w = 420, color = '#D9C9A3'}) => (
   <svg viewBox="0 0 420 220" width={w} height={(w * 220) / 420} style={{overflow: 'visible'}}>
-    <ellipse cx={210} cy={204} rx={190} ry={12} fill="rgba(0,0,0,0.3)" />
     <path d="M30,150 L36,112 Q40,96 70,92 L110,88 Q140,44 190,40 L300,40 Q340,44 360,92 L392,104 Q404,112 400,150 Z" fill={color} {...ink} />
     <path d="M124,88 Q150,54 190,50 L240,50 L240,88 Z M250,50 L298,50 Q326,56 344,88 L250,88 Z" fill="#9FC6E6" {...ink} />
     <Wheel cx={110} cy={160} r={38} rot={0} rim="#AEB4BF" />
@@ -106,7 +104,6 @@ export const SportsCar: React.FC<{w?: number; flip?: boolean; color?: string}> =
   const f = useCurrentFrame();
   return (
     <svg viewBox="0 0 640 230" width={w} height={(w * 230) / 640} style={{overflow: 'visible', transform: flip ? 'scaleX(-1)' : 'none'}}>
-      <ellipse cx={320} cy={212} rx={300} ry={14} fill="rgba(0,0,0,0.35)" />
       <path d="M30,150 Q26,120 70,112 L190,96 Q250,58 330,56 L410,60 Q470,72 560,108 Q620,118 616,150 L610,170 L34,170 Z" fill={color} {...ink} />
       <path d="M232,94 Q270,70 330,68 L400,72 Q440,80 470,100 Z" fill="#2B2F3A" {...ink} />
       <path d="M262,92 L292,74 L310,74 L282,92 Z" fill="rgba(255,255,255,0.45)" />

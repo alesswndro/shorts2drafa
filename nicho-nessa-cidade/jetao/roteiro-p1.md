@@ -1,12 +1,12 @@
-# "Jetão Bengador" — parte 1 (RASCUNHO v2)
+# "Jettão Bengador" — parte 1 (RASCUNHO v2)
 
 Formato: história curta (máx. 3 partes). Comédia, linguagem de quebrada. Palavrão POR EXTENSO no texto da voz (ElevenLabs); asterisco SÓ na legenda do vídeo (porr*).
-Alvo ~55–60 s. Sem logo VW (sedã genérico desenhado; nome "JETÃO BENGADOR" num adesivo zoeiro no vidro).
+Alvo ~55–60 s. Sem logo VW (sedã genérico desenhado; nome "JETTÃO BENGADOR" num adesivo zoeiro no vidro).
 
 ```
-[excited] Esse é o Jetão Bengador. E esse é o Cleiton, o dono dele.
+[excited] Esse é o Jettão Bengador. E esse é o Cleiton, o dono dele.
 Na rua do Cleiton, todo mundo tem carro normal... menos ele.
-[curious] O Jetão é original de fábrica?
+[curious] O Jettão é original de fábrica?
 [matter-of-factly] Claro que não, porra.
 Primeiro veio o Stage 1. O famoso kit padaria.
 Agora ele vai na padaria... em quatro segundos.
@@ -22,7 +22,7 @@ O sinal abriu...
 "Mano, deixei a Ferrari no chinelo. Tava até com vergonha dela."
 [curious] Só que na segunda-feira chegou uma conta no WhatsApp dele:
 o orçamento do Stage 3.
-[dramatically] Dezoito mil reais. E o Jetão ainda tava no boleto.
+[dramatically] Dezoito mil reais. E o Jettão ainda tava no boleto.
 Comenta aí: o Cleiton faz o Stage 3... ou vende o rim?
 ```
 
