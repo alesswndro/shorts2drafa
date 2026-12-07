@@ -37,5 +37,5 @@
 - Linguagem bem coloquial.
 - Cuidados (Claude): sedã genérico desenhado, SEM logo VW (nome só na fala/adesivo zoeiro); não glorificar racha
   real — piada é o dono se achar piloto (ex.: "vence" uma vó de Biz).
-- Pendente: confirmar com o usuário o que é "kit padaria" (entendimento: preparação mínima/barata exibida como monstro).
+- "Kit padaria" (confirmado pelo usuário): turbo/remap Stage 1 ou Stage 2 — a preparação que todo dono de Jetta faz.
 - Ordem sugerida pra testar: 1º Jetão Vingador → depois laje do Wi-Fi ou mãe que sabe tudo.
