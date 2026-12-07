@@ -6,8 +6,11 @@ export type Expr = 'neutral' | 'sad' | 'surprised' | 'happy' | 'worried' | 'seri
 
 export type PersonProps = {
   skin?: string;
-  hat?: 'rafaCap' | 'scarf' | 'cap' | 'straw' | 'none';
+  hat?: 'rafaCap' | 'scarf' | 'cap' | 'straw' | 'flat' | 'curlers' | 'none';
   apron?: string;
+  shades?: boolean;
+  chain?: boolean;
+  wink?: boolean;
   hatColor?: string;
   hair?: 'short' | 'puffs' | 'bun' | 'none';
   hairColor?: string;
@@ -99,6 +102,9 @@ export const Person: React.FC<PersonProps> = ({
   armUp = 'none',
   holdPhone = false,
   apron,
+  shades = false,
+  chain = false,
+  wink = false,
   width = 400,
   style,
 }) => {
@@ -151,6 +157,12 @@ export const Person: React.FC<PersonProps> = ({
       )}
       {/* tronco */}
       <path d="M124,382 Q124,366 142,366 L258,366 Q276,366 276,382 L282,560 L118,560 Z" fill={shirt} {...ink} />
+      {chain && (
+        <g>
+          <path d="M150,372 Q200,450 250,372" fill="none" stroke="#E8B923" strokeWidth={12} strokeLinecap="round" strokeDasharray="6 8" />
+          <circle cx={200} cy={430} r={20} fill="#F5C431" stroke={C.ink} strokeWidth={6} />
+        </g>
+      )}
       {apron && (
         <g>
           <path d="M146,410 L254,410 L268,600 L132,600 Z" fill={apron} stroke={C.ink} strokeWidth={S} strokeLinejoin="round" />
@@ -187,7 +199,16 @@ export const Person: React.FC<PersonProps> = ({
       <ellipse cx={122} cy={312} rx={30} ry={19} fill={C.cheek} opacity={0.85} />
       <ellipse cx={278} cy={312} rx={30} ry={19} fill={C.cheek} opacity={0.85} />
       {eye(150)}
-      {eye(250)}
+      {wink ? <path d="M220,252 Q250,266 280,252" fill="none" stroke={C.ink} strokeWidth={10} strokeLinecap="round" /> : eye(250)}
+      {shades && (
+        <g>
+          <path d="M96,226 L194,226 Q196,286 148,288 Q100,286 96,226 Z" fill="#1E1B28" stroke={C.ink} strokeWidth={8} />
+          <path d="M206,226 L304,226 Q300,286 252,288 Q204,286 206,226 Z" fill="#1E1B28" stroke={C.ink} strokeWidth={8} />
+          <line x1={194} y1={236} x2={206} y2={236} stroke={C.ink} strokeWidth={10} />
+          <path d="M110,236 L150,236 L120,270 Z" fill="rgba(140,220,255,0.55)" />
+          <path d="M220,236 L260,236 L230,270 Z" fill="rgba(140,220,255,0.55)" />
+        </g>
+      )}
       <Brows expr={expr} />
       <path d="M204,280 Q216,296 202,306" fill="none" stroke={C.ink} strokeWidth={7} strokeLinecap="round" />
       <Mouth expr={expr} />
@@ -203,6 +224,18 @@ export const Person: React.FC<PersonProps> = ({
         <g {...ink}>
           <path d="M54,200 Q60,86 200,82 Q340,86 346,200 Q270,168 200,170 Q130,168 54,200 Z" fill={hatColor} />
           <path d="M40,200 Q130,150 220,176 Q130,214 40,214 Z" fill={hatColor} />
+        </g>
+      )}
+      {hat === 'flat' && (
+        <g {...ink}>
+          <path d="M56,204 Q60,84 200,80 Q340,84 344,204 Q270,170 200,172 Q130,170 56,204 Z" fill={hatColor} />
+          <path d="M20,196 L250,182 L246,214 L16,222 Z" fill={hatColor} />
+          <rect x={170} y={110} width={60} height={34} rx={6} fill="#F5C431" stroke={C.ink} strokeWidth={5} />
+        </g>
+      )}
+      {hat === 'curlers' && (
+        <g {...ink}>
+          {[[90, 120], [150, 90], [210, 80], [270, 92], [320, 124]].map(([x, y], i) => <rect key={i} x={x - 26} y={y - 20} width={52} height={40} rx={18} fill={['#F28DB2', '#8FD6C8', '#F5C431'][i % 3]} />)}
         </g>
       )}
       {hat === 'straw' && (
@@ -256,4 +289,13 @@ export const Bike: React.FC<{width?: number; style?: React.CSSProperties}> = ({w
 /** a senhora do geladinho (EP06): chapéu de palha, cabelo branco curto, avental verde-água */
 export const SenhoraGeladinho: React.FC<Partial<PersonProps>> = (p) => (
   <Person skin="#7A4A2C" hair="short" hairColor="#E8E6E0" hat="straw" shirt="#F0A04B" bottom="skirt" bottomColor="#5B4A8A" apron="#8FD6C8" {...p} />
+);
+
+/** Cleiton (dono do Jetão): boné aba reta preto, óculos espelhado, corrente, camiseta de time */
+export const Cleiton: React.FC<Partial<PersonProps>> = (p) => (
+  <Person skin="#8A5634" hat="flat" hatColor="#1E1B28" shirt="#E9E6E0" bottomColor="#2C3E66" shades chain {...p} />
+);
+/** vizinha de bobes */
+export const Vizinha: React.FC<Partial<PersonProps>> = (p) => (
+  <Person skin="#C98A5E" hair="short" hairColor="#5A3A2A" hat="curlers" shirt="#B784D9" bottom="skirt" bottomColor="#E86A9A" {...p} />
 );

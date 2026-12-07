@@ -98,6 +98,9 @@ LIB = {
     "pencil": lambda: lp(noise(.7), .7) * (0.5 + 0.5 * np.sign(np.sin(np.linspace(0, 60, int(.7 * SR))))) * .35,
     "buzz": lambda: (np.sign(np.sin(2 * np.pi * 150 * np.arange(int(.35 * SR)) / SR)) * env(int(.35 * SR), .01, .5)) * .25,
     "crack": lambda: P(*[np.pad(noise(.03) * env(int(.03 * SR), .0005, .008) * 1.6, (int(k * .035 * SR), 0)) for k in range(5)]),
+    "rev": lambda: (lambda n: np.sign(np.sin(2 * np.pi * np.cumsum(np.interp(np.arange(n), [0, n * .4, n], [70, 190, 120])) / SR)) * env(n, .02, .6) * .35)(int(1.1 * SR)),
+    "backfire": lambda: P(*[np.pad(lp(noise(.05), .5) * env(int(.05 * SR), .0005, .012) * 2.2, (int(k * .09 * SR), 0)) for k in range(3)]),
+    "siren": lambda: np.sin(2 * np.pi * np.cumsum(700 + 250 * np.sin(2 * np.pi * 2 * np.arange(int(1.2 * SR)) / SR)) / SR) * env(int(1.2 * SR), .05, 1.5) * .3,
     "sting": lambda: P(*[note(f, 1.6, .01, .7, (1, .3)) for f in (220, 277.2, 329.6, 440)]) * .35,
 }
 for t, kind in cues["sfx"]:

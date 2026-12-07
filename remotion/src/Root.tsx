@@ -2,6 +2,9 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {CastTest} from './CastTest';
 import {BikeTest} from './BikeTest';
+import {JetaoTest} from './JetaoTest';
+import {Jetao1, JETAO1_DURATION} from './jetao1/Jetao1';
+import {CoverJetao1} from './jetao1/Cover';
 import {Ep05, EP05_DURATION} from './ep05/Ep05';
 import {CoverEp05} from './ep05/Cover';
 import {Ep06, EP06_DURATION} from './ep06/Ep06';
@@ -39,6 +42,10 @@ export const Root: React.FC = () => (
     <Composition id="EP11" component={Ep11} durationInFrames={EP11_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="EP11-capa-9x16" component={CoverEp11} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="EP11-capa-3x4" component={CoverEp11} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="JETAO1" component={Jetao1} durationInFrames={JETAO1_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="JETAO1-capa-9x16" component={CoverJetao1} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="JETAO1-capa-3x4" component={CoverJetao1} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="JetaoTest" component={JetaoTest} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BikeTest" component={BikeTest} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="CastTest" component={CastTest} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>

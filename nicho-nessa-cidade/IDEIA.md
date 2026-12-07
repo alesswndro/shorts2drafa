@@ -58,3 +58,14 @@
 - Narrador: **Gabriel** `BECjFqjKpX1jVslC0trK` (eleven_v4) · stability 0.45 · similarity 0.75 (testar 0.40 se ficar sem graça). O usuário gera a voz no ElevenLabs e manda os takes.
 - Segundo personagem: Claude AVISA quando o roteiro precisar de outra voz (ex.: Sergio Funny `RGbeQtiShYRDVCrd9b9w`
   pra velho rabugento), dizendo quais falas são de quem, em blocos separados.
+
+## Jetão Bengador p1 — produzido (2026-12-07)
+- Visual novo (refinado): `remotion/src/components/carros.tsx` — NightStreet (céu degradê, lua com brilho, morro com
+  casinhas e janelas acesas, varal de luzes, poste com halo, vinheta), Sedan estilo **Jetta GLI** sem logo (vermelho,
+  teto preto, rodas pretas c/ pinça vermelha, LED fino, rebaixado entra no para-lama), SportsCar amarelo genérico,
+  Hatch, SpeedBump bravo, TrafficLight, Padaria, Turbo, ZapPhone (WhatsApp), NameTag, Orcamento, Shadow.
+- Personagens novos em Person.tsx: `Cleiton` (aba reta, óculos espelhado, corrente; props shades/chain/wink),
+  `Vizinha` (bobes).
+- Projeto: `remotion/src/jetao1/` · áudio `public/jetao1/` (voz Gabriel s45/sim75, take único).
+- SFX novos em sound.py: `rev` (ronco), `backfire` (estalo), `siren`.
+- Descrição/hashtags: `jetao/descricao-p1.md` (hashtags do nicho, não as do Rafa).
