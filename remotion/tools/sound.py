@@ -126,8 +126,14 @@ if np.abs(sfx).max() > cap: sfx *= cap / np.abs(sfx).max()
 mix = voice + music + sfx
 # efeitos gravados (arquivo): [[t, caminho, pico_relativo_à_voz]] — ex. o "aaah" do EP08
 import os
-for t0, path, ratio in cues.get("samples", []):
+for smpdef in cues.get("samples", []):
+    # [t, caminho, pico_relativo_à_voz] ou [t, caminho, pico, início_no_arquivo, duração]
+    t0, path, ratio = smpdef[:3]
     smp = load(os.path.join(os.path.dirname(cues_path), path) if not os.path.isabs(path) else path)
+    if len(smpdef) >= 5:
+        a = int(smpdef[3] * SR); smp = smp[a : a + int(smpdef[4] * SR)].copy()
+        fd = min(int(0.08 * SR), len(smp) // 4)
+        smp[:fd] *= np.linspace(0, 1, fd); smp[-fd:] *= np.linspace(1, 0, fd)
     smp *= ratio * np.abs(voice).max() / max(np.abs(smp).max(), 1e-9)
     i = int(t0 * SR); smp = smp[: max(0, N - i)]
     mix[i : i + len(smp)] += smp

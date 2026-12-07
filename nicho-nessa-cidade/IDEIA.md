@@ -78,7 +78,7 @@
 - **Adesivo do carro**: discreto, fonte diferente do título, **branco**, bem pequeno, sem passar do limite do vidro/carro.
 - **Legenda**: fonte e estilo diferentes dos do Rafa.
 
-## Identidade visual do nicho (v1 aplicada no Jettão p1 — aguardando aprovação do usuário)
+## Identidade visual do nicho — APROVADA pelo usuário (2026-12-07), padrão do canal
 - Fontes: Lilita One (títulos/legenda) + Permanent Marker (detalhes à mão: adesivos, placas). Nada de Oswald.
 - Legenda: branca, contorno preto grosso, sombra sólida colorida deslocada (magenta/ciano), leve inclinação.
 - Personagens/carros com contorno branco de "adesivo" + sombra dura (figurinha recortada).
@@ -95,3 +95,11 @@
 - `NameTag2` (etiqueta com fita), `Big2`, `Poll2` (chamada final).
 - Adesivo do carro: `Sedan sticker="Jettão Bengador"` em Permanent Marker branco, textLength 92 dentro do vidro traseiro.
 - Cenário: loja/padaria com a base em y≈1258 (topo da calçada) — nunca flutuando.
+
+## Sons reais (usuário, 2026-12-07)
+- O usuário prefere conseguir ele mesmo áudios reais. **Sempre que um som ficaria melhor real do que sintetizado
+  (motor, buzina, sirene, ambiente, voz de multidão...), PEDIR ao usuário** dizendo exatamente quais trechos.
+- `remotion/public/sons/gli-motor.wav` (sons do Jetta GLI enviados pelo usuário). Trechos:
+  0–3,8 acelerada parado · 3,9–11,8 acelerada com estalos/pipoco · 12–15 marcha lenta · 15,3–19 arrancada forte ·
+  23,5–29,6 acelerada c/ estalo/turbo · 30–32,5 acelerada · 33–39 desacelerando.
+- `sound.py` aceita `samples: [t, caminho, pico, início, duração]` (corta trecho do arquivo com fade).
