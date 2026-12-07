@@ -53,3 +53,8 @@
 - Dagozin! `3gem3OI2VZ4v8d4ra5sM` — jovem, mineiro/norte de MG, casual
 - (personagem) Sergio Funny `RGbeQtiShYRDVCrd9b9w` — velho rabugento e engraçado (bom pra vizinha/vô/fiscal)
 - Plano B: criar voz sob medida no ElevenLabs (Voice Design) com descrição "mano de quebrada".
+
+## Voz escolhida (usuário, 2026-12-07)
+- Narrador: **Gabriel** `BECjFqjKpX1jVslC0trK` (eleven_v4). O usuário gera a voz no ElevenLabs e manda os takes.
+- Segundo personagem: Claude AVISA quando o roteiro precisar de outra voz (ex.: Sergio Funny `RGbeQtiShYRDVCrd9b9w`
+  pra velho rabugento), dizendo quais falas são de quem, em blocos separados.
