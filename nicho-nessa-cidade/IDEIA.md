@@ -30,3 +30,12 @@
 - Sair da "história de superação": tom de comédia/sátira.
 - Cada história: 1 vídeo, ou NO MÁXIMO 3 partes. Depois muda de tema/personagens.
 - Variar bastante (lição do Rafa: 11 partes ficaram monótonas e o engajamento caiu).
+
+## Ideia nova do usuário (2026-12-07): JETTA ⭐⭐
+- "Jetão Vingador": cultura/meme do dono de Jetta no Brasil (acha que anda mais que Ferrari).
+- Formatos: apresentação do dono; tutorial zoeiro "como preparar teu Jetta" (kit turbo / "kit padaria"); Jetta vs Ferrari.
+- Linguagem bem coloquial.
+- Cuidados (Claude): sedã genérico desenhado, SEM logo VW (nome só na fala/adesivo zoeiro); não glorificar racha
+  real — piada é o dono se achar piloto (ex.: "vence" uma vó de Biz).
+- Pendente: confirmar com o usuário o que é "kit padaria" (entendimento: preparação mínima/barata exibida como monstro).
+- Ordem sugerida pra testar: 1º Jetão Vingador → depois laje do Wi-Fi ou mãe que sabe tudo.
