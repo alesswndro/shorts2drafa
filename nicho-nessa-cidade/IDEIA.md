@@ -44,3 +44,12 @@
 - Nome: "Jetão BENGADOR" (com B, de propósito).
 - Palavrão: por extenso no texto de geração da voz (sem asterisco, sem bipe); asterisco só na legenda do vídeo.
 - Palavrão/fala de explicação ganha tag de tom no texto da voz, ex.: `[matter-of-factly] Claro que não, porra.`
+
+## Vozes candidatas (busca ElevenLabs, 2026-12-07) — pt-BR, masculinas, mais informais
+- Nikolas - Animation - Narrative `qFUlzR6oDn8rdvk5O5jr` — "narrador enérgico, com humor, emoção e gírias" ⭐
+- Gabriel `BECjFqjKpX1jVslC0trK` — "cara comum, amigo te contando uma história" ⭐
+- Phelipe Carioca `2byBiDoEvuGv4BzlAZDe` — informal, carioca, calmo
+- Lucas - Social Media `7lu3ze7orhWaNeSPowWx` — jovem, redes sociais
+- Dagozin! `3gem3OI2VZ4v8d4ra5sM` — jovem, mineiro/norte de MG, casual
+- (personagem) Sergio Funny `RGbeQtiShYRDVCrd9b9w` — velho rabugento e engraçado (bom pra vizinha/vô/fiscal)
+- Plano B: criar voz sob medida no ElevenLabs (Voice Design) com descrição "mano de quebrada".
