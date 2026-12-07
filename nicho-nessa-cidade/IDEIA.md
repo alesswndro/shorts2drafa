@@ -69,3 +69,18 @@
 - Projeto: `remotion/src/jetao1/` · áudio `public/jetao1/` (voz Gabriel s45/sim75, take único).
 - SFX novos em sound.py: `rev` (ronco), `backfire` (estalo), `siren`.
 - Descrição/hashtags: `jetao/descricao-p1.md` (hashtags do nicho, não as do Rafa).
+
+## Feedback do usuário no Jettão p1 (2026-12-07) — REGRAS DO NICHO (valem sempre)
+- **Nome: "JETTÃO" com dois T** (Jettão Bengador). Na voz pode ficar como está; na escrita sempre "Jettão".
+- **Estilo próprio, diferente do canal do Rafa**: o visual "bean/Oswald" está em muitos canais → risco de conteúdo
+  repetitivo. Traço mais refinado e identidade única, sem ficar feio. Inclui fonte e legenda diferentes.
+- **Cenário coerente**: nada flutuando — prédio/loja assenta na calçada (base no chão), objetos com chão embaixo.
+- **Adesivo do carro**: discreto, fonte diferente do título, **branco**, bem pequeno, sem passar do limite do vidro/carro.
+- **Legenda**: fonte e estilo diferentes dos do Rafa.
+
+## Identidade visual do nicho (proposta Claude, v1)
+- Fontes: Lilita One (títulos/legenda) + Permanent Marker (detalhes à mão: adesivos, placas). Nada de Oswald.
+- Legenda: branca, contorno preto grosso, sombra sólida colorida deslocada (magenta/ciano), leve inclinação.
+- Personagens/carros com contorno branco de "adesivo" + sombra dura (figurinha recortada).
+- Textura: retícula (halftone) nos fundos + granulado leve global.
+- Fundos de impacto: listras diagonais + retícula (não os raios de sol do Rafa).
