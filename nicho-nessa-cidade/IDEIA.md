@@ -14,3 +14,14 @@
 - Visual (Remotion): formas mais orgânicas (curvas em vez de retângulos), sombra/luz suave (gradientes), linha com peso variado,
   texturas leves, paleta coesa por cidade. Reaproveitar: `scene.tsx` (câmera viva, punch, flash), `align.py`, `sound.py`, fluxo de capas.
 - Precisa de skill própria (não é o Rafa). Perguntas pro usuário: voz (Sandro de novo?), duração alvo, se tem voto/CTA, nome do perfil.
+
+## Atualização 2026-12-07 (direção do usuário)
+- Tema bem brasileiro, cenário de favela/quebrada, sátira, linguagem bem informal/coloquial, "fugir da norma".
+- Palavrão na legenda permitido (recomendação Claude: asterisco na legenda + bipe na voz, por alcance).
+- Tem que ser diferente do tema da referência (reggae): TikTok e Shorts punem conteúdo repetitivo/reaproveitado.
+- Prender o espectador com alguma brincadeira/gag recorrente.
+- Regra Claude: a piada é com a situação ou com quem manda (prefeito, operadora, fiscal), nunca com o morador;
+  nada de crime/tráfico/pobreza como piada.
+- Ideias propostas: (1) internet só pega na laje do Seu Jorge ⭐ (2) a mãe que sabe de tudo antes ⭐
+  (3) todo mundo acha que sabe consertar tudo (4) água com horário marcado (5) carro do ovo manda mais que o prefeito.
+- Pendente: vídeo de referência do usuário; voz (sugestão: voz nova mais "quebrada"); decisão do palavrão.
