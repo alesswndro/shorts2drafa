@@ -1,12 +1,13 @@
-# "Jetão Vingador" — parte 1 (RASCUNHO v1, tom/voz a definir)
+# "Jetão Bengador" — parte 1 (RASCUNHO v2, voz a definir)
 
-Formato: história curta (máx. 3 partes). Comédia, linguagem de quebrada. Palavrão com asterisco na legenda + bipe na voz.
-Alvo ~55–60 s. Sem logo VW (sedã genérico desenhado; nome "JETÃO VINGADOR" num adesivo zoeiro no vidro).
+Formato: história curta (máx. 3 partes). Comédia, linguagem de quebrada. Palavrão POR EXTENSO no texto da voz (ElevenLabs); asterisco SÓ na legenda do vídeo (porr*).
+Alvo ~55–60 s. Sem logo VW (sedã genérico desenhado; nome "JETÃO BENGADOR" num adesivo zoeiro no vidro).
 
 ```
-[excited] Esse é o Jetão Vingador. E esse é o Cleiton, o dono dele.
+[excited] Esse é o Jetão Bengador. E esse é o Cleiton, o dono dele.
 Na rua do Cleiton, todo mundo tem carro normal... menos ele.
-[curious] O Jetão é original de fábrica? Claro que não, porr*.
+[curious] O Jetão é original de fábrica?
+[matter-of-factly] Claro que não, porra.
 Primeiro veio o Stage 1. O famoso kit padaria.
 Agora ele vai na padaria... em quatro segundos.
 Depois veio o Stage 2. Aí a padaria ficou pequena.

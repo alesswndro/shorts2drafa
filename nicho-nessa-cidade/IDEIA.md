@@ -32,10 +32,15 @@
 - Variar bastante (lição do Rafa: 11 partes ficaram monótonas e o engajamento caiu).
 
 ## Ideia nova do usuário (2026-12-07): JETTA ⭐⭐
-- "Jetão Vingador": cultura/meme do dono de Jetta no Brasil (acha que anda mais que Ferrari).
+- "Jetão Bengador": cultura/meme do dono de Jetta no Brasil (acha que anda mais que Ferrari).
 - Formatos: apresentação do dono; tutorial zoeiro "como preparar teu Jetta" (kit turbo / "kit padaria"); Jetta vs Ferrari.
 - Linguagem bem coloquial.
 - Cuidados (Claude): sedã genérico desenhado, SEM logo VW (nome só na fala/adesivo zoeiro); não glorificar racha
   real — piada é o dono se achar piloto (ex.: "vence" uma vó de Biz).
 - "Kit padaria" (confirmado pelo usuário): turbo/remap Stage 1 ou Stage 2 — a preparação que todo dono de Jetta faz.
-- Ordem sugerida pra testar: 1º Jetão Vingador → depois laje do Wi-Fi ou mãe que sabe tudo.
+- Ordem sugerida pra testar: 1º Jetão Bengador → depois laje do Wi-Fi ou mãe que sabe tudo.
+
+## Regras confirmadas (usuário, 2026-12-07)
+- Nome: "Jetão BENGADOR" (com B, de propósito).
+- Palavrão: por extenso no texto de geração da voz (sem asterisco, sem bipe); asterisco só na legenda do vídeo.
+- Palavrão/fala de explicação ganha tag de tom no texto da voz, ex.: `[matter-of-factly] Claro que não, porra.`
