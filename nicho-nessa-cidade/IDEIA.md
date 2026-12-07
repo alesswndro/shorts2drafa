@@ -25,3 +25,8 @@
 - Ideias propostas: (1) internet só pega na laje do Seu Jorge ⭐ (2) a mãe que sabe de tudo antes ⭐
   (3) todo mundo acha que sabe consertar tudo (4) água com horário marcado (5) carro do ovo manda mais que o prefeito.
 - Pendente: vídeo de referência do usuário; voz (sugestão: voz nova mais "quebrada"); decisão do palavrão.
+
+## Regra de formato (usuário, 2026-12-07)
+- Sair da "história de superação": tom de comédia/sátira.
+- Cada história: 1 vídeo, ou NO MÁXIMO 3 partes. Depois muda de tema/personagens.
+- Variar bastante (lição do Rafa: 11 partes ficaram monótonas e o engajamento caiu).
