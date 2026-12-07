@@ -55,6 +55,6 @@
 - Plano B: criar voz sob medida no ElevenLabs (Voice Design) com descrição "mano de quebrada".
 
 ## Voz escolhida (usuário, 2026-12-07)
-- Narrador: **Gabriel** `BECjFqjKpX1jVslC0trK` (eleven_v4). O usuário gera a voz no ElevenLabs e manda os takes.
+- Narrador: **Gabriel** `BECjFqjKpX1jVslC0trK` (eleven_v4) · stability 0.45 · similarity 0.75 (testar 0.40 se ficar sem graça). O usuário gera a voz no ElevenLabs e manda os takes.
 - Segundo personagem: Claude AVISA quando o roteiro precisar de outra voz (ex.: Sergio Funny `RGbeQtiShYRDVCrd9b9w`
   pra velho rabugento), dizendo quais falas são de quem, em blocos separados.
