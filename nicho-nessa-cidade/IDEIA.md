@@ -103,3 +103,6 @@
   0–3,8 acelerada parado · 3,9–11,8 acelerada com estalos/pipoco · 12–15 marcha lenta · 15,3–19 arrancada forte ·
   23,5–29,6 acelerada c/ estalo/turbo · 30–32,5 acelerada · 33–39 desacelerando.
 - `sound.py` aceita `samples: [t, caminho, pico, início, duração]` (corta trecho do arquivo com fade).
+- Regra (usuário): som real do carro **só nas ações** (apresentação, arrancada, quebra-molas, acelerada) — nunca
+  enquanto o narrador explica algo. Som acaba quando a ação acaba (carro parou = som para) e **sempre com fade out**.
+  `samples` aceita 6º valor = fade out em segundos.
