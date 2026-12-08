@@ -17,7 +17,7 @@ O guincho não subiu. O trator não subiu.
 [excited] Era o Uno. De ré. Com a escada. E os seis pedreiros.
 Puxou a caminhonete com uma corda de varal... e ainda deu tchau.
 [matter-of-factly] Hoje o Seu Valdir paga aluguel pro Uno.
-[curious] Comenta aí: qual é o carro imortal da tua firma?
+[curious] Comenta aí: tua firma também tem um carro imortal assim?
 ```
 
 ## Visual / sons

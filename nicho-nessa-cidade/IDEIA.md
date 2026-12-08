@@ -106,3 +106,9 @@
 - Regra (usuário): som real do carro **só nas ações** (apresentação, arrancada, quebra-molas, acelerada) — nunca
   enquanto o narrador explica algo. Som acaba quando a ação acaba (carro parou = som para) e **sempre com fade out**.
   `samples` aceita 6º valor = fade out em segundos.
+
+## REGRA DE FORMATO (usuário, 2026-12-08) — substitui a de "máx. 3 partes"
+- **Só vídeos únicos.** Nada de "parte 1/2", nada de continuação, nada de cliffhanger que dependa do próximo vídeo.
+- Cada vídeo começa e termina sozinho e fecha com uma pergunta pros comentários:
+  "Comenta aí: ...", "Conhece alguém assim?", "Marca o ... da tua rua".
+- O Jettão p2 (rifa/vizinha) fica arquivado; se for usado, reescrever como vídeo único independente.
