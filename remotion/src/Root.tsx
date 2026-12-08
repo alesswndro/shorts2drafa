@@ -7,6 +7,8 @@ import {Jetao1, JETAO1_DURATION} from './jetao1/Jetao1';
 import {CoverJetao1} from './jetao1/Cover';
 import {Uno, UNO_DURATION} from './uno/Uno';
 import {CoverUno} from './uno/Cover';
+import {Neide1, NEIDE_DURATION} from './neide/Neide';
+import {CoverNeide} from './neide/Cover';
 import {Ep05, EP05_DURATION} from './ep05/Ep05';
 import {CoverEp05} from './ep05/Cover';
 import {Ep06, EP06_DURATION} from './ep06/Ep06';
@@ -50,6 +52,9 @@ export const Root: React.FC = () => (
     <Composition id="UNO" component={Uno} durationInFrames={UNO_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="UNO-capa-9x16" component={CoverUno} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="UNO-capa-3x4" component={CoverUno} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="NEIDE" component={Neide1} durationInFrames={NEIDE_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="NEIDE-capa-9x16" component={CoverNeide} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="NEIDE-capa-3x4" component={CoverNeide} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="JetaoTest" component={JetaoTest} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BikeTest" component={BikeTest} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="CastTest" component={CastTest} durationInFrames={1} fps={30} width={1080} height={1920} />

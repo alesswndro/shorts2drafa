@@ -1,0 +1,491 @@
+{
+ "duration": 23.484063,
+ "segments": [
+  [
+   0.0,
+   2.13556
+  ],
+  [
+   2.4515,
+   6.21848
+  ],
+  [
+   6.7295,
+   8.22052
+  ],
+  [
+   8.54415,
+   9.75082
+  ],
+  [
+   10.3178,
+   11.2589
+  ],
+  [
+   11.7884,
+   12.2858
+  ],
+  [
+   12.5666,
+   13.698
+  ],
+  [
+   14.1681,
+   15.9444
+  ],
+  [
+   16.173,
+   17.8085
+  ],
+  [
+   18.2549,
+   18.5281
+  ],
+  [
+   19.0377,
+   19.632
+  ],
+  [
+   19.9148,
+   21.0915
+  ],
+  [
+   21.3914,
+   23.484063
+  ]
+ ],
+ "words": [
+  {
+   "w": "Bom",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 0.0,
+   "end": 0.3
+  },
+  {
+   "w": "diaaa,",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 0.3,
+   "end": 0.599
+  },
+  {
+   "w": "família",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 0.599,
+   "end": 1.274
+  },
+  {
+   "w": "abençoada!",
+   "line": 0,
+   "quote": false,
+   "s": 4,
+   "start": 1.274,
+   "end": 2.136
+  },
+  {
+   "w": "Deus",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 2.451,
+   "end": 2.714
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 2.714,
+   "end": 2.976
+  },
+  {
+   "w": "comando,",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 2.976,
+   "end": 3.565
+  },
+  {
+   "w": "café",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.565,
+   "end": 3.991
+  },
+  {
+   "w": "na",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 3.991,
+   "end": 4.253
+  },
+  {
+   "w": "xícara",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 4.253,
+   "end": 4.843
+  },
+  {
+   "w": "e",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 4.843,
+   "end": 5.105
+  },
+  {
+   "w": "fé",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 5.105,
+   "end": 5.367
+  },
+  {
+   "w": "no",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 5.367,
+   "end": 5.629
+  },
+  {
+   "w": "coração!",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 5.629,
+   "end": 6.218
+  },
+  {
+   "w": "Oi",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 6.729,
+   "end": 6.968
+  },
+  {
+   "w": "gente,",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 6.968,
+   "end": 7.356
+  },
+  {
+   "w": "é",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 7.356,
+   "end": 7.594
+  },
+  {
+   "w": "a",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 7.594,
+   "end": 7.833
+  },
+  {
+   "w": "Neide.",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 7.833,
+   "end": 8.221
+  },
+  {
+   "w": "Vou",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 8.544,
+   "end": 8.73
+  },
+  {
+   "w": "falar",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 8.73,
+   "end": 9.031
+  },
+  {
+   "w": "rapidinho,",
+   "line": 1,
+   "quote": false,
+   "s": 4,
+   "start": 9.031,
+   "end": 9.565
+  },
+  {
+   "w": "tá?",
+   "line": 1,
+   "quote": false,
+   "s": 1,
+   "start": 9.565,
+   "end": 9.751
+  },
+  {
+   "w": "Cadê",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 10.318,
+   "end": 10.632
+  },
+  {
+   "w": "meu",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 10.632,
+   "end": 10.825
+  },
+  {
+   "w": "óculos?",
+   "line": 2,
+   "quote": false,
+   "s": 3,
+   "start": 10.825,
+   "end": 11.259
+  },
+  {
+   "w": "Gente...",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 11.788,
+   "end": 12.286
+  },
+  {
+   "w": "alguém",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 12.567,
+   "end": 12.88
+  },
+  {
+   "w": "viu",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 12.88,
+   "end": 13.072
+  },
+  {
+   "w": "meu",
+   "line": 2,
+   "quote": false,
+   "s": 1,
+   "start": 13.072,
+   "end": 13.265
+  },
+  {
+   "w": "óculos?",
+   "line": 2,
+   "quote": false,
+   "s": 3,
+   "start": 13.265,
+   "end": 13.698
+  },
+  {
+   "w": "Repassa",
+   "line": 3,
+   "quote": false,
+   "s": 3,
+   "start": 14.168,
+   "end": 14.848
+  },
+  {
+   "w": "pra",
+   "line": 3,
+   "quote": false,
+   "s": 1,
+   "start": 14.848,
+   "end": 15.151
+  },
+  {
+   "w": "dez",
+   "line": 3,
+   "quote": false,
+   "s": 1,
+   "start": 15.151,
+   "end": 15.453
+  },
+  {
+   "w": "pessoas...",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 15.453,
+   "end": 15.944
+  },
+  {
+   "w": "senão",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 16.173,
+   "end": 16.5
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "quote": false,
+   "s": 1,
+   "start": 16.5,
+   "end": 16.701
+  },
+  {
+   "w": "tua",
+   "line": 3,
+   "quote": false,
+   "s": 1,
+   "start": 16.701,
+   "end": 16.903
+  },
+  {
+   "w": "geladeira",
+   "line": 3,
+   "quote": false,
+   "s": 4,
+   "start": 16.903,
+   "end": 17.481
+  },
+  {
+   "w": "queima!",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 17.481,
+   "end": 17.809
+  },
+  {
+   "w": "Ué?!",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 18.255,
+   "end": 18.528
+  },
+  {
+   "w": "Gente...",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 19.038,
+   "end": 19.632
+  },
+  {
+   "w": "eu",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 19.915,
+   "end": 20.086
+  },
+  {
+   "w": "tava",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 20.086,
+   "end": 20.364
+  },
+  {
+   "w": "no",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 20.364,
+   "end": 20.535
+  },
+  {
+   "w": "modo",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 20.535,
+   "end": 20.813
+  },
+  {
+   "w": "avião.",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 20.813,
+   "end": 21.091
+  },
+  {
+   "w": "Achei",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 21.391,
+   "end": 21.675
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 21.675,
+   "end": 21.849
+  },
+  {
+   "w": "era",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 21.849,
+   "end": 22.133
+  },
+  {
+   "w": "pra",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 22.133,
+   "end": 22.307
+  },
+  {
+   "w": "economizar",
+   "line": 4,
+   "quote": false,
+   "s": 5,
+   "start": 22.307,
+   "end": 22.917
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "quote": false,
+   "s": 1,
+   "start": 22.917,
+   "end": 23.092
+  },
+  {
+   "w": "internet!",
+   "line": 4,
+   "quote": false,
+   "s": 3,
+   "start": 23.092,
+   "end": 23.484
+  }
+ ]
+}

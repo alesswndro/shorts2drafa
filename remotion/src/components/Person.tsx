@@ -10,6 +10,8 @@ export type PersonProps = {
   apron?: string;
   shades?: boolean;
   shade?: boolean;
+  mouthOpen?: boolean; // falando (alternar por frame no chamador)
+  glasses?: 'eyes' | 'head'; // óculos de grau no rosto ou esquecido na cabeça
   chain?: boolean;
   wink?: boolean;
   hatColor?: string;
@@ -105,6 +107,8 @@ export const Person: React.FC<PersonProps> = ({
   apron,
   shades = false,
   shade = false,
+  mouthOpen = false,
+  glasses,
   chain = false,
   wink = false,
   width = 400,
@@ -218,7 +222,13 @@ export const Person: React.FC<PersonProps> = ({
       )}
       <Brows expr={expr} />
       <path d="M204,280 Q216,296 202,306" fill="none" stroke={C.ink} strokeWidth={7} strokeLinecap="round" />
-      <Mouth expr={expr} />
+      {mouthOpen ? <ellipse cx={200} cy={338} rx={30} ry={24} fill="#7A2230" stroke={C.ink} strokeWidth={8} /> : <Mouth expr={expr} />}
+      {glasses === 'eyes' && (
+        <g fill="rgba(200,235,255,0.35)" stroke="#8A4FB5" strokeWidth={9}>
+          <circle cx={150} cy={252} r={48} /><circle cx={250} cy={252} r={48} />
+          <path d="M198,248 Q200,240 202,248" fill="none" />
+        </g>
+      )}
       {/* chapéus */}
       {hat === 'rafaCap' && (
         <g {...ink}>
@@ -257,6 +267,12 @@ export const Person: React.FC<PersonProps> = ({
           <path d="M50,214 Q52,78 200,74 Q348,78 350,214 Q280,170 200,172 Q120,170 50,214 Z" fill={hatColor} />
           <path d="M330,130 Q392,110 396,150 Q370,160 340,170 Z" fill={hatColor} />
           <path d="M336,150 Q380,190 366,214 Q340,196 328,172 Z" fill={hatColor} />
+        </g>
+      )}
+      {glasses === 'head' && (
+        <g fill="rgba(200,235,255,0.5)" stroke="#8A4FB5" strokeWidth={9} transform="rotate(-6 200 120)">
+          <ellipse cx={150} cy={122} rx={46} ry={34} /><ellipse cx={250} cy={122} rx={46} ry={34} />
+          <path d="M196,120 Q200,110 204,120" fill="none" />
         </g>
       )}
       {holdPhone && (

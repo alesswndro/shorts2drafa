@@ -120,3 +120,9 @@
 - REGRA: todo vídeo usa a câmera de foco — cada coisa específica que a narração cita ganha aproximação/mudança de ponto de câmera (usuário: "perfeito, a gente continua assim").
 - Desenho sempre refinado com volume (degradê, reflexo, sombra/luz), sem perder o estilo figurinha.
 - Sons do Uno foram sintetizados (sem áudio real de motor 1.0 / atolamento).
+
+## Segunda voz (personagem)
+- Dona Neide: Lucinda `fs3nd19KF2GO2hLTzkBm`, eleven_v4, stability 0.35, similarity 0.75.
+- Usuário gera narrador e personagem em arquivos separados (personagem: um arquivo, uma fala por linha).
+- `remotion/tools/mix_voices.py` insere as falas após palavras do narrador e gera voz.wav + align.json (spk n/c).
+- Fala de personagem tem filtro leve de "áudio de celular", legenda com sombra ciano, boca mexe (`mouthOpen`).

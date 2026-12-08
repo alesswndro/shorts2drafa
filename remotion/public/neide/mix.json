@@ -1,0 +1,6 @@
+{"narr": "public/neide/narr_b.mp3", "narr_align": "public/neide/al_narr_b.json",
+ "char": "public/neide/neide.mp3", "char_align": "public/neide/al_neide.json",
+ "char_filter": "highpass=f=180,lowpass=f=7000", "char_db": 0, "gap": 0.22,
+ "inserts": [{"after": 21, "char": [0.0, 6.35]}, {"after": 47, "char": [6.6, 10.05]}, {"after": 61, "char": [10.2, 13.95]},
+             {"after": 65, "char": [14.05, 18.0]}, {"after": 138, "char": [18.12, 23.48]}],
+ "out_wav": "public/neide/voz.wav", "out_json": "public/neide/align.json"}
