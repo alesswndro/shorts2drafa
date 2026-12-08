@@ -9,6 +9,7 @@ export type PersonProps = {
   hat?: 'rafaCap' | 'scarf' | 'cap' | 'straw' | 'flat' | 'curlers' | 'none';
   apron?: string;
   shades?: boolean;
+  shade?: boolean;
   chain?: boolean;
   wink?: boolean;
   hatColor?: string;
@@ -103,6 +104,7 @@ export const Person: React.FC<PersonProps> = ({
   holdPhone = false,
   apron,
   shades = false,
+  shade = false,
   chain = false,
   wink = false,
   width = 400,
@@ -157,6 +159,8 @@ export const Person: React.FC<PersonProps> = ({
       )}
       {/* tronco */}
       <path d="M124,382 Q124,366 142,366 L258,366 Q276,366 276,382 L282,560 L118,560 Z" fill={shirt} {...ink} />
+      {shade && <path d="M222,370 L258,370 Q272,370 272,384 L278,556 L232,556 Q246,470 222,370 Z" fill="rgba(25,15,45,0.22)" />}
+      {shade && <path d="M134,386 Q138,374 150,372 L160,372 Q146,430 146,520 L126,520 Z" fill="rgba(255,255,255,0.18)" />}
       {chain && (
         <g>
           <path d="M150,372 Q200,450 250,372" fill="none" stroke="#E8B923" strokeWidth={12} strokeLinecap="round" strokeDasharray="6 8" />
@@ -192,6 +196,9 @@ export const Person: React.FC<PersonProps> = ({
       {hair === 'bun' && <circle cx={200} cy={70} r={46} fill={hairColor} {...ink} />}
       {/* cabeça */}
       <circle cx={200} cy={236} r={150} fill={skin} {...ink} />
+      {shade && <path d="M258,98 A150,150 0 0 1 258,374 A170,170 0 0 0 258,98 Z" fill="rgba(25,15,45,0.25)" />}
+      {shade && <path d="M210,94 A150,150 0 0 1 345,250 A150,150 0 0 1 200,386 A160,155 0 0 0 210,94 Z" fill="rgba(25,15,45,0.16)" />}
+      {shade && <ellipse cx={128} cy={150} rx={44} ry={26} fill="rgba(255,255,255,0.22)" transform="rotate(-35 128 150)" />}
       {hair === 'short' && <path d="M58,210 Q70,92 200,86 Q330,92 342,210 Q300,150 200,150 Q100,150 58,210 Z" fill={hairColor} {...ink} />}
       {hair === 'puffs' && <path d="M60,205 Q72,96 200,88 Q328,96 340,205 Q290,140 200,142 Q110,140 60,205 Z" fill={hairColor} {...ink} />}
       {hair === 'bun' && <path d="M56,230 Q60,90 200,86 Q340,90 344,230 Q300,140 200,140 Q100,140 56,230 Z" fill={hairColor} {...ink} />}

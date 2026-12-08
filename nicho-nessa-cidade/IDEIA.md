@@ -112,3 +112,9 @@
 - Cada vídeo começa e termina sozinho e fecha com uma pergunta pros comentários:
   "Comenta aí: ...", "Conhece alguém assim?", "Marca o ... da tua rua".
 - O Jettão p2 (rifa/vizinha) fica arquivado; se for usado, reescrever como vídeo único independente.
+
+## Visual 2.5D (EM TESTE — só vira regra se o usuário aprovar) — Uno da Firma
+- Mantém a identidade estilo2 (figurinha, legenda Lilita, halftone/grão).
+- Volume: degradê nos carros, reflexo no vidro, ferrugem, sombra de contato suave FORA do sticker; `shade` no Person (cel shading).
+- Câmera de foco (`Cam`/`DOF`/`Vignette` em `components/uno.tsx`): quando a narração cita algo (arame, escada, pedreiros, placa de venda, corda), a câmera aproxima nesse ponto, o fundo desfoca proporcional ao zoom e a borda escurece.
+- Sons do Uno foram sintetizados (sem áudio real de motor 1.0 / atolamento).
