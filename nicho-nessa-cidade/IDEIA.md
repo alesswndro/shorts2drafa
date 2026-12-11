@@ -126,3 +126,9 @@
 - Usuário gera narrador e personagem em arquivos separados (personagem: um arquivo, uma fala por linha).
 - `remotion/tools/mix_voices.py` insere as falas após palavras do narrador e gera voz.wav + align.json (spk n/c).
 - Fala de personagem tem filtro leve de "áudio de celular", legenda com sombra ciano, boca mexe (`mouthOpen`).
+
+## ESTRATÉGIA NOVA (2026-12-11) — decisão do usuário
+- Fase 1 (crescer audiência): vídeos CURTOS 15–30 s, com loop, buscando retenção >100%.
+- Fase 2 (monetizar): passar pra ~1 min quando tiver audiência. Transição gradual (30→40→50→60 s), mesmos personagens/formato.
+- Visual novo: 3D com bonecos de blocos (three.js no Remotion). NÃO copiar o avatar do Roblox (cabeça redonda, carinha sorrindo, nome/logo): corpo de blocos genérico + rosto próprio animável.
+- Roteiro novo: começa no meio da ação, diálogo entre personagens (cada um com voz), 2–3 escaladas rápidas, cortes a cada 1–2 s, final emenda no começo. Pergunta de comentário só na legenda/descrição.
