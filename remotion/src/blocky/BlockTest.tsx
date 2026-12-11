@@ -1,11 +1,15 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame, useVideoConfig, interpolate} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
+import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import {extend} from '@react-three/fiber';
+extend({RoundedBoxGeometry});
 
 /** boneco de blocos genérico (cabeça cúbica, tronco, braços e pernas retangulares) — sem marca/IP */
 const Bloco: React.FC<{pos: [number, number, number]; size: [number, number, number]; color: string; rot?: [number, number, number]}> = ({pos, size, color, rot = [0, 0, 0]}) => (
   <mesh position={pos} rotation={rot} castShadow receiveShadow>
-    <boxGeometry args={size} />
+    {/* @ts-ignore */}
+    <roundedBoxGeometry args={[...size, 3, Math.min(...size) * 0.12]} />
     <meshStandardMaterial color={color} roughness={0.55} />
   </mesh>
 );
@@ -29,9 +33,14 @@ export const Boneco: React.FC<{x?: number; z?: number; ry?: number; shirt?: stri
       {/* cabeça */}
       <Bloco pos={[0, 2.45, 0]} size={[0.85, 0.85, 0.85]} color={skin} />
       {/* rosto */}
-      <Bloco pos={[-0.18, 2.55, 0.43]} size={[0.1, 0.16, 0.02]} color="#17131F" />
-      <Bloco pos={[0.18, 2.55, 0.43]} size={[0.1, 0.16, 0.02]} color="#17131F" />
-      <Bloco pos={[0, 2.3, 0.43]} size={[0.34, 0.06, 0.02]} color="#17131F" />
+      {[-0.19, 0.19].map((ex) => (
+        <group key={ex}>
+          <Bloco pos={[ex, 2.52, 0.43]} size={[0.2, 0.22, 0.03]} color="#FFFFFF" />
+          <Bloco pos={[ex + 0.03, 2.5, 0.45]} size={[0.1, 0.13, 0.02]} color="#17131F" />
+          <Bloco pos={[ex, 2.72, 0.44]} size={[0.24, 0.06, 0.02]} color="#17131F" rot={[0, 0, ex < 0 ? 0.25 : -0.25]} />
+        </group>
+      ))}
+      <Bloco pos={[0, 2.26, 0.43]} size={[0.3, 0.12, 0.02]} color="#7A2230" />
     </group>
   );
 };
