@@ -10,6 +10,7 @@ import {CoverUno} from './uno/Cover';
 import {Neide1, NEIDE_DURATION} from './neide/Neide';
 import {CoverNeide} from './neide/Cover';
 import {BlockTest} from './blocky/BlockTest';
+import {R6Test} from './blocky/R6Test';
 import {Ep05, EP05_DURATION} from './ep05/Ep05';
 import {CoverEp05} from './ep05/Cover';
 import {Ep06, EP06_DURATION} from './ep06/Ep06';
@@ -56,6 +57,7 @@ export const Root: React.FC = () => (
     <Composition id="NEIDE" component={Neide1} durationInFrames={NEIDE_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="NEIDE-capa-9x16" component={CoverNeide} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="NEIDE-capa-3x4" component={CoverNeide} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="R6Test" component={R6Test} durationInFrames={120} fps={30} width={1080} height={1920} />
     <Composition id="BlockTest" component={BlockTest} durationInFrames={90} fps={30} width={1080} height={1920} />
     <Composition id="JetaoTest" component={JetaoTest} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BikeTest" component={BikeTest} durationInFrames={60} fps={30} width={1080} height={1920} />
