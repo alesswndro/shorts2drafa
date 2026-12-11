@@ -63,7 +63,7 @@ export const Root: React.FC = () => (
     <Composition id="CINCO" component={Cinco} durationInFrames={CINCO_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CINCO-capa-9x16" component={CoverCinco} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="CINCO-capa-3x4" component={CoverCinco} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
-    <Composition id="PoseTest" component={PoseTest} durationInFrames={30} fps={30} width={1080} height={1920} />
+    <Composition id="PoseTest" component={PoseTest} defaultProps={{i: 0}} durationInFrames={30} fps={30} width={1080} height={1080} />
     <Composition id="R6Test" component={R6Test} durationInFrames={120} fps={30} width={1080} height={1920} />
     <Composition id="BlockTest" component={BlockTest} durationInFrames={90} fps={30} width={1080} height={1920} />
     <Composition id="JetaoTest" component={JetaoTest} durationInFrames={30} fps={30} width={1080} height={1920} />
