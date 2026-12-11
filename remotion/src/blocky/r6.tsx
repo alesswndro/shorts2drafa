@@ -14,6 +14,27 @@ export const useR6 = () => {
   return scene;
 };
 
+/** acessório 3D (cabelo, chapéu) em public/: .glb/.gltf/.obj/.fbx — carregado uma vez */
+const accCache = new Map<string, Promise<THREE.Object3D>>();
+const loadAcc = async (path: string): Promise<THREE.Object3D> => {
+  const url = staticFile(path), ext = path.split('.').pop()!.toLowerCase();
+  if (ext === 'obj') { const {OBJLoader} = await import('three/examples/jsm/loaders/OBJLoader.js'); return new OBJLoader().loadAsync(url); }
+  if (ext === 'fbx') { const {FBXLoader} = await import('three/examples/jsm/loaders/FBXLoader.js'); return new FBXLoader().loadAsync(url); }
+  return (await new GLTFLoader().loadAsync(url)).scene;
+};
+export const useAcc = (paths: string[]) => {
+  const [objs, setObjs] = useState<Record<string, THREE.Object3D>>({});
+  const [handle] = useState(() => delayRender('carregando acessórios'));
+  useEffect(() => {
+    Promise.all(paths.map((p) => { if (!accCache.has(p)) accCache.set(p, loadAcc(p)); return accCache.get(p)!.then((o) => [p, o] as const).catch(() => [p, null] as const); }))
+      .then((list) => { setObjs(Object.fromEntries(list.filter(([, o]) => o))); continueRender(handle); });
+  }, [handle]); // eslint-disable-line react-hooks/exhaustive-deps
+  return objs;
+};
+/** como encaixar: w = largura final (cabeça = 0.66), top = quanto passa do topo (2.80), dz = frente/trás, ry = giro, color = pinta o cabelo */
+export type Fit = {w?: number; top?: number; dz?: number; dy?: number; ry?: number; color?: string};
+export type Acc = {obj: THREE.Object3D; fit?: Fit};
+
 export type Expr = 'normal' | 'feliz' | 'bravo' | 'susto' | 'triste' | 'desconfiado' | 'dor' | 'grito';
 export type Look = {skin?: string; shirt?: string; pants?: string; sleeves?: boolean; shoes?: string};
 
@@ -73,8 +94,8 @@ export type Pose = {
 };
 
 /** boneco R6 do usuário com roupa por cor (vértices) e rosto próprio animável */
-export const R6: React.FC<{base: THREE.Group | null; oculos?: boolean; talk?: boolean; children?: React.ReactNode; look?: Look; expr?: Expr; blink?: boolean; pose?: Pose; position?: [number, number, number]; rotation?: [number, number, number]; scale?: number}> = ({
-  base, oculos = false, talk = false, children, look = {}, expr = 'normal', blink = false, pose = {}, position = [0, 0, 0], rotation = [0, 0, 0], scale = 1,
+export const R6: React.FC<{base: THREE.Group | null; hair?: Acc | null; oculos?: boolean; talk?: boolean; children?: React.ReactNode; look?: Look; expr?: Expr; blink?: boolean; pose?: Pose; position?: [number, number, number]; rotation?: [number, number, number]; scale?: number}> = ({
+  base, hair = null, oculos = false, talk = false, children, look = {}, expr = 'normal', blink = false, pose = {}, position = [0, 0, 0], rotation = [0, 0, 0], scale = 1,
 }) => {
   const f = useCurrentFrame();
   const {skin = '#F2C14E', shirt = '#2B9FE6', pants = '#2C3E66', sleeves = false} = look;
@@ -116,9 +137,29 @@ export const R6: React.FC<{base: THREE.Group | null; oculos?: boolean; talk?: bo
     // normaliza: boneco com 2.8 de altura
     root.updateMatrixWorld(true); const box = new THREE.Box3().setFromObject(root, true); const h = box.max.y - box.min.y;
     const s = 2.8 / h; root.scale.setScalar(s); root.position.y = -box.min.y * s;
+    // cabelo/acessório preso no osso da cabeça (acompanha o giro), encaixe automático pela caixa
+    if (hair) {
+      const {w = 0.78, top = 0.1, dz = -0.02, dy = 0, ry = 0, color} = hair.fit ?? {};
+      const acc = hair.obj.clone(true);
+      acc.rotation.y = ry; acc.updateMatrixWorld(true);
+      acc.traverse((o: any) => {
+        if (!o.isMesh) return;
+        o.castShadow = o.receiveShadow = true;
+        if (color) o.material = new THREE.MeshStandardMaterial({color, roughness: 0.6});
+      });
+      const holder = new THREE.Group(); holder.add(acc);
+      const bb = new THREE.Box3().setFromObject(holder, true), sz = bb.getSize(new THREE.Vector3()), ct = bb.getCenter(new THREE.Vector3());
+      const k = w / Math.max(sz.x, sz.z, 1e-6);
+      root.updateMatrixWorld(true);
+      const want = new THREE.Matrix4().compose(new THREE.Vector3(-ct.x * k, 2.8 + top + dy - bb.max.y * k, dz - ct.z * k), new THREE.Quaternion(), new THREE.Vector3(k, k, k));
+      const head = bones['Head_01'];
+      const local = head.matrixWorld.clone().invert().multiply(want);
+      local.decompose(holder.position, holder.quaternion, holder.scale);
+      head.add(holder);
+    }
     return {root, bones, rest, par, canvas, tex};
     } catch (e) { (window as any).R6ERR = String(e) + ' ' + (e as any)?.stack; return null; }
-  }, [base, skin, shirt, pants, sleeves]);
+  }, [base, skin, shirt, pants, sleeves, hair?.obj, JSON.stringify(hair?.fit ?? {})]);
 
   if (!rig) return null;
   // rosto
