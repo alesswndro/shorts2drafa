@@ -1,0 +1,5 @@
+{"narr": "public/cinco/narr.mp3", "narr_align": "public/cinco/al_narr.json",
+ "char": "public/cinco/mae.mp3", "char_align": "public/cinco/al_mae.json",
+ "char_db": 1.5, "gap": 0.18,
+ "inserts": [{"after": 62, "char": [0.0, 3.24]}],
+ "out_wav": "public/cinco/voz.wav", "out_json": "public/cinco/align.json"}

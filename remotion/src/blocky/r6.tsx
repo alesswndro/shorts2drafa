@@ -19,7 +19,7 @@ export type Look = {skin?: string; shirt?: string; pants?: string; sleeves?: boo
 
 /** rosto desenhado no canvas na área da cara (textura vem invertida no eixo Y) */
 const FACE = {cx: 369, cy: 612, s: 1};
-const drawFace = (ctx: CanvasRenderingContext2D, skin: string, expr: Expr, blink: boolean) => {
+const drawFace = (ctx: CanvasRenderingContext2D, skin: string, expr: Expr, blink: boolean, oculos = false, talk = false) => {
   ctx.fillStyle = skin; ctx.fillRect(0, 0, 1024, 1024);
   ctx.save();
   ctx.translate(FACE.cx, FACE.cy); ctx.scale(1, -1);
@@ -33,6 +33,13 @@ const drawFace = (ctx: CanvasRenderingContext2D, skin: string, expr: Expr, blink
     ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(x - 1, -15, 3, 0, Math.PI * 2); ctx.fill();
   };
   eye(-24); eye(24);
+  if (oculos) {
+    ctx.fillStyle = '#17131F';
+    ctx.beginPath(); ctx.roundRect(-46, -30, 40, 30, 8); ctx.roundRect(6, -30, 40, 30, 8); ctx.fill();
+    ctx.fillRect(-8, -24, 16, 5);
+    ctx.fillStyle = 'rgba(140,220,255,0.6)'; ctx.beginPath(); ctx.moveTo(-40, -26); ctx.lineTo(-28, -26); ctx.lineTo(-38, -10); ctx.closePath(); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(12, -26); ctx.lineTo(24, -26); ctx.lineTo(14, -10); ctx.closePath(); ctx.fill();
+  }
   // sobrancelhas
   ctx.lineWidth = 7;
   const brow = (x: number, dir: number) => {
@@ -44,7 +51,8 @@ const drawFace = (ctx: CanvasRenderingContext2D, skin: string, expr: Expr, blink
   // boca
   ctx.lineWidth = 6;
   ctx.beginPath();
-  if (expr === 'feliz') { ctx.arc(0, 18, 18, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke(); }
+  if (talk) { ctx.fillStyle = '#5A1E2A'; ctx.ellipse(0, 26, 12, 10, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
+  else if (expr === 'feliz') { ctx.arc(0, 18, 18, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke(); }
   else if (expr === 'triste' || expr === 'dor') { ctx.arc(0, 38, 15, 1.15 * Math.PI, 1.85 * Math.PI); ctx.stroke(); }
   else if (expr === 'susto') { ctx.fillStyle = '#5A1E2A'; ctx.ellipse(0, 26, 9, 12, 0, 0, Math.PI * 2); ctx.fill(); }
   else if (expr === 'grito') { ctx.fillStyle = '#5A1E2A'; ctx.ellipse(0, 28, 17, 16, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); }
@@ -59,14 +67,14 @@ const partOf = (j: number) => (j === 4 || j === 5 ? 'arm' : j === 6 || j === 7 ?
 
 export type Pose = {
   walk?: number; // 0..1 intensidade da caminhada
-  armL?: [number, number, number]; armR?: [number, number, number]; // rotações extras (rad) nos ombros
+  armL?: [number, number, number]; armR?: [number, number, number]; // rad no referencial do boneco: X- = levanta pra frente, Z = abre (E +, D -)
   legL?: [number, number, number]; legR?: [number, number, number];
   head?: [number, number, number]; torso?: [number, number, number];
 };
 
 /** boneco R6 do usuário com roupa por cor (vértices) e rosto próprio animável */
-export const R6: React.FC<{base: THREE.Group | null; look?: Look; expr?: Expr; blink?: boolean; pose?: Pose; position?: [number, number, number]; rotation?: [number, number, number]; scale?: number}> = ({
-  base, look = {}, expr = 'normal', blink = false, pose = {}, position = [0, 0, 0], rotation = [0, 0, 0], scale = 1,
+export const R6: React.FC<{base: THREE.Group | null; oculos?: boolean; talk?: boolean; children?: React.ReactNode; look?: Look; expr?: Expr; blink?: boolean; pose?: Pose; position?: [number, number, number]; rotation?: [number, number, number]; scale?: number}> = ({
+  base, oculos = false, talk = false, children, look = {}, expr = 'normal', blink = false, pose = {}, position = [0, 0, 0], rotation = [0, 0, 0], scale = 1,
 }) => {
   const f = useCurrentFrame();
   const {skin = '#F2C14E', shirt = '#2B9FE6', pants = '#2C3E66', sleeves = false} = look;
@@ -91,7 +99,7 @@ export const R6: React.FC<{base: THREE.Group | null; look?: Look; expr?: Expr; b
           for (let i = 0; i < J.count; i++) {
             let best = 0, bj = 0;
             for (let k = 0; k < 4; k++) { const w = Wt.getComponent(i, k); if (w > best) { best = w; bj = J.getComponent(i, k); } }
-            c.copy(cs[partOf(bj)]).convertSRGBToLinear(); col.set([c.r, c.g, c.b], i * 3);
+            c.copy(cs[partOf(bj)]); col.set([c.r, c.g, c.b], i * 3);
           }
           g.setAttribute('color', new THREE.BufferAttribute(col, 3)); o.geometry = g;
           o.material = new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.55});
@@ -99,28 +107,35 @@ export const R6: React.FC<{base: THREE.Group | null; look?: Look; expr?: Expr; b
       }
     });
     const rest: Record<string, THREE.Quaternion> = {};
-    Object.entries(bones).forEach(([n, b]) => (rest[n] = b.quaternion.clone()));
-    // normaliza: 1 unidade = altura do boneco / 5
+    const par: Record<string, THREE.Quaternion> = {}; // orientação do pai no referencial do boneco
+    root.updateMatrixWorld(true);
+    Object.entries(bones).forEach(([n, b]) => {
+      rest[n] = b.quaternion.clone();
+      const q = new THREE.Quaternion(); b.parent?.getWorldQuaternion(q); par[n] = q;
+    });
+    // normaliza: boneco com 2.8 de altura
     root.updateMatrixWorld(true); const box = new THREE.Box3().setFromObject(root, true); const h = box.max.y - box.min.y;
-    const s = 5 / h; root.scale.setScalar(s); root.position.y = -box.min.y * s;
-    return {root, bones, rest, canvas, tex};
+    const s = 2.8 / h; root.scale.setScalar(s); root.position.y = -box.min.y * s;
+    return {root, bones, rest, par, canvas, tex};
     } catch (e) { (window as any).R6ERR = String(e) + ' ' + (e as any)?.stack; return null; }
   }, [base, skin, shirt, pants, sleeves]);
 
   if (!rig) return null;
   // rosto
   const ctx = rig.canvas.getContext('2d')!;
-  drawFace(ctx, skin, expr, blink); rig.tex.needsUpdate = true;
+  drawFace(ctx, skin, expr, blink, oculos, talk); rig.tex.needsUpdate = true;
   // pose
   const sw = Math.sin(f / 4) * 0.75 * (pose.walk ?? 0);
   const set = (name: string, e?: [number, number, number]) => {
     const b = rig.bones[name]; if (!b) return;
-    const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(...(e ?? [0, 0, 0])));
-    b.quaternion.copy(rig.rest[name]).multiply(q);
+    // rotação no referencial do boneco (X=frente/trás, Y=giro, Z=lado; braço E pra fora = +Z)
+    const q = new THREE.Quaternion().setFromEuler(new THREE.Euler(...(e ?? [0, 0, 0]), 'XZY'));
+    const pq = rig.par[name]; const pqi = pq.clone().invert();
+    b.quaternion.copy(pqi).multiply(q).multiply(pq).multiply(rig.rest[name]);
   };
   const add = (a?: [number, number, number], x = 0): [number, number, number] => [(a?.[0] ?? 0) + x, a?.[1] ?? 0, a?.[2] ?? 0];
   set('Left_Arm_02', add(pose.armL, sw)); set('Right_Arm_03', add(pose.armR, -sw));
   set('Left_Leg_04', add(pose.legL, -sw)); set('Right_Leg_05', add(pose.legR, sw));
   set('Head_01', pose.head); set('Torso_00', pose.torso);
-  return <group position={position} rotation={rotation} scale={scale}><primitive object={rig.root} /></group>;
+  return <group position={position} rotation={rotation} scale={scale}><primitive object={rig.root} />{children}</group>;
 };

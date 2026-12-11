@@ -1,0 +1,63 @@
+{
+ "duration": 3.239125,
+ "segments": [
+  [
+   0.0,
+   1.27154
+  ],
+  [
+   1.49184,
+   2.94814
+  ]
+ ],
+ "words": [
+  {
+   "w": "Acorda,",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 0.0,
+   "end": 0.636
+  },
+  {
+   "w": "menino!",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 0.636,
+   "end": 1.272
+  },
+  {
+   "w": "Tá",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 1.492,
+   "end": 1.696
+  },
+  {
+   "w": "atrasado",
+   "line": 0,
+   "quote": false,
+   "s": 4,
+   "start": 1.696,
+   "end": 2.284
+  },
+  {
+   "w": "pra",
+   "line": 0,
+   "quote": false,
+   "s": 1,
+   "start": 2.284,
+   "end": 2.488
+  },
+  {
+   "w": "escola!",
+   "line": 0,
+   "quote": false,
+   "s": 3,
+   "start": 2.488,
+   "end": 2.948
+  }
+ ]
+}

@@ -5,7 +5,8 @@ e por DP agrupa frases consecutivas em cada trecho (custo = diferença de duraç
 esperada por sílabas). Dentro do trecho, palavras recebem tempo proporcional às sílabas."""
 import json, re, subprocess, sys
 mp3, txt, out = sys.argv[1:4]
-NOISE, MIND = "-38dB", 0.2
+import os
+NOISE, MIND = os.environ.get("AL_NOISE", "-38dB"), float(os.environ.get("AL_MIND", "0.2"))
 r = subprocess.run(["ffmpeg","-i",mp3,"-af",f"silencedetect=noise={NOISE}:d={MIND}","-f","null","-"],capture_output=True,text=True).stderr
 dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp3],capture_output=True,text=True).stdout)
 st=[float(x) for x in re.findall(r"silence_start: ([\d.]+)",r)]; en=[float(x) for x in re.findall(r"silence_end: ([\d.]+)",r)]

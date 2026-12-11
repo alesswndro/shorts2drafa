@@ -1,0 +1,431 @@
+import React from 'react';
+import {AbsoluteFill, Audio, Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {ThreeCanvas} from '@remotion/three';
+import * as THREE from 'three';
+import align from './align.json';
+import {FPS} from '../theme';
+import {pop} from '../components/anim';
+import {F2, P2, stickerFx, Grain, Big2, makeCaptions2, Chunk2} from '../components/estilo2';
+import {R6, useR6, Expr, Look, Pose} from '../blocky/r6';
+import {B, Placa, CamRig, Luz, Arvore, Arbusto, Cerca, Casa, Rua, Poste, Hidrante, Caixinha, Nuvem, Semaforo, Moto, Gelo, Teia, Quarto} from '../blocky/cidade';
+
+type V3 = [number, number, number];
+type W2 = {w: string; start: number; end: number; spk: string};
+const W = align.words as W2[];
+const sec = (s: number) => Math.round(s * FPS);
+const t = (i: number) => sec(W[i].start);
+const cut = (i: number) => sec(W[i].start - 0.12);
+export const CINCO_DURATION = sec(align.duration + 0.85);
+
+// momentos de congelar
+const FZ_VIZ = t(11);
+const FZ_JEF = t(20) - 8;
+const FZ_MOTO = t(46);
+const FZ_FIM = sec(W[72].start + 0.45);
+
+// cenas
+const S = {
+  rua: [0, cut(9)], viz: [cut(9), cut(15)], jef: [cut(15), cut(20)], jef2: [cut(20), cut(29)],
+  salao: [cut(29), cut(42)], moto: [cut(42), cut(47)], pizza: [cut(47), cut(52)], eu: [cut(52), cut(63)],
+  mae: [cut(63), cut(69)], fim: [cut(69), 99999],
+} as const;
+type SceneId = keyof typeof S;
+const sceneAt = (f: number) => (Object.keys(S) as SceneId[]).find((k) => f >= S[k][0] && f < S[k][1]) ?? 'fim';
+
+// ---------- legendas ----------
+const Y = P2.yellow, R = '#FF4A4A';
+const CHUNKS: Chunk2[] = [
+  [0, 4, undefined, {4: R}], [5, 8, '"SÓ MAIS CINCO MINUTINHOS"', {2: Y, 3: Y}], [9, 11, undefined, {2: P2.cyan}], [12, 14, undefined, {1: Y, 2: Y}],
+  [15, 19, undefined, {1: Y}], [20, 22, undefined, {2: Y}], [23, 28, 'E O CHEFE AINDA TAVA PUT*', {5: R}],
+  [29, 34, undefined, {2: Y}], [35, 38], [39, 41, undefined, {0: Y}],
+  [42, 46, undefined, {1: Y}], [47, 51, undefined, {1: Y, 4: Y}],
+  [52, 56, undefined, {4: R}], [57, 58, undefined, {0: Y, 1: Y}], [59, 62, undefined, {1: R}],
+  [63, 64, undefined, {0: Y}], [65, 68, undefined, {3: Y}], [69, 72, 'SÓ MAIS CINCO MINUTINH—', {2: Y, 3: Y}],
+];
+const maeChunk = new Set(CHUNKS.map((c, k) => (W[c[0]].spk === 'c' ? k : -1)).filter((k) => k >= 0));
+const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (maeChunk.has(k) ? P2.cyan : P2.magenta));
+
+// ---------- câmera ----------
+type CK = [number, V3, V3, number?];
+const camAt = (f: number, keys: CK[]) => {
+  if (f <= keys[0][0]) return {pos: keys[0][1], look: keys[0][2], fov: keys[0][3] ?? 40};
+  for (let i = 0; i < keys.length - 1; i++) {
+    const [f0, p0, l0, v0 = 40] = keys[i], [f1, p1, l1, v1 = 40] = keys[i + 1];
+    if (f <= f1) {
+      const k = Easing.inOut(Easing.cubic)((f - f0) / Math.max(1, f1 - f0));
+      const L = (a: V3, b: V3) => a.map((x, j) => x + (b[j] - x) * k) as V3;
+      return {pos: L(p0, p1), look: L(l0, l1), fov: v0 + (v1 - v0) * k};
+    }
+  }
+  const l = keys[keys.length - 1];
+  return {pos: l[1], look: l[2], fov: l[3] ?? 40};
+};
+/** chave por enquadramento: alvo, giro (0 = de frente, +x), inclinação, altura visível V (mundo) */
+const ck = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40, k = 1): CK => {
+  const d = V / (2 * Math.tan((fov * Math.PI) / 360)), y = (yaw * Math.PI) / 180, pt = (pitch * Math.PI) / 180;
+  const T = tg.map((x) => x * k) as V3;
+  return [fr, [T[0] + d * Math.cos(pt) * Math.sin(y), T[1] + d * Math.sin(pt), T[2] + d * Math.cos(pt) * Math.cos(y)], T, fov];
+};
+export const cc = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40) => ck(fr, tg, yaw, pitch, V, fov, 1.5);
+const Cam: React.FC<{f: number; keys: CK[]; shake?: number}> = ({f, keys, shake = 0}) => {
+  const c = camAt(f, keys);
+  const sx = shake ? Math.sin(f * 2.7) * shake : 0, sy = shake ? Math.cos(f * 3.3) * shake : 0;
+  return <CamRig pos={[c.pos[0] + sx, c.pos[1] + sy, c.pos[2]]} look={c.look} fov={c.fov} />;
+};
+
+// ---------- personagens ----------
+export const blinkAt = (f: number, seed: number) => (f + seed * 37) % 97 < 4;
+export const LOOK: Record<string, Look> = {
+  eu: {skin: '#C68B5E', shirt: '#FFD23F', pants: '#2C3E66'},
+  viz: {skin: '#8A5634', shirt: '#3DBF6B', pants: '#3A3A48'},
+  jef: {skin: '#E2B48A', shirt: '#7FB3FF', pants: '#7FB3FF', sleeves: true},
+  chefe: {skin: '#E8A87C', shirt: '#FFFFFF', pants: '#2B2733', sleeves: true},
+  cida: {skin: '#C68B5E', shirt: '#E86F9E', pants: '#6A4C93'},
+  moto: {skin: '#8A5634', shirt: '#E5484D', pants: '#2B2733'},
+  cli: {skin: '#F2C9A0', shirt: '#8BC48A', pants: '#4A5A78'},
+  mae: {skin: '#B97A50', shirt: '#B5446E', pants: '#2C3E66', sleeves: true},
+  v1: {skin: '#F2C9A0', shirt: '#FF8A3D', pants: '#3A3A48'},
+  v2: {skin: '#6B4226', shirt: '#2B9FE6', pants: '#E8E2D0'},
+  v3: {skin: '#E2B48A', shirt: '#D7C0F0', pants: '#6A4C93'},
+};
+
+// acessórios (no referencial do boneco; cabeça: x±0.33, y 2.14–2.80, z±0.33)
+export const Cabelo: React.FC<{c: string; tall?: number}> = ({c, tall = 0.16}) => <><B p={[0, 2.8 + tall / 2 - 0.06, 0]} s={[0.69, tall, 0.69]} c={c} round={0.07} /><B p={[0, 2.5, -0.3]} s={[0.69, 0.55, 0.12]} c={c} round={0.04} /></>;
+export const Bone2: React.FC<{c: string}> = ({c}) => <><B p={[0, 2.83, 0]} s={[0.72, 0.16, 0.72]} c={c} round={0.06} /><B p={[0, 2.78, -0.5]} s={[0.56, 0.06, 0.34]} c={c} round={0.03} /></>;
+const Barba: React.FC<{len?: number}> = ({len = 1.0}) => <B p={[0, 2.18 - len / 2, 0.36]} s={[0.56, len, 0.1]} c="#ECECF2" round={0.05} />;
+const Coque: React.FC = () => <><B p={[0, 2.8, -0.02]} s={[0.69, 0.16, 0.69]} c="#3A2418" round={0.07} /><B p={[0, 2.45, -0.3]} s={[0.69, 0.7, 0.12]} c="#3A2418" round={0.04} /><B p={[0, 3.0, -0.2]} s={[0.42, 0.36, 0.42]} c="#3A2418" round={0.17} /></>;
+const Capacete: React.FC = () => <><B p={[0, 2.83, 0]} s={[0.8, 0.26, 0.8]} c="#E5484D" round={0.1} /><B p={[0, 2.45, -0.3]} s={[0.8, 0.66, 0.2]} c="#E5484D" round={0.06} /><B p={[0, 2.93, 0.1]} s={[0.12, 0.08, 0.6]} c="#FFFFFF" round={0.03} /></>;
+const Gravata: React.FC = () => <B p={[0, 1.75, 0.29]} s={[0.16, 0.6, 0.04]} c="#E5484D" round={0.02} />;
+
+type Ch = {base: THREE.Group | null; p: V3; r?: number; expr?: Expr; blink?: boolean; pose?: Pose; talk?: boolean; oculos?: boolean; lie?: boolean; children?: React.ReactNode};
+export const P: React.FC<Ch & {look: Look}> = ({base, p, r = 0, lie, ...rest}) => (
+  <R6 base={base} position={p} rotation={lie ? [-Math.PI / 2, 0, 0] : [0, r, 0]} {...rest} />
+);
+
+// ---------- cenário: rua do subúrbio ----------
+const Salao: React.FC<{p: V3; flash?: number}> = ({p, flash = 0}) => (
+  <group position={p}>
+    <B p={[0, 0.15, 0]} s={[7.3, 0.3, 5.3]} c="#D9D3C7" round={0.05} />
+    <B p={[0, 2.4, 0]} s={[7, 4.2, 5]} c="#FF9EC4" round={0.06} rough={0.85} />
+    <B p={[0, 4.6, 0]} s={[7.3, 0.3, 5.3]} c="#FFFFFF" round={0.05} />
+    {/* vitrine */}
+    <B p={[-1.6, 1.9, 2.52]} s={[3.2, 2.2, 0.08]} c="#FFFFFF" round={0.04} />
+    <B p={[-1.6, 1.9, 2.56]} s={[2.9, 1.9, 0.06]} c={flash > 0 ? '#BFF4FF' : '#FFE3F0'} emissive={flash > 0 ? '#6FE3FF' : '#FFB3D1'} ei={0.4 + flash * 1.6} rough={0.15} round={0.02} />
+    {/* cadeira de salão e secador lá dentro */}
+    <B p={[-2.2, 1.3, 2.3]} s={[0.7, 0.9, 0.2]} c="#B5446E" round={0.08} />
+    <B p={[-1.0, 2.2, 2.3]} s={[0.7, 0.55, 0.2]} c="#C9C9D1" round={0.2} metal={0.4} />
+    {/* porta */}
+    <B p={[1.2, 1.45, 2.52]} s={[1.5, 2.6, 0.08]} c="#FFFFFF" round={0.04} />
+    <B p={[1.2, 1.4, 2.55]} s={[1.25, 2.35, 0.06]} c="#4A2E44" round={0.02} />
+    {/* toldo listrado */}
+    {Array.from({length: 8}, (_, i) => <B key={i} p={[-3.06 + i * 0.875, 3.25, 2.95]} s={[0.875, 0.12, 1.0]} r={[0.35, 0, 0]} c={i % 2 ? '#FFFFFF' : '#FF3D8B'} round={0.03} />)}
+    <B p={[0, 3.05, 3.42]} s={[7, 0.22, 0.06]} c="#FF3D8B" round={0.03} />
+    <Placa p={[0, 5.45, 2.4]} w={5.2} h={1.15} text={'SALÃO DA CIDA'} bg="#FFFFFF" fg="#E52A78" frame="#E52A78" />
+    {/* tesoura */}
+    <B p={[3.0, 5.45, 2.45]} s={[0.12, 0.9, 0.08]} r={[0, 0, 0.5]} c="#3A3340" round={0.03} />
+    <B p={[3.0, 5.45, 2.45]} s={[0.12, 0.9, 0.08]} r={[0, 0, -0.5]} c="#3A3340" round={0.03} />
+    <Arbusto p={[-3.2, 0.3, 3.1]} s={0.6} flor="#FF6FA3" />
+    <Arbusto p={[3.0, 0.3, 3.1]} s={0.6} flor="#FFD23F" />
+  </group>
+);
+
+const PLACA_PROIBIDO = 'PROIBIDO FALAR\n"SÓ MAIS 5\nMINUTINHOS"';
+export const Cidade: React.FC<{salaoFlash?: number}> = ({salaoFlash = 0}) => (
+  <group>
+    <fog attach="fog" args={['#D6EEFF', 32, 95]} />
+    <Rua len={90} crosswalk={12.5} />
+    {/* lado de cá (norte) */}
+    <Casa p={[-18, 0, -8.5]} c="#F7B7A3" roof="#C2543B" door="#2E6A8E" num="12" />
+    <Casa p={[-9, 0, -8.5]} c="#A8D8EA" roof="#3E6FA8" door="#E5484D" num="14" garage chimney={false} />
+    <Casa p={[0, 0, -8.5]} c="#FFE29A" roof="#B5462E" door="#2F7D5B" num="16" />
+    <Salao p={[9, 0, -8.5]} flash={salaoFlash} />
+    <Casa p={[18, 0, -8.5]} c="#B8E0B0" roof="#2F7D5B" door="#8A5A34" num="20" />
+    {/* lado de lá (sul) */}
+    <Casa p={[-13, 0, 8.5]} r={Math.PI} c="#D7C0F0" roof="#6A4C93" num="13" />
+    <Casa p={[-4, 0, 8.5]} r={Math.PI} c="#FFC2D6" roof="#B5446E" num="15" garage />
+    <Casa p={[5, 0, 8.5]} r={Math.PI} c="#A8D8EA" roof="#C2543B" num="17" />
+    <Casa p={[14, 0, 8.5]} r={Math.PI} c="#FFE29A" roof="#3E6FA8" num="19" />
+    {/* cercas, árvores, arbustos */}
+    {[-18, -9, 0, 18].map((x) => (
+      <group key={x}>
+        {x !== -9 && <><Cerca p={[x - 3.1, 0, -4.7]} n={3} /><Cerca p={[x - 0.35, 0, -4.7]} n={7} /></>}
+        <Arbusto p={[x + 1.2, 0, -5.6]} s={0.8} flor={['#FF6FA3', '#FFD23F', '#FF8A3D', '#FFFFFF'][Math.abs(x) % 4]} />
+        <Caixinha p={[x - 1.9, 0.24, -4.3]} c={['#2B9FE6', '#E5484D', '#3DBF6B', '#FFD23F'][Math.abs(x / 9) % 4]} />
+      </group>
+    ))}
+    {[-13.5, -4.5, 4.5, 13.5, 22.5, -22.5].map((x, i) => <Arvore key={x} p={[x, 0, -6.2]} s={0.95} tone={i} />)}
+    {[-17.5, -8.5, 9.5, 18.5].map((x, i) => <Arvore key={x} p={[x, 0, 6.2]} s={0.9} tone={i + 1} />)}
+    {[-12, 6, 24].map((x) => <Poste key={x} p={[x, 0.24, -3.4]} />)}
+    {[-2, 16].map((x) => <Poste key={x} p={[x, 0.24, 3.4]} r={Math.PI} />)}
+    <Hidrante p={[3, 0.24, -3.3]} />
+    <Semaforo p={[12.9, 0.24, 3.3]} r={-Math.PI / 2} state="red" />
+    {/* placa do proibido */}
+    <group position={[-3.2, 0.24, -3.5]}>
+      <B p={[0, 1.6, 0]} s={[0.14, 3.2, 0.14]} c="#9AA1AB" round={0.04} metal={0.5} />
+      <Placa p={[0, 3.6, 0.1]} w={2.4} h={1.7} text={PLACA_PROIBIDO} bg="#E5484D" fg="#FFFFFF" frame="#FFFFFF" />
+    </group>
+    {/* morros e nuvens no fundo */}
+    {[[-40, -55, 26], [-8, -60, 34], [25, -56, 28], [55, -60, 30]].map(([x, z, w], i) => <B key={i} p={[x, 2, z]} s={[w, 10 + i * 2, 14]} c={i % 2 ? '#8CCB6E' : '#7DBB5C'} round={5} shadow={false} rough={1} />)}
+    {[[-20, 17, -35], [6, 20, -42], [26, 15, -32], [-38, 21, -45], [40, 22, -48]].map((q, i) => <Nuvem key={i} p={q as V3} s={1.6 + (i % 3) * 0.4} />)}
+  </group>
+);
+
+// cabelo gigante da Cida (do pescoço até dentro do salão)
+const Cabelao: React.FC<{x: number; z: number; f: number}> = ({x, z, f}) => {
+  const q = 1 / K, door = -6.9, back = z - 0.45 * q, segs: React.ReactNode[] = [];
+  const L = back - door, n = Math.max(1, Math.ceil(L / 0.4));
+  for (let i = 0; i < n; i++) {
+    const zz = back - (i + 0.5) * (L / n);
+    segs.push(<B key={i} p={[x + Math.sin(i * 0.9 + f / 6) * 0.08, 0.07, zz]} s={[0.74 * q, 0.1, L / n + 0.03]} c={i % 2 ? '#5A2E1E' : '#673622'} round={0.04} shadow={false} />);
+  }
+  return (
+    <group>
+      <B p={[x, 2.88 * q, z]} s={[0.78 * q, 0.3 * q, 0.78 * q]} c="#5A2E1E" round={0.06} />
+      <B p={[x, 1.45 * q, back]} s={[0.76 * q, 2.8 * q, 0.2 * q]} c="#5A2E1E" round={0.04} />
+      {segs}
+    </group>
+  );
+};
+
+// ---------- overlays ----------
+const Flash: React.FC<{at: number; f: number}> = ({at, f}) => {
+  const o = interpolate(f, [at, at + 2, at + 9], [0, 0.85, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return o > 0 ? <AbsoluteFill style={{background: `rgba(220,248,255,${o})`}} /> : null;
+};
+const Bolha: React.FC<{at: number; until: number; x: number; y: number; text?: string; r?: number; tail?: 'l' | 'r'}> = ({at, until, x, y, text = 'SÓ MAIS 5\nMINUTINHOS...', r = -4, tail = 'l'}) => {
+  const f = useCurrentFrame();
+  if (f < at || f >= until) return null;
+  const s = pop(f, at, 9);
+  return (
+    <div style={{position: 'absolute', left: x, top: y, transform: `scale(${s}) rotate(${r}deg)`, transformOrigin: tail === 'l' ? '10% 100%' : '90% 100%', filter: stickerFx(5)}}>
+      <div style={{background: '#fff', border: `8px solid ${P2.ink}`, borderRadius: 60, padding: '22px 44px', fontFamily: F2, fontSize: 66, lineHeight: 1.0, color: P2.ink, textAlign: 'center', whiteSpace: 'pre'}}>{text}</div>
+      <div style={{position: 'absolute', bottom: -40, [tail === 'l' ? 'left' : 'right']: 70, width: 0, height: 0, borderLeft: '26px solid transparent', borderRight: '26px solid transparent', borderTop: `48px solid ${P2.ink}`}} />
+      <div style={{position: 'absolute', bottom: -26, [tail === 'l' ? 'left' : 'right']: 79, width: 0, height: 0, borderLeft: '17px solid transparent', borderRight: '17px solid transparent', borderTop: '34px solid #fff'}} />
+    </div>
+  );
+};
+const Stamp: React.FC<{at: number; until?: number; x: number; y: number; text: string; color?: string; size?: number; r?: number}> = ({at, until = 99999, x, y, text, color = '#E5484D', size = 120, r = -10}) => {
+  const f = useCurrentFrame();
+  if (f < at || f >= until) return null;
+  const s = Math.max(1, 2.2 - (f - at) * 0.3);
+  return <div style={{position: 'absolute', left: x, top: y, transform: `translateX(-50%) scale(${s}) rotate(${r}deg)`, border: `12px solid ${color}`, borderRadius: 22, padding: '0 36px', fontSize: size, fontFamily: F2, color, background: 'rgba(255,255,255,0.92)', whiteSpace: 'nowrap', filter: stickerFx(5)}}>{text}</div>;
+};
+/** calendário que corre os anos */
+const Ano: React.FC<{at: number; until: number; from: number; to: number; dur: number; label?: string}> = ({at, until, from, to, dur, label}) => {
+  const f = useCurrentFrame();
+  if (f < at || f >= until) return null;
+  const y = Math.round(interpolate(f, [at + 4, at + 4 + dur], [from, to], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}));
+  const done = y === to;
+  const s = pop(f, at, 9) * (done ? 1 + Math.max(0, 0.25 - (f - at - 4 - dur) * 0.05) : 1);
+  return (
+    <div style={{position: 'absolute', left: 540, top: 250, transform: `translateX(-50%) scale(${s}) rotate(${done ? -5 : 3}deg)`, filter: stickerFx(6), textAlign: 'center', fontFamily: F2}}>
+      <div style={{width: 470, background: '#fff', border: `9px solid ${P2.ink}`, borderRadius: 34, overflow: 'hidden'}}>
+        <div style={{background: '#E5484D', color: '#fff', fontSize: 62, padding: '6px 0', borderBottom: `9px solid ${P2.ink}`, WebkitTextStroke: `5px ${P2.ink}`, paintOrder: 'stroke fill'}}>{label ?? 'ANO'}</div>
+        <div style={{fontSize: 190, color: done ? '#E5484D' : P2.ink, lineHeight: 1.05}}>{y}</div>
+      </div>
+    </div>
+  );
+};
+
+// ---------- composição ----------
+export const K = 1.5; // cidade 1.5x maior que o boneco (porta > boneco)
+/** coisa em escala de gente dentro da cidade escalada */
+export const Hum: React.FC<{p: V3; r?: number; children: React.ReactNode}> = ({p, r = 0, children}) => <group position={p} rotation={[0, r, 0]} scale={1 / K}>{children}</group>;
+
+export const Cinco: React.FC = () => {
+  const f = useCurrentFrame();
+  const {width, height} = useVideoConfig();
+  const base = useR6();
+  const sc = sceneAt(f);
+  const ice = (at: number) => interpolate(f, [at, at + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const speaking = (spk: string, i0 = 0, i1 = W.length - 1) => W.slice(i0, i1 + 1).some((w) => w.spk === spk && f >= sec(w.start - 0.03) && f <= sec(w.end + 0.03)) && Math.floor(f / 3) % 2 === 0;
+  const shake = sc === 'mae' && speaking('c') ? 0.08 : 0;
+  // câmera na cidade: chaves em coordenadas da cidade
+  
+  let scene: React.ReactNode = null;
+  if (base) {
+    if (sc === 'rua') {
+      const wz = (x0: number, v: number) => x0 + (f / FPS) * v;
+      scene = <>
+        <Luz />
+        <group scale={K}>
+          <Cidade />
+          <Hum p={[wz(-7, 1.1), 0.24, -3.4]} r={Math.PI / 2}><P base={base} look={LOOK.v1} p={[0, 0, 0]} pose={{walk: 1}} expr="feliz" blink={blinkAt(f, 1)}><Cabelo c="#2A1E1A" /></P></Hum>
+          <Hum p={[wz(5, -1.0), 0.24, 3.7]} r={-Math.PI / 2}><P base={base} look={LOOK.v2} p={[0, 0, 0]} pose={{walk: 1}} blink={blinkAt(f, 2)}><Bone2 c="#2B9FE6" /></P></Hum>
+          <Hum p={[-1.4, 0.24, -4.1]} r={0.2}><P base={base} look={LOOK.v3} p={[0, 0, 0]} pose={{armR: [0, 0, -2.5 + Math.sin(f / 3) * 0.3]}} expr="feliz" blink={blinkAt(f, 3)}><Coque /></P></Hum>
+        </group>
+        <Cam f={f} keys={[cc(0, [-2, 1.5, -4], 22, 34, 26, 50), cc(t(3), [-3.2, 3.2, -3.5], 15, 8, 9), cc(S.rua[1], [-3.2, 3.4, -3.5], 5, 5, 7)]} />
+      </>;
+    } else if (sc === 'viz') {
+      const k = ice(FZ_VIZ);
+      const ff = Math.min(f, FZ_VIZ);
+      const yawn = f >= t(9) - 4;
+      scene = <>
+        <Luz />
+        <group scale={K}>
+          <Cidade />
+          <Hum p={[1.3, 0.24, -3.6]}>
+            <P base={base} look={LOOK.viz} p={[0, 0, 0]} expr={yawn ? 'grito' : 'normal'} blink={yawn || blinkAt(ff, 4)}
+              pose={yawn ? {armL: [0, 0, 2.7], armR: [0, 0, -2.7], head: [-0.15, 0, 0], torso: [-0.05, 0, 0]} : {armR: [-0.4, 0, -0.2]}}><Cabelo c="#1A1414" tall={0.24} /></P>
+            <Gelo p={[0, 0, 0]} s={[2.1, 4.1, 1.4]} k={k} />
+          </Hum>
+        </group>
+        <Cam f={f} keys={[cc(S.viz[0], [1.3, 1.3, -3.6], 25, 8, 6.5), cc(FZ_VIZ, [1.3, 1.3, -3.6], 10, 5, 5.2), cc(FZ_VIZ + 5, [1.3, 1.4, -3.6], 5, 10, 6.0), cc(S.viz[1], [1.3, 1.4, -3.6], -15, 14, 6.8)]} />
+      </>;
+    } else if (sc === 'jef') {
+      const k = ice(FZ_JEF);
+      scene = <>
+        <Luz inside sun={[6, 14, 10]} />
+        <Quarto ring={f < FZ_JEF} poster="ZZZ" wall="#CFE8C8" sleeper blanket="#7FB3FF" />
+        <Cam f={f} keys={[ck(S.jef[0], [-2.4, 1.4, -3.0], 50, 45, 7), ck(t(17), [-3.0, 1.6, -3.8], 40, 55, 4), ck(FZ_JEF, [-3.1, 1.6, -3.9], 30, 60, 3.2), ck(S.jef[1], [-3.1, 1.6, -3.9], 30, 60, 3.8)]} />
+        <P base={base} look={LOOK.jef} lie p={[-3.2, 1.5, -1.73]} expr={f >= t(17) ? 'normal' : 'dor'} blink={f < FZ_JEF} talk={f < FZ_JEF && speaking('n', 17, 19)}
+          pose={{armL: [0, 0, f < t(17) ? 1.0 + Math.sin(f / 4) * 0.2 : 0.5]}}><Cabelo c="#3A2A1A" tall={0.2} /></P>
+        <Gelo p={[-3.2, 0.95, -2.6]} s={[3.3, 1.4, 5.3]} k={k} />
+      </>;
+    } else if (sc === 'jef2') {
+      scene = <>
+        <Luz inside sun={[6, 14, 10]} warm="#FFE6C0" />
+        <Quarto dusty poster="ZZZ" wall="#BFCBB8" blanket="#7FB3FF" />
+        <Cam f={f} keys={[ck(S.jef2[0], [-1.6, 1.5, -1.4], 0, 6, 5.0), ck(t(22), [-1.6, 1.9, -1.4], 0, 4, 3.6), ck(cut(23), [0.15, 1.4, -1.5], 0, 8, 9), ck(S.jef2[1], [1.9, 1.7, -1.6], -10, 5, 4.5)]} />
+        <P base={base} look={LOOK.jef} p={[-1.6, 0, -1.4]} r={0.25} expr="susto" blink={false} pose={{armL: [0, 0, 0.5], armR: [0, 0, -0.5]}}>
+          <Cabelo c="#3A2A1A" tall={0.2} /><Barba len={1.3} /><Teia p={[0.5, 2.1, 0.3]} s={0.3} />
+        </P>
+        <P base={base} look={LOOK.chefe} p={[1.9, 0, -1.6]} r={-0.4} expr="bravo" blink={blinkAt(f, 5)}
+          pose={{armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], legR: [Math.max(0, Math.sin(f / 2.2)) * -0.25, 0, 0]}}>
+          <Cabelo c="#C9C9D1" tall={0.12} /><Gravata /><Barba len={1.15} /><Teia p={[-0.5, 2.6, 0.3]} s={0.3} />
+        </P>
+      </>;
+    } else if (sc === 'salao') {
+      const out = f >= t(35);
+      const cz = interpolate(f, [t(35), t(38) + 6], [-6.9, -3.6], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+      const walking = f >= t(35) && f < t(38) + 6;
+      const fl = interpolate(f, [t(34), t(34) + 3, t(34) + 14], [0, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+      scene = <>
+        <Luz />
+        <group scale={K}>
+          <Cidade salaoFlash={fl} />
+          {out && <>
+            <Hum p={[10.2, 0.24, cz]}><P base={base} look={LOOK.cida} p={[0, 0, 0]} expr="feliz" blink={blinkAt(f, 6)} pose={{walk: walking ? 0.8 : 0}} /></Hum>
+            <group position={[0, 0.24, 0]}><Cabelao x={10.2} z={cz} f={f} /></group>
+          </>}
+        </group>
+        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(35) + 2, [10.2, 1.0, -5.5], 15, 8, 5.5), cc(t(38), [10.2, 0.9, -4.0], 20, 10, 5.5), cc(t(39) + 6, [10.2, 0.3, -5.0], 70, 22, 5.5), cc(S.salao[1], [10.2, 0.2, -6.0], 80, 25, 6.5)]} />
+      </>;
+    } else if (sc === 'moto') {
+      const k = ice(FZ_MOTO);
+      scene = <>
+        <Luz />
+        <group scale={K}>
+          <Cidade />
+          <Hum p={[9.6, 0.05, 1.5]}>
+            <Moto p={[0, 0, 0]} c="#E5484D" />
+            <P base={base} look={LOOK.moto} p={[-0.3, 0.55, 0]} r={Math.PI / 2} blink={f < FZ_MOTO && f > t(44) - 6} talk={f < FZ_MOTO && speaking('n', 44, 46)}
+              pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], armL: [-1.2, 0, 0], armR: [-1.2, 0, 0]}}><Capacete /></P>
+            <Gelo p={[0, -0.05, 0]} s={[3.6, 3.9, 1.6]} k={k} />
+          </Hum>
+        </group>
+        <Cam f={f} keys={[cc(S.moto[0], [10.6, 2.6, 2.0], -55, 8, 9, 50), cc(FZ_MOTO, [9.6, 1.1, 1.5], -35, 6, 4.5), cc(S.moto[1], [9.6, 1.1, 1.5], -30, 8, 5)]} />
+      </>;
+    } else if (sc === 'pizza') {
+      scene = <>
+        <Luz />
+        <group scale={K}>
+          <Cidade />
+          <Hum p={[-10.08, 0.3, -5.4]}>
+            <P base={base} look={LOOK.cli} p={[0, 0, 0]} expr="bravo" blink={blinkAt(f, 7)} pose={{armL: [0, 0, 0.6], armR: [0, 0, -0.6]}}>
+              <Cabelo c="#C9C9D1" tall={0.14} /><Barba len={1.6} /><Teia p={[0.55, 2.0, 0.3]} s={0.35} />
+            </P>
+          </Hum>
+          <Hum p={[-10.08, 0.24, -4.2]} r={Math.PI}>
+            <P base={base} look={LOOK.moto} p={[0, 0, 0]} expr="feliz" blink={blinkAt(f, 8)} pose={{armL: [-1.4, 0, -0.25], armR: [-1.4, 0, 0.25]}}>
+              <Capacete />
+              <group position={[0, 2.1, 1.15]}>
+                <B p={[0, 0, 0]} s={[1.3, 0.3, 1.3]} c="#F3E2C0" round={0.04} />
+                <Placa p={[-0.68, 0, 0]} r={[0, -Math.PI / 2, 0]} w={1.0} h={0.22} text="PIZZA" bg="#E5484D" fg="#FFFFFF" frame="#F3E2C0" />
+                <Placa p={[0, 0.12, 0]} r={[-Math.PI / 2, 0, 0]} w={0.9} h={0.45} text="PIZZA" bg="#E5484D" fg="#FFFFFF" frame="#E9C48F" />
+                <Teia p={[0.4, 0.25, 0.4]} s={0.35} r={[-Math.PI / 2, 0, 0]} />
+              </group>
+            </P>
+          </Hum>
+          <Hum p={[-6.8, 0.05, -1.6]}>
+            <Moto p={[0, 0, 0]} c="#E5484D" />
+            <B p={[0, 0.4, 0]} s={[2.6, 0.5, 1.2]} c="#BFEFFF" opacity={0.5} round={0.2} shadow={false} />
+          </Hum>
+        </group>
+        <Cam f={f} keys={[cc(S.pizza[0], [-10.08, 1.2, -4.8], 65, 10, 6), cc(t(51), [-10.08, 1.3, -4.8], 78, 6, 4.8), cc(S.pizza[1], [-10.08, 1.35, -4.8], 82, 6, 4.3)]} />
+      </>;
+    } else if (sc === 'eu') {
+      const crossed = f >= t(57);
+      const wag = f >= t(59);
+      scene = <>
+        <Luz />
+        <group scale={K}>
+          <Cidade />
+          <Hum p={[0, 0.05, 0.8]}>
+            <P base={base} look={LOOK.eu} p={[0, 0, 0]} oculos={crossed} expr={crossed ? 'feliz' : 'normal'} blink={blinkAt(f, 9)}
+              pose={wag ? {armL: [-1.3, 0, -0.9], armR: [-0.4, 0, -2.5 + Math.sin(f / 2) * 0.3]} : crossed ? {armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], head: [0, 0.15, 0]} : {}}><Bone2 c="#2B9FE6" /></P>
+          </Hum>
+          <Hum p={[-1.9, 0.05, -0.9]} r={0.3}>
+            <P base={base} look={LOOK.viz} p={[0, 0, 0]} expr="grito" blink pose={{armL: [0, 0, 2.7], armR: [0, 0, -2.7]}}><Cabelo c="#1A1414" tall={0.24} /></P>
+            <Gelo p={[0, 0, 0]} s={[2.1, 4.1, 1.4]} />
+          </Hum>
+          <Hum p={[2.0, 0.05, -0.7]} r={-0.3}>
+            <P base={base} look={LOOK.v1} p={[0, 0, 0]} expr="dor" pose={{armR: [-1.5, 0, 0]}}><Cabelo c="#2A1E1A" /></P>
+            <Gelo p={[0, 0, 0.5]} s={[2.4, 3.2, 2.2]} />
+          </Hum>
+          <Hum p={[-3.6, 0.24, -3.5]} r={0.2}>
+            <P base={base} look={LOOK.v3} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.6, 0, -0.6], armR: [-2.6, 0, 0.6]}}><Coque /></P>
+            <Gelo p={[0, 0, 0]} s={[2.2, 3.5, 2.0]} />
+          </Hum>
+          <Hum p={[3.5, 0.24, -3.5]} r={-0.5}><P base={base} look={LOOK.v2} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.5, 0, -0.55], armR: [-2.5, 0, 0.55]}}><Bone2 c="#E5484D" /></P></Hum>
+          <Hum p={[-2.9, 0.05, 2.1]} r={0.6}><P base={base} look={LOOK.cli} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.5, 0, -0.55], armR: [-2.5, 0, 0.55]}}><Cabelo c="#7A3E2A" tall={0.2} /></P></Hum>
+        </group>
+        <Cam f={f} keys={[cc(S.eu[0], [0, 1.1, -0.5], 0, 18, 9, 50), cc(t(57) - 3, [0, 1.2, 0.8], -5, 8, 6), cc(t(57) + 4, [0, 1.5, 0.8], 0, 4, 3.2), cc(S.eu[1], [0, 1.5, 0.8], 8, 4, 3.0)]} />
+      </>;
+    } else if (sc === 'mae') {
+      const sh = speaking('c');
+      scene = <>
+        <Luz inside sun={[6, 14, 10]} />
+        <Quarto ring sleeper poster="GOL!" />
+        <Cam f={f} keys={[ck(S.mae[0], [-1.6, 1.6, -2.8], 58, 24, 6.5), ck(t(65), [2.2, 1.9, -0.6], -50, 6, 4.0), ck(S.mae[1], [2.2, 2.0, -0.6], -45, 6, 3.5)]} shake={shake} />
+        <P base={base} look={LOOK.eu} lie p={[-3.2, 1.5, -1.73]} expr="normal" blink><Bone2 c="#2B9FE6" /></P>
+        <P base={base} look={LOOK.mae} p={[2.2, 0, -0.6]} r={-Math.PI / 2 + 0.35} expr="grito" talk={sh} blink={false}
+          pose={f < t(65) ? {armL: [0, 0, 0.6], armR: [-1.6, 0, 0]} : {armL: [0, 0, 0.6], armR: [0, 0, -0.6], torso: [0.08, 0, 0]}}><Coque /></P>
+      </>;
+    } else {
+      const k = ice(FZ_FIM);
+      const live = f < FZ_FIM;
+      scene = <>
+        <Luz inside sun={[6, 14, 10]} />
+        <Quarto ring={live} sleeper poster="GOL!" />
+        <Cam f={f} keys={[[S.fim[0], [-2.2, 4.4, -2.6], [-3.2, 1.75, -4.15], 40], [FZ_FIM, [-2.8, 3.6, -3.4], [-3.2, 1.8, -4.15], 38], [FZ_FIM + 6, [-2.4, 4.4, -2.6], [-3.2, 1.6, -3.9], 44], [CINCO_DURATION, [-2.1, 4.8, -2.2], [-3.2, 1.5, -3.7], 46]]} />
+        <P base={base} look={LOOK.eu} lie p={[-3.2, 1.5, -1.73]} expr={live ? 'normal' : 'susto'} blink={live} talk={live ? speaking('n', 69, 72) || (f >= t(72) && Math.floor(f / 3) % 2 === 0) : true}><Bone2 c="#2B9FE6" /></P>
+        <P base={base} look={LOOK.mae} p={[2.2, 0, -0.6]} r={-Math.PI / 2 + 0.35} expr="bravo" pose={{armL: [0, 0, 0.6], armR: [0, 0, -0.6]}}><Coque /></P>
+        <Gelo p={[-3.2, 0.95, -2.6]} s={[3.3, 1.4, 5.3]} k={k} />
+      </>;
+    }
+  }
+
+  return (
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, #5DB8F5 0%, #9FD6FA 45%, #D6EEFF 70%)', fontFamily: F2}}>
+      <Audio src={staticFile('cinco/mix.wav')} />
+      {base && <ThreeCanvas width={width} height={height} shadows gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05}}>{scene}</ThreeCanvas>}
+
+      {/* overlays por cena */}
+      <Stamp at={t(3)} until={S.rua[1]} x={540} y={250} text="PROIBIDO!" />
+      <Ano at={t(13) - 2} until={S.viz[1]} from={2026} to={2031} dur={sec(0.9)} label="CONGELADO ATÉ" />
+      <Bolha at={t(17)} until={FZ_JEF} x={110} y={330} />
+      <Ano at={t(22) - 4} until={cut(23)} from={2026} to={2031} dur={sec(0.5)} label="ACORDOU EM" />
+      {f < S.jef2[1] && <Big2 at={t(28)} top={300} size={130} color="#fff" shadow="#E5484D">AINDA PUT*</Big2>}
+      <Bolha at={t(32)} until={t(35)} x={90} y={380} text={'SÓ MAIS 5\nMINUTINHOS...'} />
+      <Bolha at={t(44)} until={FZ_MOTO + 6} x={380} y={380} tail="r" r={4} />
+      <Ano at={t(51) - 4} until={S.pizza[1]} from={2024} to={2029} dur={sec(0.5)} label="PIZZA CHEGOU EM" />
+      {f < S.eu[1] && <Big2 at={t(57)} top={260} size={150} color={P2.yellow} shadow={P2.magenta}>MENOS EU</Big2>}
+      <Stamp at={FZ_FIM + 7} x={540} y={300} text="5 ANOS" size={160} r={-8} />
+
+      {[FZ_VIZ, FZ_JEF, FZ_MOTO, FZ_FIM].map((a) => <Flash key={a} at={a} f={f} />)}
+      <Captions />
+      <Grain halftone={0.04} grain={0.06} />
+    </AbsoluteFill>
+  );
+};
