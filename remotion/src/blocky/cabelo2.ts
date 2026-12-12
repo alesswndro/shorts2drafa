@@ -8,8 +8,8 @@ import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
  * franja em pontas, mechas (sulcos) e mechas longas opcionais.
  */
 const C = new THREE.Vector3(0, 2.47, 0);
-const RA = 0.335, NH = 3.2, NV = 2.8;
-const headR = (d: THREE.Vector3) => {
+export const RA = 0.335, NH = 2.25, NV = 3.6;
+export const headR = (d: THREE.Vector3) => {
   const h = Math.pow(Math.pow(Math.abs(d.x) / RA, NH) + Math.pow(Math.abs(d.z) / RA, NH), NV / NH) + Math.pow(Math.abs(d.y) / RA, NV);
   return Math.pow(h, -1 / NV);
 };

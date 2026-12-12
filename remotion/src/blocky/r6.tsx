@@ -4,7 +4,7 @@ import * as THREE from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 import {clone as skClone} from 'three/examples/jsm/utils/SkeletonUtils.js';
 import {buildBodyUV, paintOutfit, Outfit} from './roupa';
-import {buildHair, hairBump, HAIR, HairDef} from './cabelo2';
+import {buildHair, hairBump, HAIR, HairDef, headR, RA, NH, NV} from './cabelo2';
 
 const hairCache = new Map<string, THREE.BufferGeometry>();
 const hairGeo = (d: HairDef) => { const k = JSON.stringify(d); if (!hairCache.has(k)) hairCache.set(k, buildHair(d)); return hairCache.get(k)!; };
@@ -83,7 +83,7 @@ const INK = '#1B1820';
 const drawFace = (ctx: CanvasRenderingContext2D, skin: string, F: FaceP, oculos = false, talk = false, blink = false) => {
   ctx.fillStyle = skin; ctx.fillRect(0, 0, 1024, 1024);
   ctx.save();
-  ctx.translate(FACE.cx, FACE.cy); ctx.scale(1, -1);
+  ctx.translate(FACE.cx, FACE.cy); ctx.scale(1.22, -1.22);
   ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = INK; ctx.fillStyle = INK;
   const open = blink ? 0 : F.eyeOpen;
   // bochechas
@@ -151,6 +151,22 @@ const drawFace = (ctx: CanvasRenderingContext2D, skin: string, F: FaceP, oculos 
   ctx.restore();
 };
 
+/** arredonda a cabeça (caixa → cilindro de cantos redondos), mesma forma que o cabelo usa */
+const HC = new THREE.Vector3(0, 2.5, 0), HS = 0.599 / RA;
+const roundHead = (g0: THREE.BufferGeometry) => {
+  const g = g0.clone(); const P = g.attributes.position, N = g.attributes.normal;
+  const F = (x: number, y: number, z: number) => Math.pow(Math.pow(Math.abs(x), NH) + Math.pow(Math.abs(z), NH), NV / NH) + Math.pow(Math.abs(y), NV);
+  const v = new THREE.Vector3(), e = 1e-3;
+  for (let i = 0; i < P.count; i++) {
+    v.fromBufferAttribute(P, i).sub(HC).divideScalar(HS);
+    const d = v.clone().normalize(); const r = headR(d); const q = d.multiplyScalar(r);
+    const n = new THREE.Vector3(F(q.x + e, q.y, q.z) - F(q.x - e, q.y, q.z), F(q.x, q.y + e, q.z) - F(q.x, q.y - e, q.z), F(q.x, q.y, q.z + e) - F(q.x, q.y, q.z - e)).normalize();
+    q.multiplyScalar(HS).add(HC); P.setXYZ(i, q.x, q.y, q.z); if (N) N.setXYZ(i, n.x, n.y, n.z);
+  }
+  P.needsUpdate = true; if (N) N.needsUpdate = true; g.computeBoundingBox(); g.computeBoundingSphere();
+  return g;
+};
+
 // índices de junta no skin: 1 tronco, 2 cabeça, 4 braço E, 6 braço D, 8 perna E, 10 perna D
 const partOf = (j: number) => (j === 4 || j === 5 ? 'arm' : j === 6 || j === 7 ? 'arm' : j === 8 || j === 9 || j === 10 || j === 11 ? 'leg' : 'torso');
 
@@ -181,6 +197,7 @@ export const R6: React.FC<{base: THREE.Group | null; hair?: Acc | null; outfit?:
       if (o.isSkinnedMesh) {
         o.castShadow = o.receiveShadow = true; o.frustumCulled = false;
         if (o.material.name === 'Head1Mtl') {
+          o.geometry = roundHead(o.geometry);
           o.material = new THREE.MeshStandardMaterial({map: tex, roughness: 0.5});
         } else if (outfit) {
           const g = o.geometry.clone(); o.geometry = g;
