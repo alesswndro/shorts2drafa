@@ -198,19 +198,20 @@ export const Cidade: React.FC<{salaoFlash?: number}> = ({salaoFlash = 0}) => (
 
 // cabelo gigante da Cida (do pescoço até dentro do salão)
 const Cabelao: React.FC<{x: number; z: number; f: number}> = ({x, z, f}) => {
-  const q = 1 / K, door = -6.9, back = z - 0.45 * q, segs: React.ReactNode[] = [];
-  const L = back - door, n = Math.max(1, Math.ceil(L / 0.4));
-  for (let i = 0; i < n; i++) {
-    const zz = back - (i + 0.5) * (L / n);
-    segs.push(<B key={i} p={[x + Math.sin(i * 0.9 + f / 6) * 0.08, 0.07, zz]} s={[0.74 * q, 0.1, L / n + 0.03]} c={i % 2 ? '#5A2E1E' : '#673622'} round={0.04} shadow={false} />);
-  }
-  return (
-    <group>
-      <B p={[x, 1.3 * q, back]} s={[0.7 * q, 2.5 * q, 0.2 * q]} c="#5A2E1E" round={0.04} />
-      {segs}
-    </group>
-  );
+  const q = 1 / K, door = -6.9, back = z - 0.3 * q;
+  const ph = Math.round(f / 2);
+  const geo = React.useMemo(() => {
+    const pts: THREE.Vector3[] = [new THREE.Vector3(x, 1.55 * q, back), new THREE.Vector3(x, 0.8 * q, back - 0.12 * q), new THREE.Vector3(x, 0.12, back - 0.45 * q)];
+    const L = back - 0.45 * q - door, n = Math.max(2, Math.ceil(L / 0.5));
+    for (let i = 1; i <= n; i++) pts.push(new THREE.Vector3(x + Math.sin(i * 1.1 + ph / 3) * 0.12, 0.1, back - 0.45 * q - (L * i) / n));
+    const curve = new THREE.CatmullRomCurve3(pts);
+    return new THREE.TubeGeometry(curve, 24 + n * 6, 0.26 * q, 14, false);
+  }, [x, back, ph]);
+  return <mesh geometry={geo} castShadow receiveShadow scale={[1, 1, 1]}>
+    <meshStandardMaterial color="#5A2E1E" roughness={0.5} bumpMap={hairBump()} bumpScale={1.6} />
+  </mesh>;
 };
+
 
 // ---------- overlays ----------
 const Flash: React.FC<{at: number; f: number}> = ({at, f}) => {
@@ -339,7 +340,7 @@ export const Cinco: React.FC = () => {
             <group position={[0, 0.24, 0]}><Cabelao x={10.2} z={cz} f={f} /></group>
           </>}
         </group>
-        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(36) + 4, [10.2, 1.8, cz], 15, 4, 2.8, 34), cc(t(38), [10.2, 1.6, cz], 20, 6, 3.8, 34), cc(t(39) + 6, [10.2, 0.3, -5.0], 70, 22, 5.5), cc(S.salao[1], [10.2, 0.2, -6.0], 80, 25, 6.5)]} />
+        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(36) + 4, [10.2, 1.8, cz], 15, 4, 2.8, 34), cc(t(38), [10.2, 1.6, cz], 20, 6, 3.8, 34), cc(t(39) + 6, [10.2, 0.9, -4.9], 32, 22, 8.0, 38), cc(S.salao[1], [10.2, 0.8, -5.0], 40, 26, 8.8, 38)]} />
       </>;
     } else if (sc === 'moto') {
       const k = ice(FZ_MOTO);
