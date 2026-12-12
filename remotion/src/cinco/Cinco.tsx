@@ -6,8 +6,9 @@ import align from './align.json';
 import {FPS} from '../theme';
 import {pop} from '../components/anim';
 import {F2, P2, stickerFx, Grain, Big2, makeCaptions2, Chunk2} from '../components/estilo2';
-import {R6, useR6, Expr, Look, Pose} from '../blocky/r6';
-import {Hair} from '../blocky/cabelos';
+import {R6, useR6, Expr, Pose, FaceP} from '../blocky/r6';
+import {Outfit} from '../blocky/roupa';
+import {EffectComposer, DepthOfField, Vignette, BrightnessContrast, HueSaturation, Bloom, Noise} from '@react-three/postprocessing';
 import {B, Placa, CamRig, Luz, Arvore, Arbusto, Cerca, Casa, Rua, Poste, Hidrante, Caixinha, Nuvem, Semaforo, Moto, Gelo, Teia, Quarto} from '../blocky/cidade';
 
 type V3 = [number, number, number];
@@ -68,36 +69,53 @@ const ck = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40,
   return [fr, [T[0] + d * Math.cos(pt) * Math.sin(y), T[1] + d * Math.sin(pt), T[2] + d * Math.cos(pt) * Math.cos(y)], T, fov];
 };
 export const cc = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40) => ck(fr, tg, yaw, pitch, V, fov, 1.5);
-const Cam: React.FC<{f: number; keys: CK[]; shake?: number}> = ({f, keys, shake = 0}) => {
+/** câmera + lente: tremida de mão leve, foco no alvo (fundo desfocado), grade de cor */
+const Cam: React.FC<{f: number; keys: CK[]; shake?: number; blur?: number; warm?: boolean}> = ({f, keys, shake = 0, blur = 5, warm = false}) => {
   const c = camAt(f, keys);
-  const sx = shake ? Math.sin(f * 2.7) * shake : 0, sy = shake ? Math.cos(f * 3.3) * shake : 0;
-  return <CamRig pos={[c.pos[0] + sx, c.pos[1] + sy, c.pos[2]]} look={c.look} fov={c.fov} />;
+  const d = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
+  const hand = 0.004 * d;
+  const sx = Math.sin(f * 0.11) * hand + Math.sin(f * 0.37) * hand * 0.5 + (shake ? Math.sin(f * 2.7) * shake : 0);
+  const sy = Math.cos(f * 0.13) * hand * 0.7 + (shake ? Math.cos(f * 3.3) * shake : 0);
+  return <>
+    <CamRig pos={[c.pos[0] + sx, c.pos[1] + sy, c.pos[2]]} look={c.look} fov={c.fov} />
+    <EffectComposer multisampling={0}>
+      <DepthOfField worldFocusDistance={d} worldFocusRange={Math.max(0.9, d * 0.32)} bokehScale={blur} />
+      <Bloom intensity={0.25} luminanceThreshold={0.85} />
+      <HueSaturation saturation={warm ? -0.02 : -0.06} />
+      <BrightnessContrast contrast={0.08} />
+      <Vignette offset={0.3} darkness={0.55} />
+      <Noise opacity={0.035} />
+    </EffectComposer>
+  </>;
 };
 
 // ---------- personagens ----------
 export const blinkAt = (f: number, seed: number) => (f + seed * 37) % 97 < 4;
-export const LOOK: Record<string, Look> = {
-  eu: {skin: '#C68B5E', shirt: '#FFD23F', pants: '#2C3E66'},
-  viz: {skin: '#8A5634', shirt: '#3DBF6B', pants: '#3A3A48'},
-  jef: {skin: '#E2B48A', shirt: '#7FB3FF', pants: '#7FB3FF', sleeves: true},
-  chefe: {skin: '#E8A87C', shirt: '#FFFFFF', pants: '#2B2733', sleeves: true},
-  cida: {skin: '#C68B5E', shirt: '#E86F9E', pants: '#6A4C93'},
-  moto: {skin: '#8A5634', shirt: '#E5484D', pants: '#2B2733'},
-  cli: {skin: '#F2C9A0', shirt: '#8BC48A', pants: '#4A5A78'},
-  mae: {skin: '#B97A50', shirt: '#B5446E', pants: '#2C3E66', sleeves: true},
-  v1: {skin: '#F2C9A0', shirt: '#FF8A3D', pants: '#3A3A48'},
-  v2: {skin: '#6B4226', shirt: '#2B9FE6', pants: '#E8E2D0'},
-  v3: {skin: '#E2B48A', shirt: '#D7C0F0', pants: '#6A4C93'},
+export type CharDef = {o: Outfit; h?: {style: string; c: string}};
+const jeans = (c = '#2F4566', shoes = '#F2F2F2') => ({kind: 'jeans' as const, c, shoes});
+export const CH: Record<string, CharDef> = {
+  eu: {o: {skin: '#C68B5E', top: {kind: 'moletom', c: '#3E5A8C', c2: '#EDEDED'}, bottom: jeans()}, h: {style: 'franja', c: '#1E1A22'}},
+  euP: {o: {skin: '#C68B5E', top: {kind: 'pijama', c: '#5B8FD9', c2: '#DCE9FF'}, bottom: {kind: 'pijama', c: '#5B8FD9'}}, h: {style: 'baguncado', c: '#1E1A22'}},
+  viz: {o: {skin: '#8A5634', top: {kind: 'camiseta', c: '#3DBF6B', logo: '9', c3: '#FFFFFF'}, bottom: {kind: 'bermuda', c: '#3A3A48', shoes: '#F2F2F2'}}, h: {style: 'blackpower', c: '#1E1512'}},
+  jef: {o: {skin: '#E2B48A', top: {kind: 'pijama', c: '#7FB3FF', c2: '#E8F1FF'}, bottom: {kind: 'pijama', c: '#7FB3FF'}}, h: {style: 'baguncado', c: '#3A2A1A'}},
+  chefe: {o: {skin: '#E8A87C', top: {kind: 'social', c: '#F4F4F4', tie: '#C0392B'}, bottom: {kind: 'calca', c: '#2B2733', shoes: '#1A1A1A'}}, h: {style: 'careca', c: '#B9B9C2'}},
+  cida: {o: {skin: '#C68B5E', top: {kind: 'vestido', c: '#E86F9E', c2: '#FFFFFF'}, bottom: {kind: 'saia', c: '#E86F9E', shoes: '#8A2E55'}}, h: {style: 'longo', c: '#5A2E1E'}},
+  moto: {o: {skin: '#8A5634', top: {kind: 'jaqueta', c: '#E5484D', c2: '#F2F2F2'}, bottom: {kind: 'calca', c: '#2B2733', shoes: '#1A1A1A'}}},
+  cli: {o: {skin: '#F2C9A0', top: {kind: 'xadrez', c: '#4E8F55', c2: '#1F2E22'}, bottom: jeans('#4A5A78', '#6B3A2A')}, h: {style: 'curto', c: '#D8D8E0'}},
+  mae: {o: {skin: '#B97A50', top: {kind: 'listrada', c: '#2BA59A', c2: '#F4F1E8'}, bottom: {kind: 'calca', c: '#26324A', shoes: '#6B3A2A'}}, h: {style: 'coque', c: '#3A2418'}},
+  v1: {o: {skin: '#F2C9A0', top: {kind: 'camiseta', c: '#FF8A3D', logo: '7', c3: '#2B2733'}, bottom: jeans()}, h: {style: 'topete', c: '#2A1E1A'}},
+  v2: {o: {skin: '#6B4226', top: {kind: 'moletom', c: '#C0392B', c2: '#F2F2F2'}, bottom: {kind: 'calca', c: '#E8E2D0', shoes: '#2B2733'}}, h: {style: 'raspado', c: '#1A1414'}},
+  v3: {o: {skin: '#E2B48A', top: {kind: 'listrada', c: '#8E6CC9', c2: '#F4F1E8'}, bottom: jeans('#3A5A8C')}, h: {style: 'longo', c: '#1A1414'}},
 };
 
 // acessórios (no referencial do boneco; cabeça: x±0.33, y 2.14–2.80, z±0.33)
-const Barba: React.FC<{len?: number}> = ({len = 1.0}) => <B p={[0, 2.18 - len / 2, 0.36]} s={[0.56, len, 0.1]} c="#ECECF2" round={0.05} />;
+const Barba: React.FC<{len?: number; c?: string}> = ({len = 1.0, c = '#ECECF2'}) => <B p={[0, 2.18 - len / 2, 0.36]} s={[0.56, len, 0.1]} c={c} round={0.05} />;
 const Capacete: React.FC = () => <><B p={[0, 2.83, 0]} s={[0.8, 0.26, 0.8]} c="#E5484D" round={0.1} /><B p={[0, 2.45, -0.3]} s={[0.8, 0.66, 0.2]} c="#E5484D" round={0.06} /><B p={[0, 2.93, 0.1]} s={[0.12, 0.08, 0.6]} c="#FFFFFF" round={0.03} /></>;
 const Gravata: React.FC = () => <B p={[0, 1.75, 0.29]} s={[0.16, 0.6, 0.04]} c="#E5484D" round={0.02} />;
 
-type Ch = {base: THREE.Group | null; p: V3; r?: number; expr?: Expr; blink?: boolean; pose?: Pose; talk?: boolean; oculos?: boolean; lie?: boolean; children?: React.ReactNode};
-export const P: React.FC<Ch & {look: Look}> = ({base, p, r = 0, lie, ...rest}) => (
-  <R6 base={base} position={p} rotation={lie ? [-Math.PI / 2, 0, 0] : [0, r, 0]} {...rest} />
+type Ch = {base: THREE.Group | null; p: V3; r?: number; expr?: Expr; face?: Partial<FaceP>; blink?: boolean; pose?: Pose; talk?: boolean; oculos?: boolean; lie?: boolean; children?: React.ReactNode};
+export const P: React.FC<Ch & {ch: CharDef}> = ({base, p, r = 0, lie, ch, ...rest}) => (
+  <R6 base={base} outfit={ch.o} cabelo={ch.h} position={p} rotation={lie ? [-Math.PI / 2, 0, 0] : [0, r, 0]} {...rest} />
 );
 
 // ---------- cenário: rua do subúrbio ----------
@@ -247,11 +265,12 @@ export const Cinco: React.FC = () => {
         <Luz />
         <group scale={K}>
           <Cidade />
-          <Hum p={[wz(-7, 1.1), 0.24, -3.4]} r={Math.PI / 2}><P base={base} look={LOOK.v1} p={[0, 0, 0]} pose={{walk: 1}} expr="feliz" blink={blinkAt(f, 1)}><Hair style="topete" c="#2A1E1A" /></P></Hum>
-          <Hum p={[wz(5, -1.0), 0.24, 3.7]} r={-Math.PI / 2}><P base={base} look={LOOK.v2} p={[0, 0, 0]} pose={{walk: 1}} blink={blinkAt(f, 2)}><Hair style="moicano" c="#1A1414" c2="#FF3D8B" /></P></Hum>
-          <Hum p={[-1.4, 0.24, -4.1]} r={0.2}><P base={base} look={LOOK.v3} p={[0, 0, 0]} pose={{armR: [0, 0, -2.5 + Math.sin(f / 3) * 0.3]}} expr="feliz" blink={blinkAt(f, 3)}><Hair style="longo" c="#1A1414" /></P></Hum>
+          <Hum p={[wz(-7, 1.1), 0.24, -3.4]} r={Math.PI / 2}><P base={base} ch={CH.v3} p={[0, 0, 0]} pose={{walk: 1}} expr="feliz" blink={blinkAt(f, 1)}></P></Hum>
+          <Hum p={[wz(5, -1.0), 0.24, 3.7]} r={-Math.PI / 2}><P base={base} ch={CH.v2} p={[0, 0, 0]} pose={{walk: 1}} blink={blinkAt(f, 2)}></P></Hum>
+          <Hum p={[-1.4, 0.24, -4.1]} r={0.2}><P base={base} ch={CH.v1} p={[0, 0, 0]} pose={f < t(6) ? {armR: [0, 0, -2.5 + Math.sin(f / 3) * 0.3]} : {armR: [-0.3, 0, -0.15], head: [0.05, -0.35, 0]}} expr={f < t(6) ? 'feliz' : 'nervoso'} face={f >= t(6) ? {lookX: -0.6} : {}} blink={blinkAt(f, 3)}></P></Hum>
         </group>
-        <Cam f={f} keys={[cc(0, [-2, 1.5, -4], 22, 34, 26, 50), cc(t(3), [-3.2, 3.2, -3.5], 15, 8, 9), cc(S.rua[1], [-3.2, 3.4, -3.5], 5, 5, 7)]} />
+        <Cam f={f} keys={f < t(5) - 3 ? [cc(0, [-2, 1.5, -4], 22, 34, 26, 50), cc(t(3), [-3.2, 3.2, -3.5], 15, 8, 9), cc(t(5), [-3.2, 3.4, -3.5], 5, 5, 7)]
+          : [cc(t(5) - 3, [-1.4, 1.86, -4.1], 18, 3, 2.3, 32), cc(S.rua[1], [-1.4, 1.88, -4.1], 12, 2, 1.75, 32)]} />
       </>;
     } else if (sc === 'viz') {
       const k = ice(FZ_VIZ);
@@ -261,35 +280,39 @@ export const Cinco: React.FC = () => {
         <Luz />
         <group scale={K}>
           <Cidade />
+          {f >= t(13) - 3 && <Hum p={[0.55, 0.24, -1.5]} r={0.35}><P base={base} ch={CH.v2} p={[0, 0, 0]} expr="choque" face={{lookX: 0.5, sweat: 1}} pose={{armL: [-0.5, 0, 0.3], armR: [-0.5, 0, -0.3], head: [0, 0.3, 0]}} /></Hum>}
           <Hum p={[1.3, 0.24, -3.6]}>
-            <P base={base} look={LOOK.viz} p={[0, 0, 0]} expr={yawn ? 'grito' : 'normal'} blink={yawn || blinkAt(ff, 4)}
-              pose={yawn ? {armL: [0, 0, 2.7], armR: [0, 0, -2.7], head: [-0.15, 0, 0], torso: [-0.05, 0, 0]} : {armR: [-0.4, 0, -0.2]}}><Hair style="blackpower" c="#1E1512" /></P>
+            <P base={base} ch={CH.viz} p={[0, 0, 0]} expr={yawn ? 'grito' : 'normal'} blink={yawn || blinkAt(ff, 4)}
+              pose={yawn ? {armL: [0, 0, 2.7], armR: [0, 0, -2.7], head: [-0.15, 0, 0], torso: [-0.05, 0, 0]} : {armR: [-0.4, 0, -0.2]}}></P>
             <Gelo p={[0, 0, 0]} s={[2.1, 4.1, 1.4]} k={k} />
           </Hum>
         </group>
-        <Cam f={f} keys={[cc(S.viz[0], [1.3, 1.3, -3.6], 25, 8, 6.5), cc(FZ_VIZ, [1.3, 1.3, -3.6], 10, 5, 5.2), cc(FZ_VIZ + 5, [1.3, 1.4, -3.6], 5, 10, 6.0), cc(S.viz[1], [1.3, 1.4, -3.6], -15, 14, 6.8)]} />
+        <Cam f={f} keys={f < t(13) - 3 ? [cc(S.viz[0], [1.3, 1.82, -3.6], 22, 4, 2.6, 32), cc(FZ_VIZ, [1.3, 1.86, -3.6], 12, 3, 1.9, 32), cc(FZ_VIZ + 3, [1.3, 1.6, -3.6], 8, 6, 3.4, 34), cc(t(13) - 3, [1.3, 1.4, -3.6], 0, 8, 5.6, 36)]
+          : [cc(t(13) - 3, [0.55, 1.86, -1.5], -18, 3, 2.2, 32), cc(S.viz[1], [0.55, 1.88, -1.5], -12, 2, 1.8, 32)]} />
       </>;
     } else if (sc === 'jef') {
       const k = ice(FZ_JEF);
       scene = <>
         <Luz inside sun={[6, 14, 10]} />
         <Quarto ring={f < FZ_JEF} poster="ZZZ" wall="#CFE8C8" sleeper blanket="#7FB3FF" />
-        <Cam f={f} keys={[ck(S.jef[0], [-2.4, 1.4, -3.0], 50, 45, 7), ck(t(17), [-3.0, 1.6, -3.8], 40, 55, 4), ck(FZ_JEF, [-3.1, 1.6, -3.9], 30, 60, 3.2), ck(S.jef[1], [-3.1, 1.6, -3.9], 30, 60, 3.8)]} />
-        <P base={base} look={LOOK.jef} lie p={[-3.2, 1.5, -1.73]} expr={f >= t(17) ? 'normal' : 'dor'} blink={f < FZ_JEF} talk={f < FZ_JEF && speaking('n', 17, 19)}
-          pose={{armL: [0, 0, f < t(17) ? 1.0 + Math.sin(f / 4) * 0.2 : 0.5]}}><Hair style="curto" c="#3A2A1A" /></P>
+        <Cam f={f} keys={[ck(S.jef[0], [-2.4, 1.4, -3.0], 50, 45, 7), ck(t(17), [-3.0, 1.6, -3.8], 40, 55, 4), ck(FZ_JEF, [-3.1, 1.6, -3.9], 30, 60, 2.4), ck(S.jef[1], [-3.1, 1.6, -3.9], 30, 60, 3.4)]} />
+        <P base={base} ch={CH.jef} lie p={[-3.2, 1.5, -1.73]} expr={f >= t(17) ? 'sono' : 'dor'} blink={f < FZ_JEF} talk={f < FZ_JEF && speaking('n', 17, 19)}
+          pose={{armL: [0, 0, f < t(17) ? 1.0 + Math.sin(f / 4) * 0.2 : 0.5]}}></P>
         <Gelo p={[-3.2, 0.95, -2.6]} s={[3.3, 1.4, 5.3]} k={k} />
       </>;
     } else if (sc === 'jef2') {
       scene = <>
         <Luz inside sun={[6, 14, 10]} warm="#FFE6C0" />
         <Quarto dusty poster="ZZZ" wall="#BFCBB8" blanket="#7FB3FF" />
-        <Cam f={f} keys={[ck(S.jef2[0], [-1.6, 1.5, -1.4], 0, 6, 5.0), ck(t(22), [-1.6, 1.9, -1.4], 0, 4, 3.6), ck(cut(23), [0.15, 1.4, -1.5], 0, 8, 9), ck(S.jef2[1], [1.9, 1.7, -1.6], -10, 5, 4.5)]} />
-        <P base={base} look={LOOK.jef} p={[-1.6, 0, -1.4]} r={0.25} expr="susto" blink={false} pose={{armL: [0, 0, 0.5], armR: [0, 0, -0.5]}}>
-          <Hair style="curto" c="#3A2A1A" /><Barba len={1.3} /><Teia p={[0.5, 2.1, 0.3]} s={0.3} />
+        <Cam warm f={f} shake={f >= t(28) ? 0.025 : 0} keys={f < cut(23) ? [ck(S.jef2[0], [-1.6, 2.2, -1.4], 12, 3, 2.6, 32), ck(cut(23), [-1.6, 2.3, -1.4], 8, 2, 1.9, 32)]
+          : f < t(26) - 2 ? [ck(cut(23), [0.15, 1.5, -1.5], 0, 6, 6.5, 36), ck(t(26) - 2, [0.15, 1.5, -1.5], 4, 6, 5.8, 36)]
+          : [ck(t(26) - 2, [1.9, 2.3, -1.6], -22, 3, 2.3, 32), ck(S.jef2[1], [1.9, 2.32, -1.6], -16, 2, 1.8, 32)]} />
+        <P base={base} ch={CH.jef} p={[-1.6, 0, -1.4]} r={0.25} expr={f < cut(23) ? 'choque' : 'nervoso'} face={f >= cut(23) ? {lookX: 0.6, sweat: 1} : {}} blink={false} pose={{armL: [0, 0, 0.5], armR: [0, 0, -0.5]}}>
+          <Barba len={1.3} c="#3A2A1A" /><Teia p={[0.5, 2.1, 0.3]} s={0.3} />
         </P>
-        <P base={base} look={LOOK.chefe} p={[1.9, 0, -1.6]} r={-0.4} expr="bravo" blink={blinkAt(f, 5)}
+        <P base={base} ch={CH.chefe} p={[1.9, 0, -1.6]} r={-0.4} expr="bravo" blink={blinkAt(f, 5)}
           pose={{armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], legR: [Math.max(0, Math.sin(f / 2.2)) * -0.25, 0, 0]}}>
-          <Hair style="careca" c="#C9C9D1" /><Gravata /><Barba len={1.15} /><Teia p={[-0.5, 2.6, 0.3]} s={0.3} />
+          <Barba len={1.15} c="#B9B9C2" /><Teia p={[-0.5, 2.6, 0.3]} s={0.3} />
         </P>
       </>;
     } else if (sc === 'salao') {
@@ -302,11 +325,11 @@ export const Cinco: React.FC = () => {
         <group scale={K}>
           <Cidade salaoFlash={fl} />
           {out && <>
-            <Hum p={[10.2, 0.24, cz]}><P base={base} look={LOOK.cida} p={[0, 0, 0]} expr="feliz" blink={blinkAt(f, 6)} pose={{walk: walking ? 0.8 : 0}}><Hair style="cachos" c="#5A2E1E" /></P></Hum>
+            <Hum p={[10.2, 0.24, cz]}><P base={base} ch={CH.cida} p={[0, 0, 0]} expr="sorrisao" blink={blinkAt(f, 6)} pose={{walk: walking ? 0.8 : 0}}></P></Hum>
             <group position={[0, 0.24, 0]}><Cabelao x={10.2} z={cz} f={f} /></group>
           </>}
         </group>
-        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(35) + 2, [10.2, 1.0, -5.5], 15, 8, 5.5), cc(t(38), [10.2, 0.9, -4.0], 20, 10, 5.5), cc(t(39) + 6, [10.2, 0.3, -5.0], 70, 22, 5.5), cc(S.salao[1], [10.2, 0.2, -6.0], 80, 25, 6.5)]} />
+        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(35) + 2, [10.2, 1.75, -5.4], 15, 4, 2.6, 34), cc(t(38), [10.2, 1.5, -4.0], 20, 6, 3.8, 34), cc(t(39) + 6, [10.2, 0.3, -5.0], 70, 22, 5.5), cc(S.salao[1], [10.2, 0.2, -6.0], 80, 25, 6.5)]} />
       </>;
     } else if (sc === 'moto') {
       const k = ice(FZ_MOTO);
@@ -316,7 +339,7 @@ export const Cinco: React.FC = () => {
           <Cidade />
           <Hum p={[9.6, 0.05, 1.5]}>
             <Moto p={[0, 0, 0]} c="#E5484D" />
-            <P base={base} look={LOOK.moto} p={[-0.3, 0.55, 0]} r={Math.PI / 2} blink={f < FZ_MOTO && f > t(44) - 6} talk={f < FZ_MOTO && speaking('n', 44, 46)}
+            <P base={base} ch={CH.moto} p={[-0.3, 0.55, 0]} r={Math.PI / 2} blink={f < FZ_MOTO && f > t(44) - 6} talk={f < FZ_MOTO && speaking('n', 44, 46)}
               pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], armL: [-1.2, 0, 0], armR: [-1.2, 0, 0]}}><Capacete /></P>
             <Gelo p={[0, -0.05, 0]} s={[3.6, 3.9, 1.6]} k={k} />
           </Hum>
@@ -329,12 +352,12 @@ export const Cinco: React.FC = () => {
         <group scale={K}>
           <Cidade />
           <Hum p={[-10.08, 0.3, -5.4]}>
-            <P base={base} look={LOOK.cli} p={[0, 0, 0]} expr="bravo" blink={blinkAt(f, 7)} pose={{armL: [0, 0, 0.6], armR: [0, 0, -0.6]}}>
-              <Hair style="curto" c="#D8D8E0" /><Barba len={1.6} /><Teia p={[0.55, 2.0, 0.3]} s={0.35} />
+            <P base={base} ch={CH.cli} p={[0, 0, 0]} expr="bravo" blink={blinkAt(f, 7)} pose={{armL: [0, 0, 0.6], armR: [0, 0, -0.6]}}>
+              <Barba len={1.6} /><Teia p={[0.55, 2.0, 0.3]} s={0.35} />
             </P>
           </Hum>
           <Hum p={[-10.08, 0.24, -4.2]} r={Math.PI}>
-            <P base={base} look={LOOK.moto} p={[0, 0, 0]} expr="feliz" blink={blinkAt(f, 8)} pose={{armL: [-1.4, 0, -0.25], armR: [-1.4, 0, 0.25]}}>
+            <P base={base} ch={CH.moto} p={[0, 0, 0]} expr="feliz" blink={blinkAt(f, 8)} pose={{armL: [-1.4, 0, -0.25], armR: [-1.4, 0, 0.25]}}>
               <Capacete />
               <group position={[0, 2.1, 1.15]}>
                 <B p={[0, 0, 0]} s={[1.3, 0.3, 1.3]} c="#F3E2C0" round={0.04} />
@@ -349,7 +372,7 @@ export const Cinco: React.FC = () => {
             <B p={[0, 0.4, 0]} s={[2.6, 0.5, 1.2]} c="#BFEFFF" opacity={0.5} round={0.2} shadow={false} />
           </Hum>
         </group>
-        <Cam f={f} keys={[cc(S.pizza[0], [-10.08, 1.2, -4.8], 65, 10, 6), cc(t(51), [-10.08, 1.3, -4.8], 78, 6, 4.8), cc(S.pizza[1], [-10.08, 1.35, -4.8], 82, 6, 4.3)]} />
+        <Cam f={f} keys={[cc(S.pizza[0], [-10.08, 1.2, -4.8], 65, 10, 6), cc(t(51) - 2, [-10.08, 1.4, -4.8], 78, 6, 4.4), cc(t(51) + 3, [-10.08, 2.0, -5.4], 60, 3, 2.0, 32), cc(S.pizza[1], [-10.08, 2.02, -5.4], 56, 2, 1.8, 32)]} />
       </>;
     } else if (sc === 'eu') {
       const crossed = f >= t(57);
@@ -359,35 +382,38 @@ export const Cinco: React.FC = () => {
         <group scale={K}>
           <Cidade />
           <Hum p={[0, 0.05, 0.8]}>
-            <P base={base} look={LOOK.eu} p={[0, 0, 0]} oculos={crossed} expr={crossed ? 'feliz' : 'normal'} blink={blinkAt(f, 9)}
-              pose={wag ? {armL: [-1.3, 0, -0.9], armR: [-0.4, 0, -2.5 + Math.sin(f / 2) * 0.3]} : crossed ? {armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], head: [0, 0.15, 0]} : {}}><Hair style="bone" c="#1A1414" c2="#2B9FE6" /></P>
+            <P base={base} ch={CH.eu} p={[0, 0, 0]} oculos={crossed} expr={crossed ? 'confiante' : 'normal'} blink={blinkAt(f, 9)}
+              pose={wag ? {armL: [-1.3, 0, -0.9], armR: [-0.4, 0, -2.5 + Math.sin(f / 2) * 0.3]} : crossed ? {armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], head: [0, 0.15, 0]} : {}}></P>
           </Hum>
           <Hum p={[-1.9, 0.05, -0.9]} r={0.3}>
-            <P base={base} look={LOOK.viz} p={[0, 0, 0]} expr="grito" blink pose={{armL: [0, 0, 2.7], armR: [0, 0, -2.7]}}><Hair style="blackpower" c="#1E1512" /></P>
+            <P base={base} ch={CH.viz} p={[0, 0, 0]} expr="grito" blink pose={{armL: [0, 0, 2.7], armR: [0, 0, -2.7]}}></P>
             <Gelo p={[0, 0, 0]} s={[2.1, 4.1, 1.4]} />
           </Hum>
           <Hum p={[2.0, 0.05, -0.7]} r={-0.3}>
-            <P base={base} look={LOOK.v1} p={[0, 0, 0]} expr="dor" pose={{armR: [-1.5, 0, 0]}}><Hair style="topete" c="#2A1E1A" /></P>
+            <P base={base} ch={CH.v1} p={[0, 0, 0]} expr="dor" pose={{armR: [-1.5, 0, 0]}}></P>
             <Gelo p={[0, 0, 0.5]} s={[2.4, 3.2, 2.2]} />
           </Hum>
           <Hum p={[-3.6, 0.24, -3.5]} r={0.2}>
-            <P base={base} look={LOOK.v3} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.6, 0, -0.6], armR: [-2.6, 0, 0.6]}}><Hair style="longo" c="#1A1414" /></P>
+            <P base={base} ch={CH.v3} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.6, 0, -0.6], armR: [-2.6, 0, 0.6]}}></P>
             <Gelo p={[0, 0, 0]} s={[2.2, 3.5, 2.0]} />
           </Hum>
-          <Hum p={[3.5, 0.24, -3.5]} r={-0.5}><P base={base} look={LOOK.v2} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.5, 0, -0.55], armR: [-2.5, 0, 0.55]}}><Hair style="moicano" c="#1A1414" c2="#FF3D8B" /></P></Hum>
-          <Hum p={[-2.9, 0.05, 2.1]} r={0.6}><P base={base} look={LOOK.cli} p={[0, 0, 0]} expr="susto" pose={{armL: [-2.5, 0, -0.55], armR: [-2.5, 0, 0.55]}}><Hair style="cachos" c="#7A3E2A" /></P></Hum>
+          <Hum p={[3.5, 0.24, -3.5]} r={-0.5}><P base={base} ch={CH.v2} p={[0, 0, 0]} expr="preocupado" pose={{armL: [-2.5, 0, -0.55], armR: [-2.5, 0, 0.55]}}></P></Hum>
+          <Hum p={[-2.9, 0.05, 2.1]} r={0.6}><P base={base} ch={CH.cli} p={[0, 0, 0]} expr="nervoso" face={{sweat: 1, lookX: -0.5}} pose={{armL: [-1.1, 0, -0.5], armR: [-1.1, 0, 0.5], head: [0, -0.3, 0]}}></P></Hum>
         </group>
-        <Cam f={f} keys={[cc(S.eu[0], [0, 1.1, -0.5], 0, 18, 9, 50), cc(t(57) - 3, [0, 1.2, 0.8], -5, 8, 6), cc(t(57) + 4, [0, 1.5, 0.8], 0, 4, 3.2), cc(S.eu[1], [0, 1.5, 0.8], 8, 4, 3.0)]} />
+        <Cam f={f} keys={f < t(54) ? [cc(S.eu[0], [0, 1.1, -0.5], 0, 18, 9, 50), cc(t(54), [0, 1.2, -0.3], -3, 12, 7.5, 46)]
+          : f < t(57) - 2 ? [cc(t(54), [-2.9, 1.68, 2.1], 38, 3, 2.2, 32), cc(t(57) - 2, [-2.9, 1.7, 2.1], 32, 2, 1.8, 32)]
+          : [cc(t(57) - 2, [0, 1.62, 0.8], -6, 3, 2.6, 32), cc(t(59), [0, 1.66, 0.8], 0, 3, 2.0, 32), cc(S.eu[1], [0, 1.5, 0.8], 6, 4, 3.2, 34)]} />
       </>;
     } else if (sc === 'mae') {
       const sh = speaking('c');
       scene = <>
         <Luz inside sun={[6, 14, 10]} />
         <Quarto ring sleeper poster="GOL!" />
-        <Cam f={f} keys={[ck(S.mae[0], [-1.6, 1.6, -2.8], 58, 24, 6.5), ck(t(65), [2.2, 1.9, -0.6], -50, 6, 4.0), ck(S.mae[1], [2.2, 2.0, -0.6], -45, 6, 3.5)]} shake={shake} />
-        <P base={base} look={LOOK.eu} lie p={[-3.2, 1.5, -1.73]} expr="normal" blink><Hair style="bone" c="#1A1414" c2="#2B9FE6" /></P>
-        <P base={base} look={LOOK.mae} p={[2.2, 0, -0.6]} r={-Math.PI / 2 + 0.35} expr="grito" talk={sh} blink={false}
-          pose={f < t(65) ? {armL: [0, 0, 0.6], armR: [-1.6, 0, 0]} : {armL: [0, 0, 0.6], armR: [0, 0, -0.6], torso: [0.08, 0, 0]}}><Hair style="coque" c="#3A2418" c2="#FFD23F" /></P>
+        <Cam warm f={f} keys={f < t(65) - 2 ? [ck(S.mae[0], [-1.6, 1.6, -2.8], 58, 24, 6.5), ck(t(65) - 2, [-1.0, 1.7, -2.2], 50, 18, 5.8)]
+          : [ck(t(65) - 2, [2.2, 2.45, -0.6], -62, 3, 2.3, 32), ck(S.mae[1], [2.2, 2.47, -0.6], -58, 2, 1.8, 32)]} shake={shake} />
+        <P base={base} ch={CH.euP} lie p={[-3.2, 1.5, -1.73]} expr="sono" blink></P>
+        <P base={base} ch={CH.mae} p={[2.2, 0, -0.6]} r={-Math.PI / 2 + 0.35} expr="grito" talk={sh} blink={false}
+          pose={f < t(65) ? {armL: [0, 0, 0.6], armR: [-1.6, 0, 0]} : {armL: [0, 0, 0.6], armR: [0, 0, -0.6], torso: [0.08, 0, 0]}}></P>
       </>;
     } else {
       const k = ice(FZ_FIM);
@@ -395,9 +421,9 @@ export const Cinco: React.FC = () => {
       scene = <>
         <Luz inside sun={[6, 14, 10]} />
         <Quarto ring={live} sleeper poster="GOL!" />
-        <Cam f={f} keys={[[S.fim[0], [-2.2, 4.4, -2.6], [-3.2, 1.75, -4.15], 40], [FZ_FIM, [-2.8, 3.6, -3.4], [-3.2, 1.8, -4.15], 38], [FZ_FIM + 6, [-2.4, 4.4, -2.6], [-3.2, 1.6, -3.9], 44], [CINCO_DURATION, [-2.1, 4.8, -2.2], [-3.2, 1.5, -3.7], 46]]} />
-        <P base={base} look={LOOK.eu} lie p={[-3.2, 1.5, -1.73]} expr={live ? 'normal' : 'susto'} blink={live} talk={live ? speaking('n', 69, 72) || (f >= t(72) && Math.floor(f / 3) % 2 === 0) : true}><Hair style="bone" c="#1A1414" c2="#2B9FE6" /></P>
-        <P base={base} look={LOOK.mae} p={[2.2, 0, -0.6]} r={-Math.PI / 2 + 0.35} expr="bravo" pose={{armL: [0, 0, 0.6], armR: [0, 0, -0.6]}}><Hair style="coque" c="#3A2418" c2="#FFD23F" /></P>
+        <Cam warm f={f} keys={[[S.fim[0], [-2.2, 4.4, -2.6], [-3.2, 1.75, -4.15], 40], [FZ_FIM, [-2.8, 3.6, -3.4], [-3.2, 1.8, -4.15], 38], [FZ_FIM + 6, [-2.4, 4.4, -2.6], [-3.2, 1.6, -3.9], 44], [CINCO_DURATION, [-2.1, 4.8, -2.2], [-3.2, 1.5, -3.7], 46]]} />
+        <P base={base} ch={CH.euP} lie p={[-3.2, 1.5, -1.73]} expr={live ? 'sono' : 'choque'} blink={live} talk={live ? speaking('n', 69, 72) || (f >= t(72) && Math.floor(f / 3) % 2 === 0) : true}></P>
+        <P base={base} ch={CH.mae} p={[2.2, 0, -0.6]} r={-Math.PI / 2 + 0.35} expr={live ? 'bravo' : 'choque'} pose={{armL: [0, 0, 0.6], armR: [0, 0, -0.6]}}></P>
         <Gelo p={[-3.2, 0.95, -2.6]} s={[3.3, 1.4, 5.3]} k={k} />
       </>;
     }
