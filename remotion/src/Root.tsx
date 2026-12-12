@@ -12,6 +12,7 @@ import {CoverNeide} from './neide/Cover';
 import {BlockTest} from './blocky/BlockTest';
 import {R6Test} from './blocky/R6Test';
 import {PoseTest} from './blocky/PoseTest';
+import {LookTest} from './blocky/LookTest';
 import {Cinco, CINCO_DURATION} from './cinco/Cinco';
 import {CoverCinco} from './cinco/Cover';
 import {Ep05, EP05_DURATION} from './ep05/Ep05';
@@ -63,6 +64,7 @@ export const Root: React.FC = () => (
     <Composition id="CINCO" component={Cinco} durationInFrames={CINCO_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CINCO-capa-9x16" component={CoverCinco} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="CINCO-capa-3x4" component={CoverCinco} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="LookTest" component={LookTest} defaultProps={{shot: 0}} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="PoseTest" component={PoseTest} defaultProps={{i: 0}} durationInFrames={30} fps={30} width={1080} height={1080} />
     <Composition id="R6Test" component={R6Test} durationInFrames={120} fps={30} width={1080} height={1920} />
     <Composition id="BlockTest" component={BlockTest} durationInFrames={90} fps={30} width={1080} height={1920} />
