@@ -183,7 +183,7 @@ export const HAIR: Record<string, HairDef> = {
   topete: {front: 2.72, side: 2.48, back: 2.32, thick: 0.035, crown: 0.03, ridges: 18, ridgeAmp: 0.015, quiff: 0.09},
   raspado: {front: 2.72, side: 2.5, back: 2.3, thick: 0.018, ridges: 0},
   blackpower: {front: 2.66, side: 2.46, back: 2.3, thick: 0.17, crown: 0.12, lumps: 0.035},
-  careca: {front: 2.5, side: 2.4, back: 2.3, top: 2.6, thick: 0.03, ridges: 16, ridgeAmp: 0.01},
+  careca: {front: 2.64, side: 2.44, back: 2.3, top: 2.74, thick: 0.03, ridges: 16, ridgeAmp: 0.01},
   coque: {front: 2.68, side: 2.46, back: 2.28, thick: 0.035, crown: 0.02, ridges: 30, ridgeAmp: 0.012, bun: [0, 2.98, -0.16, 0.17]},
   longo: {front: 2.64, side: 2.42, back: 2.2, thick: 0.045, crown: 0.04, ridges: 20, ridgeAmp: 0.016, bangs: {n: 3, len: 0.12, sector: 0.9, tilt: 0.45},
     locks: [{from: [P / 2 + 0.2, 2.45], len: 0.75, out: 0.05, width: 0.09}, {from: [-P / 2 - 0.2, 2.45], len: 0.75, out: 0.05, width: 0.09},

@@ -8,6 +8,7 @@ import {pop} from '../components/anim';
 import {F2, P2, stickerFx, Grain, Big2, makeCaptions2, Chunk2} from '../components/estilo2';
 import {R6, useR6, Expr, Pose, FaceP} from '../blocky/r6';
 import {Outfit} from '../blocky/roupa';
+import {hairBump} from '../blocky/cabelo2';
 import {EffectComposer, DepthOfField, Vignette, BrightnessContrast, HueSaturation, Bloom, Noise} from '@react-three/postprocessing';
 import {B, Placa, CamRig, Luz, Arvore, Arbusto, Cerca, Casa, Rua, Poste, Hidrante, Caixinha, Nuvem, Semaforo, Moto, Gelo, Teia, Quarto} from '../blocky/cidade';
 
@@ -109,7 +110,16 @@ export const CH: Record<string, CharDef> = {
 };
 
 // acessórios (no referencial do boneco; cabeça: x±0.33, y 2.14–2.80, z±0.33)
-const Barba: React.FC<{len?: number; c?: string}> = ({len = 1.0, c = '#ECECF2'}) => <B p={[0, 2.18 - len / 2, 0.36]} s={[0.56, len, 0.1]} c={c} round={0.05} />;
+/** barba comprida afunilada e lisa (5 anos sem fazer) */
+const Barba: React.FC<{len?: number; c?: string}> = ({len = 1.0, c = '#ECECF2'}) => {
+  const geo = React.useMemo(() => {
+    const pts = [[0.0, 0.04], [0.29, 0.02], [0.33, -0.12], [0.3, -0.35], [0.22, -0.62], [0.12, -0.88], [0.03, -1]].map(([r, y]) => new THREE.Vector2(r, y < -0.05 ? y * len : y));
+    return new THREE.LatheGeometry(pts, 40);
+  }, [len]);
+  return <mesh geometry={geo} position={[0, 2.29, 0.2]} scale={[1, 1, 0.5]} castShadow>
+    <meshStandardMaterial color={c} roughness={0.55} bumpMap={hairBump()} bumpScale={1.4} side={THREE.DoubleSide} />
+  </mesh>;
+};
 const Capacete: React.FC = () => <><B p={[0, 2.83, 0]} s={[0.8, 0.26, 0.8]} c="#E5484D" round={0.1} /><B p={[0, 2.45, -0.3]} s={[0.8, 0.66, 0.2]} c="#E5484D" round={0.06} /><B p={[0, 2.93, 0.1]} s={[0.12, 0.08, 0.6]} c="#FFFFFF" round={0.03} /></>;
 const Gravata: React.FC = () => <B p={[0, 1.75, 0.29]} s={[0.16, 0.6, 0.04]} c="#E5484D" round={0.02} />;
 
@@ -305,13 +315,13 @@ export const Cinco: React.FC = () => {
         <Luz inside sun={[6, 14, 10]} warm="#FFE6C0" />
         <Quarto dusty poster="ZZZ" wall="#BFCBB8" blanket="#7FB3FF" />
         <Cam warm f={f} shake={f >= t(28) ? 0.025 : 0} keys={f < cut(23) ? [ck(S.jef2[0], [-1.6, 2.2, -1.4], 12, 3, 2.6, 32), ck(cut(23), [-1.6, 2.3, -1.4], 8, 2, 1.9, 32)]
-          : f < t(26) - 2 ? [ck(cut(23), [0.15, 1.5, -1.5], 0, 6, 6.5, 36), ck(t(26) - 2, [0.15, 1.5, -1.5], 4, 6, 5.8, 36)]
-          : [ck(t(26) - 2, [1.9, 2.3, -1.6], -22, 3, 2.3, 32), ck(S.jef2[1], [1.9, 2.32, -1.6], -16, 2, 1.8, 32)]} />
+          : f < t(26) - 2 ? [ck(cut(23), [0.15, 1.5, -1.5], 0, 6, 9.5, 36), ck(t(26) - 2, [0.15, 1.5, -1.5], 4, 6, 8.8, 36)]
+          : [ck(t(26) - 2, [1.9, 2.5, -1.6], -22, 10, 2.3, 32), ck(S.jef2[1], [1.9, 2.52, -1.6], -16, 9, 1.85, 32)]} />
         <P base={base} ch={CH.jef} p={[-1.6, 0, -1.4]} r={0.25} expr={f < cut(23) ? 'choque' : 'nervoso'} face={f >= cut(23) ? {lookX: 0.6, sweat: 1} : {}} blink={false} pose={{armL: [0, 0, 0.5], armR: [0, 0, -0.5]}}>
           <Barba len={1.3} c="#3A2A1A" /><Teia p={[0.5, 2.1, 0.3]} s={0.3} />
         </P>
         <P base={base} ch={CH.chefe} p={[1.9, 0, -1.6]} r={-0.4} expr="bravo" blink={blinkAt(f, 5)}
-          pose={{armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], legR: [Math.max(0, Math.sin(f / 2.2)) * -0.25, 0, 0]}}>
+          pose={{armL: [0, 0, 0.55], armR: [0, 0, -0.55], legR: [Math.max(0, Math.sin(f / 2.2)) * -0.25, 0, 0]}}>
           <Barba len={1.15} c="#B9B9C2" /><Teia p={[-0.5, 2.6, 0.3]} s={0.3} />
         </P>
       </>;
@@ -329,7 +339,7 @@ export const Cinco: React.FC = () => {
             <group position={[0, 0.24, 0]}><Cabelao x={10.2} z={cz} f={f} /></group>
           </>}
         </group>
-        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(35) + 2, [10.2, 1.75, -5.4], 15, 4, 2.6, 34), cc(t(38), [10.2, 1.5, -4.0], 20, 6, 3.8, 34), cc(t(39) + 6, [10.2, 0.3, -5.0], 70, 22, 5.5), cc(S.salao[1], [10.2, 0.2, -6.0], 80, 25, 6.5)]} />
+        <Cam f={f} keys={[cc(S.salao[0], [9, 3.2, -6], 0, 6, 12), cc(t(35) - 2, [10.0, 1.6, -6], 5, 6, 6), cc(t(36) + 4, [10.2, 1.8, cz], 15, 4, 2.8, 34), cc(t(38), [10.2, 1.6, cz], 20, 6, 3.8, 34), cc(t(39) + 6, [10.2, 0.3, -5.0], 70, 22, 5.5), cc(S.salao[1], [10.2, 0.2, -6.0], 80, 25, 6.5)]} />
       </>;
     } else if (sc === 'moto') {
       const k = ice(FZ_MOTO);
@@ -401,8 +411,8 @@ export const Cinco: React.FC = () => {
           <Hum p={[-2.9, 0.05, 2.1]} r={0.6}><P base={base} ch={CH.cli} p={[0, 0, 0]} expr="nervoso" face={{sweat: 1, lookX: -0.5}} pose={{armL: [-1.1, 0, -0.5], armR: [-1.1, 0, 0.5], head: [0, -0.3, 0]}}></P></Hum>
         </group>
         <Cam f={f} keys={f < t(54) ? [cc(S.eu[0], [0, 1.1, -0.5], 0, 18, 9, 50), cc(t(54), [0, 1.2, -0.3], -3, 12, 7.5, 46)]
-          : f < t(57) - 2 ? [cc(t(54), [-2.9, 1.68, 2.1], 38, 3, 2.2, 32), cc(t(57) - 2, [-2.9, 1.7, 2.1], 32, 2, 1.8, 32)]
-          : [cc(t(57) - 2, [0, 1.62, 0.8], -6, 3, 2.6, 32), cc(t(59), [0, 1.66, 0.8], 0, 3, 2.0, 32), cc(S.eu[1], [0, 1.5, 0.8], 6, 4, 3.2, 34)]} />
+          : f < t(57) - 2 ? [cc(t(54), [-2.9, 1.68, 2.1], 62, 3, 2.2, 32), cc(t(57) - 2, [-2.9, 1.7, 2.1], 56, 2, 1.8, 32)]
+          : [cc(t(57) - 2, [0, 1.68, 0.8], -6, 10, 2.6, 32), cc(t(59), [0, 1.71, 0.8], 0, 9, 2.0, 32), cc(S.eu[1], [0, 1.5, 0.8], 6, 4, 3.2, 34)]} />
       </>;
     } else if (sc === 'mae') {
       const sh = speaking('c');
