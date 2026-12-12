@@ -11,7 +11,7 @@ import {CH, P, Cidade, K, Hum, cc} from './Cinco';
 export const CoverCinco: React.FC<{h: number}> = ({h}) => {
   const tall = h >= 1920;
   const base = useR6();
-  const [, pos, look, fov] = cc(0, [0.6, tall ? 1.95 : 1.75, -0.1], -14, 4, tall ? 8 : 6.2);
+  const [, pos, look, fov] = cc(0, [0.55, tall ? 2.1 : 2.0, -0.2], -8, 3, tall ? 5.6 : 4.6, 34);
   const big = (txt: string, size: number, color: string, shadow: string, r: number) => (
     <div style={{fontFamily: F2, fontSize: size, lineHeight: 0.92, color, WebkitTextStroke: `${Math.round(size / 9)}px ${P2.ink}`, paintOrder: 'stroke fill', textShadow: `${Math.round(size / 16)}px ${Math.round(size / 13)}px 0 ${shadow}`, transform: `rotate(${r}deg)`, whiteSpace: 'pre', textAlign: 'center'}}>{txt}</div>
   );
@@ -24,9 +24,9 @@ export const CoverCinco: React.FC<{h: number}> = ({h}) => {
           <group scale={K}>
             <Cidade />
             <Hum p={[0, 0.05, 0.8]}>
-              <P base={base} ch={CH.eu} p={[0, 0, 0]} oculos expr="confiante" pose={{armL: [-1.3, 0, -0.9], armR: [-1.3, 0, 0.9], head: [0, 0.15, 0]}}></P>
+              <P base={base} ch={CH.eu} p={[0, 0, 0]} oculos expr="confiante" pose={{armR: [-0.3, 0, -2.6], head: [0, 0.2, 0.08]}}></P>
             </Hum>
-            <Hum p={[1.7, 0.24, -1.6]} r={-0.3}>
+            <Hum p={[1.15, 0.24, -1.5]} r={-0.3}>
               <P base={base} ch={CH.viz} p={[0, 0, 0]} expr="grito" blink pose={{armL: [0, 0, 2.7], armR: [0, 0, -2.7]}}></P>
               <Gelo p={[0, 0, 0]} s={[2.1, 4.1, 1.4]} />
             </Hum>
