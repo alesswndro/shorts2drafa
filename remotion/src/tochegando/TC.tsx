@@ -46,7 +46,7 @@ const maeChunk = new Set(CHUNKS.map((c, k) => (W[c[0]].spk === 'c' ? k : -1)).fi
 const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (maeChunk.has(k) ? P2.cyan : P2.magenta));
 
 // ---------- elenco extra ----------
-const C: Record<string, CharDef> = {
+export const C: Record<string, CharDef> = {
   ...CH,
   tio: {o: {skin: '#C68B5E', top: {kind: 'regata', c: '#F4F4F4'}, bottom: {kind: 'bermuda', c: '#2B9FE6', shoes: '#1A1A1A'}}, h: {style: 'raspado', c: '#2A1E1A'}},
   jefT: {o: {skin: '#E2B48A', top: {kind: 'regata', c: '#E2B48A'}, bottom: {kind: 'saia', c: '#F4F4F4', shoes: '#E2B48A'}}, h: {style: 'baguncado', c: '#3A2A1A'}},
@@ -60,7 +60,7 @@ const C: Record<string, CharDef> = {
 
 // ---------- objetos ----------
 /** fumaça de teletransporte: nuvem de blocos que estoura e some */
-const Poof: React.FC<{at: number; p: V3; s?: number}> = ({at, p, s = 1}) => {
+export const Poof: React.FC<{at: number; p: V3; s?: number}> = ({at, p, s = 1}) => {
   const f = useCurrentFrame();
   const k = (f - at) / 16;
   if (k < 0 || k > 1) return null;
@@ -76,7 +76,7 @@ const Poof: React.FC<{at: number; p: V3; s?: number}> = ({at, p, s = 1}) => {
 };
 /** celular na orelha (lado direito do boneco = -x) */
 const Fone: React.FC = () => <B p={[-0.5, 2.05, 1.12]} r={[-0.25, 0, 0]} s={[0.26, 0.46, 0.05]} c="#1A1A22" round={0.03} />;
-const POSE_FONE = {armR: [-1.4, 0, 0.25] as [number, number, number]};
+export const POSE_FONE = {armR: [-1.4, 0, 0.25] as [number, number, number]};
 /** espuma de shampoo */
 const Espuma: React.FC = () => <group>
   {[[0, 2.98, 0], [0.22, 2.9, 0.12], [-0.24, 2.92, 0.05], [0.08, 3.08, -0.1], [-0.1, 2.88, 0.24], [0.3, 2.8, -0.15], [-0.3, 2.78, -0.12]].map((q, i) =>
@@ -87,8 +87,8 @@ const Bobes: React.FC = () => <group>
   {[[-0.2, 2.86, 0.12], [0.2, 2.86, 0.12], [0, 2.9, -0.05], [-0.22, 2.82, -0.2], [0.22, 2.82, -0.2]].map((q, i) =>
     <mesh key={i} position={q as V3} rotation={[0, 0, Math.PI / 2]} castShadow><cylinderGeometry args={[0.08, 0.08, 0.2, 14]} /><meshStandardMaterial color={['#FF6FA3', '#2EC4E6', '#FFD23F'][i % 3]} roughness={0.5} /></mesh>)}
 </group>;
-const Chapeu: React.FC = () => <mesh position={[0.05, 3.08, 0]} rotation={[0, 0, -0.15]} castShadow><coneGeometry args={[0.2, 0.55, 18]} /><meshStandardMaterial color="#FF3D8B" roughness={0.5} /></mesh>;
-const Vaso: React.FC<{p: V3; r?: number}> = ({p, r = 0}) => (
+export const Chapeu: React.FC = () => <mesh position={[0.05, 3.08, 0]} rotation={[0, 0, -0.15]} castShadow><coneGeometry args={[0.2, 0.55, 18]} /><meshStandardMaterial color="#FF3D8B" roughness={0.5} /></mesh>;
+export const Vaso: React.FC<{p: V3; r?: number}> = ({p, r = 0}) => (
   <group position={p} rotation={[0, r, 0]} scale={1.25}>
     <B p={[0, 0.35, 0]} s={[0.55, 0.7, 0.7]} c="#F4F6F8" round={0.12} rough={0.25} />
     <B p={[0, 0.82, 0.08]} s={[0.95, 0.26, 1.05]} c="#FFFFFF" round={0.12} rough={0.2} />
@@ -155,7 +155,7 @@ const Igreja: React.FC = () => (
   </group>
 );
 /** festa da vó */
-const Festa: React.FC<{f: number}> = ({f}) => (
+export const Festa: React.FC<{f: number}> = ({f}) => (
   <group>
     <Sala wall="#FFE3B8" floor="#D9B48A" />
     <Placa p={[0, 5.2, -5.85]} w={5.4} h={1.1} text="PARABÉNS VÓ!" bg="#FF3D8B" fg="#FFFFFF" frame="#FFFFFF" />
