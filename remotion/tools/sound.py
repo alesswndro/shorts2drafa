@@ -106,6 +106,7 @@ LIB = {
     "glitch": lambda: np.concatenate([np.sign(np.sin(2 * np.pi * f * np.arange(int(.07 * SR)) / SR)) * .25 * (k % 2) for k, f in enumerate([1200, 1200, 900, 900, 700, 700, 450, 450, 300, 300, 200])]) + np.pad(lp(noise(.3), .5) * .4, (0, int(.47 * SR))),
     "beep": lambda: P(note(2093, .12, .002, .05) * .6, np.pad(note(2093, .14, .002, .06) * .6, (int(.16 * SR), 0))),
     "radar": lambda: P(note(1568, .5, .002, .2, (1, .2)) * .6, np.pad(note(1568, .5, .002, .2, (1, .2)) * .25, (int(.18 * SR), 0)), np.pad(note(1568, .5, .002, .2, (1, .2)) * .1, (int(.36 * SR), 0))),
+    "thunder": lambda: lp(noise(2.2), .02) * env(int(2.2 * SR), .3, 1.4) * 5,
     "sting": lambda: P(*[note(f, 1.6, .01, .7, (1, .3)) for f in (220, 277.2, 329.6, 440)]) * .35,
 }
 for t, kind in cues["sfx"]:

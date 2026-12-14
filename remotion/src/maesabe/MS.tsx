@@ -41,7 +41,7 @@ const CHUNKS: Chunk2[] = [
 const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
 
 // ---------- casa ----------
-const Casa: React.FC = () => (
+export const Casa: React.FC = () => (
   <group>
     <B p={[0, -0.05, 0]} s={[14, 0.1, 13]} c="#D9B48A" round={0.02} rough={0.85} />
     {Array.from({length: 13}, (_, i) => <B key={i} p={[-6 + i, 0.002, 0]} s={[0.02, 0.01, 13]} c="#C59E74" round={0.005} shadow={false} />)}

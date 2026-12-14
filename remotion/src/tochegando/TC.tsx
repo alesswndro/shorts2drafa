@@ -98,7 +98,7 @@ export const Vaso: React.FC<{p: V3; r?: number}> = ({p, r = 0}) => (
   </group>
 );
 /** churrasqueira de tijolo com fumaça */
-const Churrasqueira: React.FC<{p: V3; f: number}> = ({p, f}) => (
+export const Churrasqueira: React.FC<{p: V3; f: number}> = ({p, f}) => (
   <group position={p}>
     <B p={[0, 0.5, 0]} s={[1.6, 1.0, 0.9]} c="#B5543B" round={0.05} rough={0.95} />
     {Array.from({length: 4}, (_, i) => <B key={i} p={[0, 0.2 + i * 0.25, 0.46]} s={[1.6, 0.02, 0.02]} c="#E8D9C8" round={0.005} shadow={false} />)}
