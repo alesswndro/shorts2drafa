@@ -1,3 +1,4 @@
+import {ToChegando, TC_DURATION} from './tochegando/TC';
 import React from 'react';
 import {Composition} from 'remotion';
 import {CastTest} from './CastTest';
@@ -62,6 +63,7 @@ export const Root: React.FC = () => (
     <Composition id="NEIDE-capa-9x16" component={CoverNeide} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="NEIDE-capa-3x4" component={CoverNeide} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="CINCO" component={Cinco} durationInFrames={CINCO_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="TOCHEGANDO" component={ToChegando} durationInFrames={TC_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CINCO-capa-9x16" component={CoverCinco} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="CINCO-capa-3x4" component={CoverCinco} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="LookTest" component={LookTest} defaultProps={{shot: 0}} durationInFrames={30} fps={30} width={1080} height={1920} />

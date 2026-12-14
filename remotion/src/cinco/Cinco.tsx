@@ -12,7 +12,7 @@ import {hairBump} from '../blocky/cabelo2';
 import {EffectComposer, DepthOfField, Vignette, BrightnessContrast, HueSaturation, Bloom, Noise} from '@react-three/postprocessing';
 import {B, Placa, CamRig, Luz, Arvore, Arbusto, Cerca, Casa, Rua, Poste, Hidrante, Caixinha, Nuvem, Semaforo, Moto, Gelo, Teia, Quarto} from '../blocky/cidade';
 
-type V3 = [number, number, number];
+export type V3 = [number, number, number];
 type W2 = {w: string; start: number; end: number; spk: string};
 const W = align.words as W2[];
 const sec = (s: number) => Math.round(s * FPS);
@@ -49,7 +49,7 @@ const maeChunk = new Set(CHUNKS.map((c, k) => (W[c[0]].spk === 'c' ? k : -1)).fi
 const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (maeChunk.has(k) ? P2.cyan : P2.magenta));
 
 // ---------- câmera ----------
-type CK = [number, V3, V3, number?];
+export type CK = [number, V3, V3, number?];
 const camAt = (f: number, keys: CK[]) => {
   if (f <= keys[0][0]) return {pos: keys[0][1], look: keys[0][2], fov: keys[0][3] ?? 40};
   for (let i = 0; i < keys.length - 1; i++) {
@@ -64,14 +64,14 @@ const camAt = (f: number, keys: CK[]) => {
   return {pos: l[1], look: l[2], fov: l[3] ?? 40};
 };
 /** chave por enquadramento: alvo, giro (0 = de frente, +x), inclinação, altura visível V (mundo) */
-const ck = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40, k = 1): CK => {
+export const ck = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40, k = 1): CK => {
   const d = V / (2 * Math.tan((fov * Math.PI) / 360)), y = (yaw * Math.PI) / 180, pt = (pitch * Math.PI) / 180;
   const T = tg.map((x) => x * k) as V3;
   return [fr, [T[0] + d * Math.cos(pt) * Math.sin(y), T[1] + d * Math.sin(pt), T[2] + d * Math.cos(pt) * Math.cos(y)], T, fov];
 };
 export const cc = (fr: number, tg: V3, yaw: number, pitch: number, V: number, fov = 40) => ck(fr, tg, yaw, pitch, V, fov, 1.5);
 /** câmera + lente: tremida de mão leve, foco no alvo (fundo desfocado), grade de cor */
-const Cam: React.FC<{f: number; keys: CK[]; shake?: number; blur?: number; warm?: boolean}> = ({f, keys, shake = 0, blur = 5, warm = false}) => {
+export const Cam: React.FC<{f: number; keys: CK[]; shake?: number; blur?: number; warm?: boolean}> = ({f, keys, shake = 0, blur = 5, warm = false}) => {
   const c = camAt(f, keys);
   const d = Math.hypot(c.pos[0] - c.look[0], c.pos[1] - c.look[1], c.pos[2] - c.look[2]);
   const hand = 0.004 * d;
@@ -111,7 +111,7 @@ export const CH: Record<string, CharDef> = {
 
 // acessórios (no referencial do boneco; cabeça: x±0.33, y 2.14–2.80, z±0.33)
 /** barba comprida afunilada e lisa (5 anos sem fazer) */
-const Barba: React.FC<{len?: number; c?: string}> = ({len = 1.0, c = '#ECECF2'}) => {
+export const Barba: React.FC<{len?: number; c?: string}> = ({len = 1.0, c = '#ECECF2'}) => {
   const geo = React.useMemo(() => {
     const pts = [[0.0, 0.04], [0.29, 0.02], [0.33, -0.12], [0.3, -0.35], [0.22, -0.62], [0.12, -0.88], [0.03, -1]].map(([r, y]) => new THREE.Vector2(r, y < -0.05 ? y * len : y));
     return new THREE.LatheGeometry(pts, 40);
@@ -156,7 +156,7 @@ const Salao: React.FC<{p: V3; flash?: number}> = ({p, flash = 0}) => (
 );
 
 const PLACA_PROIBIDO = 'PROIBIDO FALAR\n"SÓ MAIS 5\nMINUTINHOS"';
-export const Cidade: React.FC<{salaoFlash?: number}> = ({salaoFlash = 0}) => (
+export const Cidade: React.FC<{salaoFlash?: number; placa?: string}> = ({salaoFlash = 0, placa = PLACA_PROIBIDO}) => (
   <group>
     <fog attach="fog" args={['#D6EEFF', 32, 95]} />
     <Rua len={90} crosswalk={12.5} />
@@ -188,7 +188,7 @@ export const Cidade: React.FC<{salaoFlash?: number}> = ({salaoFlash = 0}) => (
     {/* placa do proibido */}
     <group position={[-3.2, 0.24, -3.5]}>
       <B p={[0, 1.6, 0]} s={[0.14, 3.2, 0.14]} c="#9AA1AB" round={0.04} metal={0.5} />
-      <Placa p={[0, 3.6, 0.1]} w={2.4} h={1.7} text={PLACA_PROIBIDO} bg="#E5484D" fg="#FFFFFF" frame="#FFFFFF" />
+      <Placa p={[0, 3.6, 0.1]} w={2.4} h={1.7} text={placa} bg="#E5484D" fg="#FFFFFF" frame="#FFFFFF" />
     </group>
     {/* morros e nuvens no fundo */}
     {[[-40, -55, 26], [-8, -60, 34], [25, -56, 28], [55, -60, 30]].map(([x, z, w], i) => <B key={i} p={[x, 2, z]} s={[w, 10 + i * 2, 14]} c={i % 2 ? '#8CCB6E' : '#7DBB5C'} round={5} shadow={false} rough={1} />)}
@@ -214,11 +214,11 @@ const Cabelao: React.FC<{x: number; z: number; f: number}> = ({x, z, f}) => {
 
 
 // ---------- overlays ----------
-const Flash: React.FC<{at: number; f: number}> = ({at, f}) => {
+export const Flash: React.FC<{at: number; f: number}> = ({at, f}) => {
   const o = interpolate(f, [at, at + 2, at + 9], [0, 0.85, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return o > 0 ? <AbsoluteFill style={{background: `rgba(220,248,255,${o})`}} /> : null;
 };
-const Bolha: React.FC<{at: number; until: number; x: number; y: number; text?: string; r?: number; tail?: 'l' | 'r'}> = ({at, until, x, y, text = 'SÓ MAIS 5\nMINUTINHOS...', r = -4, tail = 'l'}) => {
+export const Bolha: React.FC<{at: number; until: number; x: number; y: number; text?: string; r?: number; tail?: 'l' | 'r'}> = ({at, until, x, y, text = 'SÓ MAIS 5\nMINUTINHOS...', r = -4, tail = 'l'}) => {
   const f = useCurrentFrame();
   if (f < at || f >= until) return null;
   const s = pop(f, at, 9);
@@ -230,7 +230,7 @@ const Bolha: React.FC<{at: number; until: number; x: number; y: number; text?: s
     </div>
   );
 };
-const Stamp: React.FC<{at: number; until?: number; x: number; y: number; text: string; color?: string; size?: number; r?: number}> = ({at, until = 99999, x, y, text, color = '#E5484D', size = 120, r = -10}) => {
+export const Stamp: React.FC<{at: number; until?: number; x: number; y: number; text: string; color?: string; size?: number; r?: number}> = ({at, until = 99999, x, y, text, color = '#E5484D', size = 120, r = -10}) => {
   const f = useCurrentFrame();
   if (f < at || f >= until) return null;
   const s = Math.max(1, 2.2 - (f - at) * 0.3);

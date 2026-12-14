@@ -1,0 +1,621 @@
+{
+"duration": 29.126531,
+"words": [
+{
+"w": "Nessa",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 0.08,
+"end": 0.4
+},
+{
+"w": "cidade,",
+"line": 0,
+"quote": false,
+"s": 3,
+"start": 0.68,
+"end": 1
+},
+{
+"w": "quem",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 1.04,
+"end": 1.2
+},
+{
+"w": "fala",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 1.28,
+"end": 1.44
+},
+{
+"w": "\"tô",
+"line": 0,
+"quote": false,
+"s": 1,
+"start": 1.6,
+"end": 1.84
+},
+{
+"w": "chegando\"...",
+"line": 0,
+"quote": false,
+"s": 3,
+"start": 1.88,
+"end": 2.8
+},
+{
+"w": "chega.",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 2.88,
+"end": 3.44
+},
+{
+"w": "Na",
+"line": 0,
+"quote": false,
+"s": 1,
+"start": 3.52,
+"end": 3.6
+},
+{
+"w": "hora.",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 3.68,
+"end": 4.16
+},
+{
+"w": "Do",
+"line": 0,
+"quote": false,
+"s": 1,
+"start": 4.2,
+"end": 4.24
+},
+{
+"w": "jeito",
+"line": 0,
+"quote": false,
+"s": 3,
+"start": 4.4,
+"end": 4.64
+},
+{
+"w": "que",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 4.72,
+"end": 4.8
+},
+{
+"w": "tiver.",
+"line": 0,
+"quote": false,
+"s": 2,
+"start": 4.84,
+"end": 5.4
+},
+{
+"w": "O",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 5.67,
+"end": 5.68
+},
+{
+"w": "Jefferson",
+"line": 1,
+"quote": false,
+"s": 3,
+"start": 5.76,
+"end": 6.24
+},
+{
+"w": "falou",
+"line": 1,
+"quote": false,
+"s": 3,
+"start": 6.32,
+"end": 6.48
+},
+{
+"w": "no",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 6.56,
+"end": 6.64
+},
+{
+"w": "banho.",
+"line": 1,
+"quote": false,
+"s": 2,
+"start": 6.72,
+"end": 7.28
+},
+{
+"w": "Apareceu",
+"line": 1,
+"quote": false,
+"s": 5,
+"start": 7.36,
+"end": 7.76
+},
+{
+"w": "no",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 7.8,
+"end": 7.84
+},
+{
+"w": "churrasco",
+"line": 1,
+"quote": false,
+"s": 3,
+"start": 7.92,
+"end": 8.32
+},
+{
+"w": "de",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 8.4,
+"end": 8.48
+},
+{
+"w": "toalha",
+"line": 1,
+"quote": false,
+"s": 3,
+"start": 8.56,
+"end": 8.96
+},
+{
+"w": "e",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 9,
+"end": 9.04
+},
+{
+"w": "com",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 9.12,
+"end": 9.2
+},
+{
+"w": "shampoo",
+"line": 1,
+"quote": false,
+"s": 3,
+"start": 9.28,
+"end": 9.68
+},
+{
+"w": "na",
+"line": 1,
+"quote": false,
+"s": 1,
+"start": 9.76,
+"end": 9.84
+},
+{
+"w": "cabeça.",
+"line": 1,
+"quote": false,
+"s": 3,
+"start": 9.947,
+"end": 10.72
+},
+{
+"w": "A",
+"line": 2,
+"quote": false,
+"s": 1,
+"start": 10.76,
+"end": 10.8
+},
+{
+"w": "Dona",
+"line": 2,
+"quote": false,
+"s": 2,
+"start": 10.84,
+"end": 11.04
+},
+{
+"w": "Neide",
+"line": 2,
+"quote": false,
+"s": 3,
+"start": 11.12,
+"end": 11.44
+},
+{
+"w": "falou",
+"line": 2,
+"quote": false,
+"s": 3,
+"start": 11.52,
+"end": 11.68
+},
+{
+"w": "dormindo.",
+"line": 2,
+"quote": false,
+"s": 3,
+"start": 11.76,
+"end": 12.56
+},
+{
+"w": "Acordou",
+"line": 2,
+"quote": false,
+"s": 4,
+"start": 12.64,
+"end": 12.96
+},
+{
+"w": "no",
+"line": 2,
+"quote": false,
+"s": 1,
+"start": 13.04,
+"end": 13.12
+},
+{
+"w": "meio",
+"line": 2,
+"quote": false,
+"s": 3,
+"start": 13.2,
+"end": 13.36
+},
+{
+"w": "do",
+"line": 2,
+"quote": false,
+"s": 1,
+"start": 13.44,
+"end": 13.52
+},
+{
+"w": "culto,",
+"line": 2,
+"quote": false,
+"s": 2,
+"start": 13.6,
+"end": 13.96
+},
+{
+"w": "de",
+"line": 2,
+"quote": false,
+"s": 1,
+"start": 14,
+"end": 14.08
+},
+{
+"w": "camisola",
+"line": 2,
+"quote": false,
+"s": 4,
+"start": 14.16,
+"end": 14.64
+},
+{
+"w": "e",
+"line": 2,
+"quote": false,
+"s": 1,
+"start": 14.72,
+"end": 14.76
+},
+{
+"w": "de",
+"line": 2,
+"quote": false,
+"s": 1,
+"start": 14.8,
+"end": 14.88
+},
+{
+"w": "bobe.",
+"line": 2,
+"quote": false,
+"s": 2,
+"start": 14.96,
+"end": 15.6
+},
+{
+"w": "O",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 15.64,
+"end": 15.68
+},
+{
+"w": "motoboy",
+"line": 3,
+"quote": false,
+"s": 3,
+"start": 15.76,
+"end": 16.32
+},
+{
+"w": "falou",
+"line": 3,
+"quote": false,
+"s": 3,
+"start": 16.4,
+"end": 16.64
+},
+{
+"w": "antes",
+"line": 3,
+"quote": false,
+"s": 2,
+"start": 16.8,
+"end": 16.96
+},
+{
+"w": "de",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 17,
+"end": 17.04
+},
+{
+"w": "fazer",
+"line": 3,
+"quote": false,
+"s": 2,
+"start": 17.12,
+"end": 17.36
+},
+{
+"w": "a",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 17.44,
+"end": 17.52
+},
+{
+"w": "pizza.",
+"line": 3,
+"quote": false,
+"s": 2,
+"start": 17.72,
+"end": 18.08
+},
+{
+"w": "Chegou",
+"line": 3,
+"quote": false,
+"s": 3,
+"start": 18.16,
+"end": 18.4
+},
+{
+"w": "com",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 18.44,
+"end": 18.48
+},
+{
+"w": "a",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 18.52,
+"end": 18.56
+},
+{
+"w": "massa",
+"line": 3,
+"quote": false,
+"s": 2,
+"start": 18.68,
+"end": 18.88
+},
+{
+"w": "crua",
+"line": 3,
+"quote": false,
+"s": 2,
+"start": 18.96,
+"end": 19.28
+},
+{
+"w": "e",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 19.32,
+"end": 19.36
+},
+{
+"w": "um",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 19.4,
+"end": 19.44
+},
+{
+"w": "tomate",
+"line": 3,
+"quote": false,
+"s": 3,
+"start": 19.52,
+"end": 19.92
+},
+{
+"w": "inteiro.",
+"line": 3,
+"quote": false,
+"s": 4,
+"start": 20.12,
+"end": 20.8
+},
+{
+"w": "Por",
+"line": 3,
+"quote": false,
+"s": 1,
+"start": 20.937,
+"end": 20.96
+},
+{
+"w": "isso",
+"line": 3,
+"quote": false,
+"s": 2,
+"start": 21.04,
+"end": 21.2
+},
+{
+"w": "eu",
+"line": 4,
+"quote": false,
+"s": 2,
+"start": 21.32,
+"end": 21.44
+},
+{
+"w": "nunca",
+"line": 4,
+"quote": false,
+"s": 2,
+"start": 21.52,
+"end": 21.76
+},
+{
+"w": "minto.",
+"line": 4,
+"quote": false,
+"s": 2,
+"start": 21.84,
+"end": 22.48
+},
+{
+"w": "Nunca.",
+"line": 4,
+"quote": false,
+"s": 2,
+"start": 22.56,
+"end": 23.04
+},
+{
+"w": "Tô",
+"line": 5,
+"quote": false,
+"s": 1,
+"start": 23.267,
+"end": 23.32
+},
+{
+"w": "chegando,",
+"line": 5,
+"quote": false,
+"s": 3,
+"start": 23.36,
+"end": 23.8
+},
+{
+"w": "mãe.",
+"line": 5,
+"quote": false,
+"s": 2,
+"start": 23.84,
+"end": 24.24
+},
+{
+"w": "Já",
+"line": 5,
+"quote": false,
+"s": 1,
+"start": 24.28,
+"end": 24.36
+},
+{
+"w": "tô",
+"line": 5,
+"quote": false,
+"s": 1,
+"start": 24.4,
+"end": 24.52
+},
+{
+"w": "no",
+"line": 5,
+"quote": false,
+"s": 1,
+"start": 24.56,
+"end": 24.64
+},
+{
+"w": "ônibus.",
+"line": 5,
+"quote": false,
+"s": 3,
+"start": 24.72,
+"end": 25.36
+},
+{
+"w": "...Eu",
+"line": 6,
+"quote": false,
+"s": 2,
+"start": 26.7,
+"end": 26.86
+},
+{
+"w": "explico.",
+"line": 6,
+"quote": false,
+"s": 3,
+"start": 26.98,
+"end": 27.5
+},
+{
+"w": "Nessa",
+"line": 6,
+"quote": false,
+"s": 2,
+"start": 27.9,
+"end": 28.14
+},
+{
+"w": "cidade—",
+"line": 6,
+"quote": false,
+"s": 3,
+"start": 28.22,
+"end": 29.18
+}
+]
+}
