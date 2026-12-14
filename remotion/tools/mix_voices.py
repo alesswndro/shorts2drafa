@@ -38,12 +38,12 @@ for k, it in enumerate(ins):
     seg_w = [dict(w, spk="n", start=min(max(w["start"], pos), cut - 0.05), end=min(max(w["end"], pos + 0.05), cut)) for j, w in enumerate(na) if wpos <= j <= i]
     emit(nar[int(pos * SR): int(cut * SR)], seg_w, pos)
     wpos = i + 1
-    out.append(np.zeros(int(gap * SR))); t += gap
+    pre = gap + it.get("pre", 0); out.append(np.zeros(int(pre * SR))); t += pre
     a, b = it["char"]
     seg = chr_[int(a * SR): int(b * SR)].copy(); fd = int(.03 * SR); seg[:fd] *= np.linspace(0, 1, fd); seg[-fd:] *= np.linspace(1, 0, fd)
     it["at"] = round(t, 3); it["dur"] = round(b - a, 3)
     emit(seg, [dict(w, spk="c") for w in ca if a <= w["start"] < b], a)
-    out.append(np.zeros(int(gap * SR))); t += gap
+    post = gap + it.get("post", 0); out.append(np.zeros(int(post * SR))); t += post
     pos = max(cut, sb - 0.03)
     it["silence"] = [round(sa, 2), round(sb, 2)]
 emit(nar[int(pos * SR):], [dict(w, spk="n", start=max(w["start"], pos)) for j, w in enumerate(na) if j >= wpos], pos)

@@ -103,6 +103,8 @@ LIB = {
     "siren": lambda: np.sin(2 * np.pi * np.cumsum(700 + 250 * np.sin(2 * np.pi * 2 * np.arange(int(1.2 * SR)) / SR)) / SR) * env(int(1.2 * SR), .05, 1.5) * .3,
     "poof": lambda: P(lp(noise(.45), .08) * env(int(.45 * SR), .004, .3) * 2.2, sweep(600, 90, .3, .2) * .5),
     "scratch": lambda: lp(noise(.5), .35) * np.abs(np.sin(np.linspace(0, 9, int(.5 * SR)))) ** 2 * env(int(.5 * SR), .005, .15) * 1.6 + sweep(900, 120, .5, .2) * .35,
+    "glitch": lambda: np.concatenate([np.sign(np.sin(2 * np.pi * f * np.arange(int(.07 * SR)) / SR)) * .25 * (k % 2) for k, f in enumerate([1200, 1200, 900, 900, 700, 700, 450, 450, 300, 300, 200])]) + np.pad(lp(noise(.3), .5) * .4, (0, int(.47 * SR))),
+    "beep": lambda: P(note(2093, .12, .002, .05) * .6, np.pad(note(2093, .14, .002, .06) * .6, (int(.16 * SR), 0))),
     "sting": lambda: P(*[note(f, 1.6, .01, .7, (1, .3)) for f in (220, 277.2, 329.6, 440)]) * .35,
 }
 for t, kind in cues["sfx"]:

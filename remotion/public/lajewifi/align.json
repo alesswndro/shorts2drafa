@@ -1,0 +1,823 @@
+{
+ "duration": 35.7,
+ "words": [
+  {
+   "w": "Nessa",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 0.4,
+   "end": 0.96,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.04,
+   "end": 1.2,
+   "spk": "n"
+  },
+  {
+   "w": "internet",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.36,
+   "end": 1.52,
+   "spk": "n"
+  },
+  {
+   "w": "só",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.56,
+   "end": 1.68,
+   "spk": "n"
+  },
+  {
+   "w": "pega",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.76,
+   "end": 2.08,
+   "spk": "n"
+  },
+  {
+   "w": "num",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 2.16,
+   "end": 2.24,
+   "spk": "n"
+  },
+  {
+   "w": "lugar.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 2.28,
+   "end": 2.92,
+   "spk": "n"
+  },
+  {
+   "w": "Na",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 2.96,
+   "end": 3.12,
+   "spk": "n"
+  },
+  {
+   "w": "laje",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.2,
+   "end": 3.52,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.56,
+   "end": 3.6,
+   "spk": "n"
+  },
+  {
+   "w": "Seu",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.68,
+   "end": 3.84,
+   "spk": "n"
+  },
+  {
+   "w": "Jorge.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.92,
+   "end": 4.4,
+   "spk": "n"
+  },
+  {
+   "w": "Tem",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 4.76,
+   "end": 4.8,
+   "spk": "n"
+  },
+  {
+   "w": "crente",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 4.88,
+   "end": 5.2,
+   "spk": "n"
+  },
+  {
+   "w": "fazendo",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 5.24,
+   "end": 5.6,
+   "spk": "n"
+  },
+  {
+   "w": "live",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 5.76,
+   "end": 5.92,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 6.0,
+   "end": 6.08,
+   "spk": "n"
+  },
+  {
+   "w": "culto,",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 6.16,
+   "end": 6.68,
+   "spk": "n"
+  },
+  {
+   "w": "vó",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 6.72,
+   "end": 6.88,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 6.96,
+   "end": 7.04,
+   "spk": "n"
+  },
+  {
+   "w": "chamada",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 7.08,
+   "end": 7.44,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 7.52,
+   "end": 7.6,
+   "spk": "n"
+  },
+  {
+   "w": "vídeo,",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 7.68,
+   "end": 8.04,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 8.08,
+   "end": 8.12,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 8.16,
+   "end": 8.32,
+   "spk": "n"
+  },
+  {
+   "w": "Cleiton",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 8.36,
+   "end": 8.64,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 8.68,
+   "end": 8.72,
+   "spk": "n"
+  },
+  {
+   "w": "reunião",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 8.8,
+   "end": 9.12,
+   "spk": "n"
+  },
+  {
+   "w": "da",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 9.24,
+   "end": 9.36,
+   "spk": "n"
+  },
+  {
+   "w": "firma,",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 9.4,
+   "end": 9.72,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 9.76,
+   "end": 9.84,
+   "spk": "n"
+  },
+  {
+   "w": "camisa",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 9.92,
+   "end": 10.16,
+   "spk": "n"
+  },
+  {
+   "w": "social...",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 10.24,
+   "end": 10.96,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 11.12,
+   "end": 11.2,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 11.28,
+   "end": 11.36,
+   "spk": "n"
+  },
+  {
+   "w": "bermuda.",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 11.52,
+   "end": 12.2,
+   "spk": "n"
+  },
+  {
+   "w": "Seu",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 12.48,
+   "end": 12.6,
+   "spk": "n"
+  },
+  {
+   "w": "Jorge,",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 12.64,
+   "end": 13.12,
+   "spk": "n"
+  },
+  {
+   "w": "qual",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.2,
+   "end": 13.28,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.32,
+   "end": 13.36,
+   "spk": "n"
+  },
+  {
+   "w": "senha",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.44,
+   "end": 13.6,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.64,
+   "end": 13.68,
+   "spk": "n"
+  },
+  {
+   "w": "Wi-Fi?",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 13.76,
+   "end": 14.32,
+   "spk": "n"
+  },
+  {
+   "w": "Dez",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 14.76,
+   "end": 15.08,
+   "spk": "c"
+  },
+  {
+   "w": "conto",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 15.16,
+   "end": 15.48,
+   "spk": "c"
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 15.52,
+   "end": 15.56,
+   "spk": "c"
+  },
+  {
+   "w": "hora.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 15.64,
+   "end": 16.28,
+   "spk": "c"
+  },
+  {
+   "w": "A",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 16.52,
+   "end": 16.6,
+   "spk": "c"
+  },
+  {
+   "w": "senha",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 16.68,
+   "end": 17.08,
+   "spk": "c"
+  },
+  {
+   "w": "é",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 17.16,
+   "end": 17.4,
+   "spk": "c"
+  },
+  {
+   "w": "\"SeuJorgeLindo\".",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 17.56,
+   "end": 19.0,
+   "spk": "c"
+  },
+  {
+   "w": "Tudo",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 19.04,
+   "end": 19.24,
+   "spk": "c"
+  },
+  {
+   "w": "junto.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 19.32,
+   "end": 19.88,
+   "spk": "c"
+  },
+  {
+   "w": "Ninguém",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 20.34,
+   "end": 20.67,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 20.75,
+   "end": 21.07,
+   "spk": "n"
+  },
+  {
+   "w": "perguntou",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 21.15,
+   "end": 21.55,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 21.63,
+   "end": 21.71,
+   "spk": "n"
+  },
+  {
+   "w": "onde",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 21.83,
+   "end": 21.95,
+   "spk": "n"
+  },
+  {
+   "w": "vinha",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 22.03,
+   "end": 22.19,
+   "spk": "n"
+  },
+  {
+   "w": "esse",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 22.27,
+   "end": 22.35,
+   "spk": "n"
+  },
+  {
+   "w": "Wi-Fi.",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 22.39,
+   "end": 23.01,
+   "spk": "n"
+  },
+  {
+   "w": "SEU",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 24.718,
+   "end": 24.83,
+   "spk": "c"
+  },
+  {
+   "w": "JORGE!",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 24.91,
+   "end": 25.67,
+   "spk": "c"
+  },
+  {
+   "w": "Para",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 25.87,
+   "end": 26.11,
+   "spk": "c"
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 26.19,
+   "end": 26.27,
+   "spk": "c"
+  },
+  {
+   "w": "roubar",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 26.39,
+   "end": 26.67,
+   "spk": "c"
+  },
+  {
+   "w": "a",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 26.71,
+   "end": 26.75,
+   "spk": "c"
+  },
+  {
+   "w": "minha",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 26.83,
+   "end": 26.91,
+   "spk": "c"
+  },
+  {
+   "w": "internet!",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 27.31,
+   "end": 27.87,
+   "spk": "c"
+  },
+  {
+   "w": "...Laje",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 29.05,
+   "end": 29.37,
+   "spk": "c"
+  },
+  {
+   "w": "fechada,",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 29.45,
+   "end": 29.93,
+   "spk": "c"
+  },
+  {
+   "w": "pessoal.",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 29.97,
+   "end": 30.73,
+   "spk": "c"
+  },
+  {
+   "w": "Nessa",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 31.367,
+   "end": 31.54,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 31.62,
+   "end": 32.18,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 32.26,
+   "end": 32.3,
+   "spk": "n"
+  },
+  {
+   "w": "internet",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 32.34,
+   "end": 32.74,
+   "spk": "n"
+  },
+  {
+   "w": "só",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 32.78,
+   "end": 32.9,
+   "spk": "n"
+  },
+  {
+   "w": "pega",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 32.98,
+   "end": 33.3,
+   "spk": "n"
+  },
+  {
+   "w": "num",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 33.38,
+   "end": 33.46,
+   "spk": "n"
+  },
+  {
+   "w": "lugar.",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 33.5,
+   "end": 34.1,
+   "spk": "n"
+  },
+  {
+   "w": "Na",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 34.18,
+   "end": 34.34,
+   "spk": "n"
+  },
+  {
+   "w": "laje",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 34.42,
+   "end": 34.74,
+   "spk": "n"
+  },
+  {
+   "w": "da",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 34.78,
+   "end": 34.82,
+   "spk": "n"
+  },
+  {
+   "w": "Dona",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 34.9,
+   "end": 35.06,
+   "spk": "n"
+  },
+  {
+   "w": "Neide.",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 35.14,
+   "end": 35.78,
+   "spk": "n"
+  }
+ ],
+ "inserts": [
+  {
+   "after": 43,
+   "char": [
+    0.0,
+    5.42
+   ],
+   "at": 14.6,
+   "dur": 5.42,
+   "silence": [
+    14.35,
+    14.46
+   ]
+  },
+  {
+   "after": 51,
+   "char": [
+    7.82,
+    11.34
+   ],
+   "pre": 1.3,
+   "at": 24.51,
+   "dur": 3.52,
+   "silence": [
+    17.17,
+    17.37
+   ]
+  },
+  {
+   "after": 51,
+   "char": [
+    5.45,
+    7.52
+   ],
+   "pre": 0.15,
+   "post": 0.35,
+   "at": 28.58,
+   "dur": 2.07,
+   "silence": [
+    17.17,
+    17.37
+   ]
+  }
+ ]
+}

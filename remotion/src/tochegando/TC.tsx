@@ -75,7 +75,7 @@ export const Poof: React.FC<{at: number; p: V3; s?: number}> = ({at, p, s = 1}) 
   </group>;
 };
 /** celular na orelha (lado direito do boneco = -x) */
-const Fone: React.FC = () => <B p={[-0.5, 2.05, 1.12]} r={[-0.25, 0, 0]} s={[0.26, 0.46, 0.05]} c="#1A1A22" round={0.03} />;
+export const Fone: React.FC = () => <B p={[-0.5, 2.05, 1.12]} r={[-0.25, 0, 0]} s={[0.26, 0.46, 0.05]} c="#1A1A22" round={0.03} />;
 export const POSE_FONE = {armR: [-1.4, 0, 0.25] as [number, number, number]};
 /** espuma de shampoo */
 const Espuma: React.FC = () => <group>
@@ -83,7 +83,7 @@ const Espuma: React.FC = () => <group>
     <mesh key={i} position={q as V3} castShadow><sphereGeometry args={[0.15 + (i % 3) * 0.04, 16, 12]} /><meshStandardMaterial color="#FFFFFF" roughness={0.35} /></mesh>)}
 </group>;
 /** bobes na cabeça */
-const Bobes: React.FC = () => <group>
+export const Bobes: React.FC = () => <group>
   {[[-0.2, 2.86, 0.12], [0.2, 2.86, 0.12], [0, 2.9, -0.05], [-0.22, 2.82, -0.2], [0.22, 2.82, -0.2]].map((q, i) =>
     <mesh key={i} position={q as V3} rotation={[0, 0, Math.PI / 2]} castShadow><cylinderGeometry args={[0.08, 0.08, 0.2, 14]} /><meshStandardMaterial color={['#FF6FA3', '#2EC4E6', '#FFD23F'][i % 3]} roughness={0.5} /></mesh>)}
 </group>;

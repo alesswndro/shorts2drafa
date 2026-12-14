@@ -1,0 +1,7 @@
+{"narr": "public/lajewifi/narr.mp3", "narr_align": "public/lajewifi/al_narr.json",
+ "char": "public/lajewifi/chars.wav", "char_align": "public/lajewifi/al_char.json",
+ "char_db": 1.0, "gap": 0.2,
+ "inserts": [{"after": 43, "char": [0.0, 5.42]},
+             {"after": 51, "char": [7.82, 11.34], "pre": 1.3},
+             {"after": 51, "char": [5.45, 7.52], "pre": 0.15, "post": 0.35}],
+ "out_wav": "public/lajewifi/voz.wav", "out_json": "public/lajewifi/align.json"}

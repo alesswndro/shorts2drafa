@@ -132,3 +132,11 @@
 - Fase 2 (monetizar): passar pra ~1 min quando tiver audiência. Transição gradual (30→40→50→60 s), mesmos personagens/formato.
 - Visual novo: 3D com bonecos de blocos (three.js no Remotion). NÃO copiar o avatar do Roblox (cabeça redonda, carinha sorrindo, nome/logo): corpo de blocos genérico + rosto próprio animável.
 - Roteiro novo: começa no meio da ação, diálogo entre personagens (cada um com voz), 2–3 escaladas rápidas, cortes a cada 1–2 s, final emenda no começo. Pergunta de comentário só na legenda/descrição.
+
+## REGRA DO PRIMEIRO FRAME (usuário, 2026-12-14) — vale pra todo vídeo do nicho
+- O 1º frame de todo vídeo segue o MESMO estilo (identidade do canal).
+- Padrão escolhido: **plano aberto da cidade, mesma câmera, com a placa da prefeitura no centro-esquerda mostrando a regra do episódio**
+  (`cc(0, [-2, 1.5, -4], 22, 34, 26, 50)` + `<Cidade placa="AVISO: ..."/>`). Céu azul, rua, casas — sempre igual; só o texto da placa muda.
+- Depois do 1º frame: empurra a câmera na placa enquanto o narrador fala "Nessa cidade, ...", e corta pra história.
+- "Cinco minutinhos" e "Tô chegando" já começam assim.
+- Estrutura: não repetir "regra → 3 exemplos → protagonista" 3 vezes seguidas. O 3º vídeo (Wi-Fi da laje) é cena única com diálogo e virada.
