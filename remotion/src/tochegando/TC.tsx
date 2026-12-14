@@ -258,7 +258,7 @@ export const ToChegando: React.FC = () => {
               pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], armL: [-1.2, 0, 0], ...POSE_FONE}}><Fone /></P>}
           </Hum>
         </group>
-        <Cam f={f} keys={[cc(S.motoRua[0], [9.7, 1.75, 1.5], 62, 6, 3.6, 34), cc(S.motoRua[1], [9.7, 1.78, 1.5], 70, 5, 2.9, 34)]} />
+        <Cam f={f} keys={[cc(S.motoRua[0], [9.7, 1.75, 1.5], 84, 6, 3.6, 34), cc(S.motoRua[1], [9.7, 1.78, 1.5], 74, 5, 2.9, 34)]} />
       </>;
     } else if (sc === 'pizza') {
       const here = f >= POOF_MOTO + 3;
