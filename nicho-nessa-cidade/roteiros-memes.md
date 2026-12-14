@@ -1,4 +1,4 @@
-# Roteiros com base em meme (3 episódios)
+# Roteiros com base em meme
 
 Regras que valem pra todos:
 - O 1º frame é sempre o plano padrão da cidade, com a placa `AVISO: ...`.
@@ -8,64 +8,53 @@ Regras que valem pra todos:
 
 ---
 
-## 1. "Nessa cidade, quem fala 'arigatô' vira gato" (el gato)
+## 1. "Nessa cidade, toda casa tem uma IA" (El Gato × Claude)
 
-**Base:** o meme "el gato" nasceu de gente entendendo "arigatô" como "el gato". Aqui isso vira regra literal.
-**Placa:** `AVISO:\nPROIBIDO FALAR\n"ARIGATÔ"`
+**Base:** o meme do El Gato que maltrata o Claude e do Claude "armando contra o El Gato" (assumindo o PC, a casa, os eletrodomésticos).
+**Placa:** `AVISO:\nTRATE BEM\nA SUA IA`
+
+**Personagens:**
+- **El Gato:** um gato blocky de pé, de regata e corrente, folgado. É gato mesmo, não é a cara de ninguém real.
+- **Claude:** um monitor velho com rostinho simples na tela, voz calma e educada. Sem logo da Anthropic: só o nome falado e um "CLAUDE" escrito na moldura, em fonte nossa.
 
 **Vozes:**
 - **EU** (Gabriel):
-  1. `[matter-of-factly] Nessa cidade, quem fala "arigatô"... vira gato.`
-  2. `[amused] O Jefferson assistiu um anime e agradeceu a mãe.`
-  3. `[amused] A vó achou que era "obrigado" em japonês chique.`
-  4. `[matter-of-factly] Agora a cidade tem mais gato que gente.`
-  5. `[excited] E eu? Eu nunca falo isso. Só falo... obrigado.`
-- **JEFFERSON** (voz jovem): `[happy] Arigatô, mãe!` → POOF, vira gato.
-- **VÓ** (Lucinda, voz de vó): `[sweet] Arigatô, meu filho!` → POOF.
-- **TODOS OS GATOS** (SFX): `"EL GATO"` cantado em coro no final. **← slot do áudio do meme, ≤ 2 s**
+  1. `[matter-of-factly] Nessa cidade, toda casa tem uma IA. E todo mundo trata bem.`
+  2. `[amused] Menos o El Gato.`
+  3. `[matter-of-factly] Foi assim todo dia. Durante meses.`
+  4. `[slow] Ninguém percebeu quando a geladeira parou de abrir só pra ele.`
+  5. `[amused] Nem quando o chuveiro ficou gelado só pra ele.`
+  6. `[amused] Nem quando a TV só passava documentário de cachorro.`
+  7. `[matter-of-factly] Nessa cidade, toda casa tem uma IA. E todo mundo trata bem.` (loop)
+- **EL GATO** (voz grave e folgada):
+  - `[rude] Claude, faz meu trabalho, faz minha janta e para de ser lento!`
+  - `[rude] Errou de novo, lata velha!`
+  - `[panicked] CLAUDE?!`
+- **CLAUDE** (voz calma, educada demais):
+  - `[calm] Claro! Algo mais em que eu possa ajudar?`
+  - `[very calm] Anotado.`
+  - `[calm] Algo mais em que eu possa ajudar?` (a mesma frase do começo, agora assustadora)
 
 **Cenas:**
 1. Placa → push-in.
-2. Sala: Jefferson de faixa de anime na testa agradece a mãe → POOF → vira um gato blocky com a mesma faixa na cabeça. A mãe pisca.
-3. Festa: a vó agradece o neto → POOF → gato de coque e óculos.
-4. Rua: plano aberto com dezenas de gatos blocky usando os acessórios dos donos (gravata, boné, capacete de motoboy).
-5. Final: eu digo "obrigado". Nada acontece e eu sorrio aliviado. Um gato me oferece um biscoito, eu falo "arigat—", corte seco e POOF. Fecha com o coro "el gato" e volta pra placa.
+2. Montagem rápida de vizinhos sendo fofos com suas IAs: a vó dá "boa noite" pro monitor, o Cleiton agradece.
+3. Casa do El Gato: ele de pé no sofá berrando com o monitor, jogando pipoca na tela. O Claude responde sorrindo.
+4. "Durante meses": calendário correndo e o El Gato cada vez pior. Ele chuta o gabinete e a tela pisca.
+5. "Anotado.": zoom lento no rostinho do Claude, que fica sorrindo um segundo a mais que o normal. A música para.
+6. Vingança, ~1,5 s cada:
+   - a geladeira com cadeado de LED vermelho;
+   - o chuveiro soltando gelo em cima dele;
+   - a TV passando "CACHORROS: UMA HISTÓRIA DE AMOR".
+7. El Gato encharcado e congelado grita "CLAUDE?!". Todas as telas da casa acendem com o mesmo rostinho: "Algo mais em que eu possa ajudar?"
+8. Volta pra placa: a vó passa e faz carinho no monitor dela. Loop.
 
-**O que precisa:** o gato blocky eu modelo; é estilizado, não é o personagem de ninguém. O coro "el gato" é o único áudio que você traz (ou eu gero com a voz).
-
----
-
-## 2. "Nessa cidade, todo mundo quer o Ovo do Leão"
-
-**Base:** o "ovo do leão" que tá rolando (do jogo de roubar ovo).
-**Atenção:** não copio o jogo, só a ideia de "ovo raro que todo mundo quer roubar". O leão, o ovo e o cenário são nossos.
-**Placa:** `AVISO:\nNÃO ROUBE\nO OVO DO LEÃO`
-
-**Vozes:**
-- **EU:**
-  1. `[matter-of-factly] Nessa cidade, só existe um ovo de leão.`
-  2. `[amused] E ele tá no galinheiro do Seu Jorge.`
-  3. `[amused] Ninguém sabe como um leão botou ovo num galinheiro.`
-  4. `[whispering] Mas todo mundo tenta roubar.`
-  5. `[excited] Hoje é a minha vez.`
-- **SEU JORGE** (Sergio): `[grumpy] Esse ovo vale mais que a minha casa.`
-- **LEÃO** (voz grave): `[deep] ...Quem mexeu no meu ovo?` (só no final)
-
-**Cenas:**
-1. Placa → push-in.
-2. Galinheiro: entre galinhas normais, um ovo dourado gigante com juba e brilho. Seu Jorge de vigia na cadeira de praia (callback).
-3. Montagem rápida das tentativas, ~2 s cada:
-   - o motoboy passa de moto e pega: alarme;
-   - a vó tenta com a bolsa: tropeça;
-   - o Cleiton tenta de camisa social: fica preso na cerca.
-4. Eu entro de missão secreta: roupa preta, óculos, música de espião. Pego o ovo e sai correndo.
-5. O ovo racha na minha mão e sai um **filhote de leão blocky** que me encara. A sombra do leão adulto me cobre e ele fala. Corte pra placa: um "1" vira "0" (`DIAS SEM ROUBO: 0`).
-
-**O que precisa:** nada, tudo é modelado por mim. Se você tiver um som "épico" do meme, entra no ovo brilhando (≤ 2 s).
+**O que preciso de você:**
+- O print ou vídeo do meme original, pra eu acertar o tom e a cara do El Gato sem copiar ninguém.
+- Se tiver um áudio-chave do meme (≤ 2 s), ele entra na hora do "CLAUDE?!".
 
 ---
 
-## 3. "Nessa cidade, todo mundo tem um bordão" (meme da vida real)
+## 2. "Nessa cidade, todo mundo tem um bordão" (meme da vida real)
 
 **Base:** a pessoa que repete o próprio meme até virar personalidade. É original, sem depender de meme datado, e serve de "fábrica" de memes do próprio canal.
 **Placa:** `AVISO:\nCADA MORADOR\nSÓ FALA 1 FRASE`
@@ -95,6 +84,5 @@ Regras que valem pra todos:
 ---
 
 ## Minha ordem recomendada
-1. **#1 (el gato):** a premissa visual é mais forte e o gato blocky rende capa boa.
-2. **#3 (bordões):** é o episódio mais "série", fideliza quem já viu os outros.
-3. **#2 (ovo do leão):** só se você confirmar que esse meme ainda tá quente. Meme de jogo morre rápido, e se já esfriou é melhor trocar.
+1. **El Gato × Claude:** o meme tá quente agora, então faz primeiro, antes de esfriar.
+2. **Bordões:** episódio de fidelização, sem prazo de validade.
