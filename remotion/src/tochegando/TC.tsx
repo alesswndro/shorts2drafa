@@ -75,8 +75,8 @@ const Poof: React.FC<{at: number; p: V3; s?: number}> = ({at, p, s = 1}) => {
   </group>;
 };
 /** celular na orelha (lado direito do boneco = -x) */
-const Fone: React.FC = () => <B p={[-0.42, 2.42, 0.08]} s={[0.08, 0.42, 0.22]} c="#1A1A22" round={0.03} />;
-const POSE_FONE = {armR: [-2.5, 0, 0.75] as [number, number, number]};
+const Fone: React.FC = () => <B p={[-0.5, 2.05, 1.12]} r={[-0.25, 0, 0]} s={[0.26, 0.46, 0.05]} c="#1A1A22" round={0.03} />;
+const POSE_FONE = {armR: [-1.4, 0, 0.25] as [number, number, number]};
 /** espuma de shampoo */
 const Espuma: React.FC = () => <group>
   {[[0, 2.98, 0], [0.22, 2.9, 0.12], [-0.24, 2.92, 0.05], [0.08, 3.08, -0.1], [-0.1, 2.88, 0.24], [0.3, 2.8, -0.15], [-0.3, 2.78, -0.12]].map((q, i) =>
@@ -89,7 +89,7 @@ const Bobes: React.FC = () => <group>
 </group>;
 const Chapeu: React.FC = () => <mesh position={[0.05, 3.08, 0]} rotation={[0, 0, -0.15]} castShadow><coneGeometry args={[0.2, 0.55, 18]} /><meshStandardMaterial color="#FF3D8B" roughness={0.5} /></mesh>;
 const Vaso: React.FC<{p: V3; r?: number}> = ({p, r = 0}) => (
-  <group position={p} rotation={[0, r, 0]}>
+  <group position={p} rotation={[0, r, 0]} scale={1.25}>
     <B p={[0, 0.35, 0]} s={[0.55, 0.7, 0.7]} c="#F4F6F8" round={0.12} rough={0.25} />
     <B p={[0, 0.82, 0.08]} s={[0.95, 0.26, 1.05]} c="#FFFFFF" round={0.12} rough={0.2} />
     <B p={[0, 0.97, 0.08]} s={[0.92, 0.06, 1.0]} c="#E8ECF0" round={0.03} rough={0.3} />
@@ -115,8 +115,6 @@ const Churrasqueira: React.FC<{p: V3; f: number}> = ({p, f}) => (
 const PizzaCrua: React.FC = () => (
   <group position={[0, 2.1, 1.15]}>
     <B p={[0, 0, 0]} s={[1.3, 0.12, 1.3]} c="#F3E2C0" round={0.03} />
-    <B p={[0, 0.62, -0.66]} s={[1.3, 1.25, 0.06]} r={[0.25, 0, 0]} c="#F3E2C0" round={0.03} />
-    <Placa p={[0, 0.65, -0.6]} r={[0.25, 0, 0]} w={0.9} h={0.35} text="PIZZA" bg="#E5484D" fg="#FFFFFF" frame="#E9C48F" />
     <mesh position={[0, 0.1, 0.05]} castShadow><cylinderGeometry args={[0.5, 0.52, 0.08, 32]} /><meshStandardMaterial color="#F6EAD2" roughness={0.9} /></mesh>
     <mesh position={[-0.12, 0.3, 0.15]} castShadow><sphereGeometry args={[0.17, 20, 16]} /><meshStandardMaterial color="#E0302A" roughness={0.3} /></mesh>
     <B p={[-0.12, 0.47, 0.15]} s={[0.08, 0.05, 0.04]} c="#3DA84A" round={0.02} />
@@ -239,14 +237,14 @@ export const ToChegando: React.FC = () => {
       scene = <>
         <Luz inside sun={[4, 14, -8]} warm="#FFE9C8" />
         <Igreja />
-        {fiel(C.fiel1, -3.0, 2.65, 'choque', 1)}{fiel(C.fiel2, -4.6, 2.65, 'desconfiado', 2)}{fiel(C.fiel3, 3.2, 2.65, 'susto', 3)}
-        {fiel(C.v1, 4.6, 4.75, 'choque', 4)}{fiel(C.vo, -3.6, 4.75, 'desconfiado', 5)}{fiel(C.cli, 2.8, 0.55, 'susto', 6)}
+        {fiel(C.fiel1, -1.5, 2.65, 'choque', 1)}{fiel(C.fiel2, -2.7, 2.65, 'desconfiado', 2)}{fiel(C.fiel3, 1.5, 2.65, 'susto', 3)}
+        {fiel(C.v1, 2.6, 4.75, 'choque', 4)}{fiel(C.vo, -1.6, 4.75, 'desconfiado', 5)}{fiel(C.cli, 1.6, 0.55, 'susto', 6)}
         {here && <group position={[-1.9, 1.26, 0.5]} rotation={[0, Math.PI / 2, 0]}>
           <P base={base} ch={C.neide} lie p={[0, 0, 0]} expr={awake ? 'choque' : 'sono'} blink={!awake} face={awake ? {sweat: 1} : {}}><Bobes /></P>
         </group>}
         <Poof at={POOF_NEIDE} p={[-3.3, 0.6, 0.5]} s={1.2} />
         <Cam warm f={f} keys={f < t(37) - 2 ? [ck(S.culto[0], [-4.0, 1.35, 0.5], 180 + 20, 40, 2.6, 34), ck(t(37) - 2, [-4.1, 1.35, 0.5], 180 + 14, 38, 2.1, 34)]
-          : [ck(t(37) - 2, [-0.8, 2.0, 2.6], 180 - 4, 10, 6.8, 38), ck(S.culto[1], [-0.8, 2.0, 2.6], 180 + 4, 9, 6.0, 38)]} />
+          : [ck(t(37) - 2, [-0.3, 1.9, 2.6], 180 - 6, 14, 7.2, 38), ck(S.culto[1], [-0.3, 1.9, 2.6], 180 + 2, 12, 6.4, 38)]} />
       </>;
     } else if (sc === 'motoRua') {
       const gone = f >= t(51) - 2;
@@ -260,7 +258,7 @@ export const ToChegando: React.FC = () => {
               pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], armL: [-1.2, 0, 0], ...POSE_FONE}}><Fone /></P>}
           </Hum>
         </group>
-        <Cam f={f} keys={[cc(S.motoRua[0], [9.6, 1.6, 1.5], -40, 6, 4.2, 36), cc(S.motoRua[1], [9.6, 1.65, 1.5], -34, 5, 3.4, 36)]} />
+        <Cam f={f} keys={[cc(S.motoRua[0], [9.7, 1.75, 1.5], 62, 6, 3.6, 34), cc(S.motoRua[1], [9.7, 1.78, 1.5], 70, 5, 2.9, 34)]} />
       </>;
     } else if (sc === 'pizza') {
       const here = f >= POOF_MOTO + 3;
@@ -277,22 +275,22 @@ export const ToChegando: React.FC = () => {
           <Hum p={[-10.08, 0.24, -4.2]}><Poof at={POOF_MOTO} p={[0, 0, 0]} /></Hum>
         </group>
         <Cam f={f} keys={f < t(54) - 2 ? [cc(S.pizza[0], [-10.08, 1.25, -4.8], 68, 12, 6.0, 38), cc(t(54) - 2, [-10.08, 1.3, -4.8], 74, 10, 5.4, 38)]
-          : f < t(58) - 2 ? [cc(t(54) - 2, [-10.08, 1.7, -4.97], 25, 52, 2.0, 32), cc(t(58) - 2, [-10.08, 1.68, -4.97], 18, 56, 1.7, 32)]
-          : [cc(t(58) - 2, [-10.08, 1.95, -5.4], 58, 3, 2.1, 32), cc(S.pizza[1], [-10.08, 1.97, -5.4], 52, 2, 1.8, 32)]} />
+          : f < t(58) - 2 ? [cc(t(54) - 2, [-10.08, 1.68, -4.97], 95, 50, 1.9, 32), cc(t(58) - 2, [-10.08, 1.66, -4.97], 85, 55, 1.6, 32)]
+          : [cc(t(58) - 2, [-10.08, 2.06, -5.4], 28, 16, 2.1, 32), cc(S.pizza[1], [-10.08, 2.08, -5.4], 22, 15, 1.8, 32)]} />
       </>;
     } else if (sc === 'banheiro' || sc === 'banheiro2') {
       const reveal = sc === 'banheiro' && f >= t(65) - 2;
       const e = sc === 'banheiro' ? 'confiante' : 'normal';
       scene = <>
         <Luz inside sun={[4, 12, 10]} />
-        <Sala wall="#BFE3F0" floor="#E8E8EC" back={-3} side={-4} tiles />
+        <Sala wall="#BFE3F0" floor="#E8E8EC" back={-3} side={-7} tiles />
         <group position={[2.2, 2.4, -2.85]}><B p={[0, 0, 0]} s={[0.1, 0.1, 0.3]} c="#C9CED6" round={0.02} metal={0.6} /><mesh position={[0, -0.12, 0.15]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.2, 0.2, 0.3, 20]} /><meshStandardMaterial color="#FFFFFF" roughness={0.9} /></mesh></group>
         <Vaso p={[0, 0, -2.3]} />
-        <P base={base} ch={C.eu} p={[0, -0.06, -2.05]} expr={e} oculos={sc === 'banheiro'} talk={sc === 'banheiro2' ? talking('n', 75, 81) : talking('n', 60, 65)} blink={blinkAt(f, 9)}
+        <P base={base} ch={C.eu} p={[0, 0.1, -1.95]} expr={e} oculos={sc === 'banheiro'} talk={sc === 'banheiro2' ? talking('n', 75, 81) : talking('n', 60, 65)} blink={blinkAt(f, 9)}
           pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], armL: [-0.5, 0, 0], ...POSE_FONE, head: [0, 0.1, 0.05]}}><Fone /></P>
-        <Cam f={f} keys={sc === 'banheiro2' ? [ck(S.banheiro2[0], [0, 2.3, -2.05], 8, 4, 2.0, 32), ck(S.banheiro2[1], [0, 2.32, -2.05], 4, 3, 1.75, 32)]
-          : reveal ? [ck(t(65) - 2, [0, 2.2, -2.05], 0, 6, 2.0, 32), ck(t(65) + 6, [0, 1.5, -2.05], 0, 10, 4.6, 36), ck(S.banheiro[1], [0, 1.5, -2.05], 0, 10, 4.8, 36)]
-          : [ck(S.banheiro[0], [0, 2.3, -2.05], -6, 3, 2.1, 32), ck(t(65) - 2, [0, 2.32, -2.05], 0, 3, 1.8, 32)]} />
+        <Cam f={f} keys={sc === 'banheiro2' ? [ck(S.banheiro2[0], [0, 2.45, -1.95], 8, 4, 2.0, 32), ck(S.banheiro2[1], [0, 2.47, -1.95], 4, 3, 1.75, 32)]
+          : reveal ? [ck(t(65) - 2, [0, 2.35, -1.95], 0, 6, 2.0, 32), ck(t(65) + 6, [0, 1.5, -2.2], 68, 10, 4.6, 40), ck(S.banheiro[1], [0, 1.5, -2.2], 72, 10, 4.9, 40)]
+          : [ck(S.banheiro[0], [0, 2.45, -1.95], -6, 3, 2.1, 32), ck(t(65) - 2, [0, 2.47, -1.95], 0, 3, 1.8, 32)]} />
       </>;
     } else {
       // festa: mãe no telefone; depois o filho chega com o vaso
@@ -304,7 +302,7 @@ export const ToChegando: React.FC = () => {
         : f < POOF_EU + 22 ? [ck(POOF_EU + 12, [-1.3, 2.45, -3.9], 15, 3, 1.9, 32), ck(POOF_EU + 22, [-1.3, 2.47, -3.9], 12, 3, 1.7, 32)]
         : f < POOF_EU + 31 ? [ck(POOF_EU + 22, [-2.4, 1.7, -1.8], 35, 4, 1.7, 32), ck(POOF_EU + 31, [-2.4, 1.72, -1.8], 30, 4, 1.5, 32)]
         : f < t(82) - 1 ? [ck(POOF_EU + 31, [2.2, 2.42, -1.5], -40, 3, 2.0, 32), ck(t(82) - 1, [2.2, 2.44, -1.5], -36, 3, 1.8, 32)]
-        : [ck(t(82) - 1, [0, 2.28, -0.55], 6, 4, 2.2, 32), ck(TC_DURATION, [0, 2.3, -0.55], 2, 3, 1.75, 32)];
+        : [ck(t(82) - 1, [0, 2.45, -0.7], 6, 4, 2.2, 32), ck(TC_DURATION, [0, 2.47, -0.7], 2, 3, 1.75, 32)];
       scene = <>
         <Luz inside sun={[5, 14, 10]} warm="#FFE6C0" />
         <Festa f={f} />
@@ -316,7 +314,7 @@ export const ToChegando: React.FC = () => {
         <P base={base} ch={C.tio} p={[1.2, 0, -4.4]} r={-0.2} expr={r(3) ? 'susto' : 'feliz'} blink={blinkAt(f, 4)} pose={{armR: [-1.2, 0, 0]}} />
         {arrived && <group position={[0, 0, -0.8]}>
           <Vaso p={[0, 0, -0.25]} />
-          <P base={base} ch={C.eu} p={[0, -0.06, 0]} expr="nervoso" face={{sweat: 1, lookX: f < t(82) ? -0.5 : 0}} talk={talking('n', 82, 85)} blink={blinkAt(f, 9)}
+          <P base={base} ch={C.eu} p={[0, 0.1, 0.1]} expr="nervoso" face={{sweat: 1, lookX: f < t(82) ? -0.5 : 0}} talk={talking('n', 82, 85)} blink={blinkAt(f, 9)}
             pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], armL: [-0.5, 0, 0], armR: f < t(82) ? [-0.5, 0, 0] : [-1.2, 0, -0.4]}} />
         </group>}
         <Poof at={POOF_EU} p={[0, 0.3, -0.9]} s={1.3} />
