@@ -44,19 +44,19 @@ const CHUNKS: Chunk2[] = [
 const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
 
 // ---------- elenco ----------
-const C: Record<string, CharDef> = {
+export const C: Record<string, CharDef> = {
   ...C0, ...CL,
   jefC: {o: {skin: '#E2B48A', top: {kind: 'camiseta', c: '#3DBF6B', logo: '10', c3: '#FFFFFF'}, bottom: {kind: 'bermuda', c: '#2B9FE6', shoes: '#F2F2F2'}}, h: {style: 'baguncado', c: '#3A2A1A'}},
   motoP: {o: {skin: '#8A5634', top: {kind: 'jaqueta', c: '#E5484D', c2: '#F2F2F2'}, bottom: {kind: 'pijama', c: '#7FB3FF'}}},
 };
-const burn = (c: CharDef): CharDef => ({
-  o: {...c.o, skin: '#4A4448', top: {...c.o.top, c: '#2E2E33', c2: '#3A3A40', c3: '#3A3A40'}, bottom: {...c.o.bottom, c: '#26262A', shoes: '#1A1A1A'}},
+export const burn = (c: CharDef, keepBottom = false): CharDef => ({
+  o: {...c.o, skin: '#4A4448', top: {...c.o.top, c: '#2E2E33', c2: '#3A3A40', c3: '#3A3A40'}, bottom: keepBottom ? c.o.bottom : {...c.o.bottom, c: '#26262A', shoes: '#1A1A1A'}},
   h: {style: 'blackpower', c: '#151515'},
 });
 
 // ---------- efeitos ----------
 /** raio em zigue-zague caindo do céu até `p` */
-const Raio: React.FC<{at: number; p: V3; f: number; top?: number}> = ({at, p, f, top = 14}) => {
+export const Raio: React.FC<{at: number; p: V3; f: number; top?: number}> = ({at, p, f, top = 14}) => {
   const k = f - at;
   const geo = React.useMemo(() => {
     const pts: THREE.Vector3[] = [];
@@ -77,7 +77,7 @@ const Raio: React.FC<{at: number; p: V3; f: number; top?: number}> = ({at, p, f,
   </group>;
 };
 /** fumacinha saindo de quem levou raio */
-const Fumaca: React.FC<{from: number; p: V3; f: number}> = ({from, p, f}) => {
+export const Fumaca: React.FC<{from: number; p: V3; f: number}> = ({from, p, f}) => {
   if (f < from) return null;
   return <group position={p}>
     {Array.from({length: 5}, (_, i) => {
@@ -87,11 +87,12 @@ const Fumaca: React.FC<{from: number; p: V3; f: number}> = ({from, p, f}) => {
     })}
   </group>;
 };
-const Chocolate: React.FC = () => <>
-  <B p={[0, 2.24, 0.335]} s={[0.36, 0.09, 0.03]} c="#7A3E1C" round={0.02} shadow={false} />
-  <B p={[0.12, 2.17, 0.335]} s={[0.08, 0.1, 0.03]} c="#7A3E1C" round={0.02} shadow={false} />
+export const Chocolate: React.FC = () => <>
+  <B p={[0.13, 2.33, 0.335]} s={[0.12, 0.07, 0.02]} c="#6B3418" round={0.03} shadow={false} />
+  <B p={[-0.12, 2.3, 0.335]} s={[0.09, 0.06, 0.02]} c="#6B3418" round={0.03} shadow={false} />
+  <B p={[0.16, 2.25, 0.335]} s={[0.05, 0.1, 0.02]} c="#6B3418" round={0.02} shadow={false} />
 </>;
-const Prato: React.FC<{sujo?: boolean}> = ({sujo}) => <group position={[-0.5, 1.42, 0.86]}>
+export const Prato: React.FC<{sujo?: boolean}> = ({sujo}) => <group position={[-0.5, 1.42, 0.86]}>
   <mesh castShadow><cylinderGeometry args={[0.34, 0.28, 0.05, 28]} /><meshStandardMaterial color="#FFFFFF" roughness={0.3} /></mesh>
   {sujo && <B p={[0.05, 0.035, 0.02]} s={[0.3, 0.02, 0.14]} c="#5A2E14" round={0.01} shadow={false} />}
 </group>;
@@ -178,11 +179,11 @@ export const Juro: React.FC = () => {
         </P>
         <Raio at={R_JORGE} p={[2.6, 2.3, -2.6]} f={f} />
         <Fumaca from={R_JORGE + 3} p={[2.6, 2.3, -2.6]} f={f} />
-        {f >= t(40) - 4 && <P base={base} ch={C.neide} p={[4.9, 0.4, -3.2]} r={-2.0} expr="sorrisao" blink={blinkAt(f, 6)}
-          pose={{armL: [-1.3, 0, -0.35 - clap], armR: [-1.3, 0, 0.35 + clap]}}><Bobes /></P>}
+        {f >= t(40) - 4 && <P base={base} ch={C.neide} p={[4.9, 0.4, -3.2]} r={-0.7} expr="sorrisao" blink={blinkAt(f, 6)}
+          pose={{armL: [-0.9, 0, -0.3 - clap], armR: [-0.9, 0, 0.3 + clap]}}><Bobes /></P>}
         <Cam f={f} keys={f < R_JORGE + 8 ? [ck(S.laje[0], [2.6, 1.85, -2.6], 4, 3, 2.6, 32), ck(R_JORGE + 8, [2.6, 1.87, -2.6], 0, 3, 2.1, 32)]
           : f < t(40) - 4 ? [ck(R_JORGE + 8, [2.6, 1.85, -2.6], 2, 3, 2.0, 32), ck(t(40) - 4, [2.6, 1.87, -2.6], -2, 3, 1.8, 32)]
-          : [ck(t(40) - 4, [3.7, 2.0, -2.9], -16, 6, 4.4, 36), ck(S.laje[1], [3.8, 2.05, -2.9], -20, 5, 4.0, 36)]} shake={f >= R_JORGE && f < R_JORGE + 10 ? 0.03 : 0} />
+          : [ck(t(40) - 4, [4.9, 2.6, -3.2], -24, 4, 2.8, 32), ck(S.laje[1], [4.9, 2.65, -3.2], -30, 3, 2.4, 32)]} shake={f >= R_JORGE && f < R_JORGE + 10 ? 0.03 : 0} />
       </>;
     } else if (sc === 'garagem') {
       const hit = f >= R_MOTO + 2;
@@ -190,7 +191,7 @@ export const Juro: React.FC = () => {
         <Luz inside sun={[8, 12, 4]} warm="#FFF1D6" />
         <Garagem />
         <Moto p={[0, 0, 0]} c="#E5484D" />
-        <P base={base} ch={hit ? burn(C.motoP) : C.motoP} p={[-0.3, 0.55, 0]} r={Math.PI / 2} talk={!hit && f < t(49) + 8 && flap} expr={hit ? 'choque' : 'feliz'} blink={!hit && blinkAt(f, 7)}
+        <P base={base} ch={hit ? burn(C.motoP, true) : C.motoP} p={[-0.3, 0.55, 0]} r={Math.PI / 2} talk={!hit && f < t(49) + 8 && flap} expr={hit ? 'choque' : 'feliz'} blink={!hit && blinkAt(f, 7)}
           pose={{legL: [-1.45, 0, 0.12], legR: [-1.45, 0, -0.12], ...(hit ? {armL: [-0.2, 0, 0.6], armR: [-0.2, 0, -0.6]} : {armL: [-1.2, 0, 0], ...POSE_FONE})}}>{!hit && <Fone />}</P>
         <Raio at={R_MOTO} p={[-0.3, 3.4, 0]} f={f} top={5.8} />
         <Fumaca from={R_MOTO + 3} p={[-0.3, 3.4, 0]} f={f} />
@@ -207,7 +208,7 @@ export const Juro: React.FC = () => {
         case 'sofa': keys = f < t(62) - 2 ? [ck(S.sofa[0], [-3.4, 2.15, 1.4], 4, 2, 0.85, 30), ck(t(62) - 2, [-3.4, 2.17, 1.4], 2, 2, 0.8, 30)]
           : [ck(t(62) - 2, [-3.4, 1.75, 1.4], 6, 6, 2.6, 34), ck(S.sofa[1], [-3.4, 1.6, 1.4], 10, 10, 3.4, 36)]; break;
         case 'mae': keys = [ck(S.mae[0], [-0.6, 2.35, 0.4], -58, 4, 2.6, 32), ck(S.mae[1], [-0.6, 2.4, 0.4], -64, 3, 2.1, 32)]; break;
-        case 'juro': keys = [ck(S.juro[0], [-3.4, 2.4, 1.4], 4, 4, 3.4, 34), ck(S.juro[1], [-3.4, 2.6, 1.4], 0, 6, 4.0, 34)]; break;
+        case 'juro': keys = [ck(S.juro[0], [-3.4, 2.5, 1.4], 4, 4, 3.4, 34), ck(S.juro[1], [-3.4, 2.8, 1.4], 0, 6, 3.6, 34)]; break;
         case 'raio': keys = f < R_EU + 14 ? [ck(R_EU, [-3.0, 1.8, 1.0], 12, 8, 4.6, 38), ck(R_EU + 14, [-3.0, 1.8, 1.0], 12, 8, 4.4, 38)]
           : f < R_EU + 26 ? [ck(R_EU + 14, [-0.6, 2.45, 0.4], -62, 3, 1.9, 32), ck(R_EU + 26, [-0.6, 2.47, 0.4], -66, 3, 1.7, 32)]
           : [ck(R_EU + 26, [1.2, 2.45, -0.4], -40, 3, 1.9, 32), ck(S.raio[1], [1.2, 2.47, -0.4], -44, 3, 1.7, 32)]; break;
@@ -223,7 +224,7 @@ export const Juro: React.FC = () => {
         </P>
         <Raio at={R_EU} p={[-3.4, 2.4, 1.4]} f={f} top={5.5} />
         <Fumaca from={R_EU + 3} p={[-3.4, 2.4, 1.4]} f={f} />
-        <Nuvem k={sc === 'juro' || (sc === 'raio' && f < R_EU + 10) ? cloudK : 0} p={[-3.4, 4.9, 1.4]} />
+        <Nuvem k={sc === 'juro' || (sc === 'raio' && f < R_EU + 10) ? cloudK : 0} p={[-3.4, 4.1, 1.4]} />
         <P base={base} ch={C.mae} p={[-0.6, 0, 0.4]} r={-1.23} expr={hit ? 'choque' : 'desconfiado'} talk={talking('c')} blink={!hit && blinkAt(f, 2)}
           pose={hit ? {armL: [0, 0, 0.5], armR: [0, 0, -0.5]} : {armR: [-1.0, 0, 0.2], armL: [-0.3, 0, -0.1]}}>{!hit && <Prato sujo />}</P>
         <P base={base} ch={C.vo} p={[1.2, 0, -0.4]} r={-0.9} expr={hit ? 'choque' : 'normal'} blink={!hit && blinkAt(f, 5)} pose={{armL: [-0.6, 0, 0.2], armR: [-0.6, 0, -0.2]}} />
