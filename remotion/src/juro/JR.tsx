@@ -242,7 +242,7 @@ export const Juro: React.FC = () => {
 
       <Bolha at={t(6) - 4} until={R_RUA} x={380} y={380} tail="r" r={4} text={'JURO POR DEUS\nQUE TÔ NO TRAMPO!'} />
       <Bolha at={S.churras[0] + 3} until={R_JEF} x={110} y={380} text={'JÁ MANDEI O PIX!\nJURO POR DEUS!'} />
-      <Bolha at={S.laje[0] + 3} until={R_JORGE} x={380} y={380} tail="r" r={4} text={'ESSA INTERNET É MINHA,\nJURO POR DEUS!'} />
+      <Bolha at={S.laje[0] + 3} until={R_JORGE} x={220} y={380} tail="r" r={4} text={'A INTERNET É MINHA,\nJURO POR DEUS!'} />
       <Bolha at={S.garagem[0] + 3} until={R_MOTO} x={380} y={380} tail="r" r={4} text={'TÔ CHEGANDO,\nJURO POR DEUS!'} />
       {[R_RUA, R_JEF, R_JORGE, R_MOTO, R_EU].map((a) => <Stamp key={a} at={a + 3} until={a + 26} x={540} y={300} text="MENTIRA!" color="#E5484D" size={130} />)}
       {f >= t(53) && f < S.garagem[1] && <Big2 at={t(53)} top={320} size={120} color={P2.yellow} shadow={P2.magenta}>DE PIJAMA.</Big2>}
