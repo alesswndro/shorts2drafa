@@ -140,3 +140,6 @@
 - Depois do 1º frame: empurra a câmera na placa enquanto o narrador fala "Nessa cidade, ...", e corta pra história.
 - "Cinco minutinhos" e "Tô chegando" já começam assim.
 - Estrutura: não repetir "regra → 3 exemplos → protagonista" 3 vezes seguidas. O 3º vídeo (Wi-Fi da laje) é cena única com diálogo e virada.
+
+## REGRA DE PUBLICAÇÃO (usuário, 2026-12-14)
+- Todo vídeo sai com **YouTube** (título ≤ 100 caracteres com #shorts + descrição) **e TikTok** (legenda curta + hashtags), no `descricao.md` da pasta do episódio.
