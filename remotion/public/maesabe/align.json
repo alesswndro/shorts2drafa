@@ -1,0 +1,703 @@
+{
+ "duration": 30.78,
+ "words": [
+  {
+   "w": "Nessa",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 0.4,
+   "end": 1.0,
+   "spk": "n"
+  },
+  {
+   "w": "mãe",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.12,
+   "end": 1.28,
+   "spk": "n"
+  },
+  {
+   "w": "sabe",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.36,
+   "end": 1.6,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.72,
+   "end": 1.84,
+   "spk": "n"
+  },
+  {
+   "w": "tudo.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 1.92,
+   "end": 2.48,
+   "spk": "n"
+  },
+  {
+   "w": "Antes",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 2.56,
+   "end": 2.8,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 2.88,
+   "end": 2.96,
+   "spk": "n"
+  },
+  {
+   "w": "acontecer.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 3.04,
+   "end": 3.72,
+   "spk": "n"
+  },
+  {
+   "w": "Hoje",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 4.0,
+   "end": 4.16,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 4.24,
+   "end": 4.32,
+   "spk": "n"
+  },
+  {
+   "w": "ia",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 4.4,
+   "end": 4.48,
+   "spk": "n"
+  },
+  {
+   "w": "matar",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 4.52,
+   "end": 4.88,
+   "spk": "n"
+  },
+  {
+   "w": "aula.",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 5.04,
+   "end": 5.44,
+   "spk": "n"
+  },
+  {
+   "w": "Não",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 6.21,
+   "end": 6.37,
+   "spk": "c"
+  },
+  {
+   "w": "vai,",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 6.45,
+   "end": 6.69,
+   "spk": "c"
+  },
+  {
+   "w": "não.",
+   "line": 0,
+   "quote": false,
+   "s": 2,
+   "start": 6.73,
+   "end": 7.17,
+   "spk": "c"
+  },
+  {
+   "w": "Eu",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 7.613,
+   "end": 7.64,
+   "spk": "n"
+  },
+  {
+   "w": "nem",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 7.693,
+   "end": 7.8,
+   "spk": "n"
+  },
+  {
+   "w": "falei",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 7.853,
+   "end": 8.12,
+   "spk": "n"
+  },
+  {
+   "w": "nada!",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 8.253,
+   "end": 8.68,
+   "spk": "n"
+  },
+  {
+   "w": "Beleza.",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 8.977,
+   "end": 9.52,
+   "spk": "n"
+  },
+  {
+   "w": "Vou",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 9.56,
+   "end": 9.64,
+   "spk": "n"
+  },
+  {
+   "w": "só",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 9.72,
+   "end": 9.8,
+   "spk": "n"
+  },
+  {
+   "w": "pegar",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 9.88,
+   "end": 10.04,
+   "spk": "n"
+  },
+  {
+   "w": "dez",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 10.12,
+   "end": 10.28,
+   "spk": "n"
+  },
+  {
+   "w": "conto",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 10.36,
+   "end": 10.6,
+   "spk": "n"
+  },
+  {
+   "w": "da",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 10.68,
+   "end": 10.76,
+   "spk": "n"
+  },
+  {
+   "w": "bolsa",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 10.8,
+   "end": 11.0,
+   "spk": "n"
+  },
+  {
+   "w": "dela.",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 11.08,
+   "end": 11.48,
+   "spk": "n"
+  },
+  {
+   "w": "Já",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 12.267,
+   "end": 12.32,
+   "spk": "c"
+  },
+  {
+   "w": "tirei",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 12.36,
+   "end": 12.68,
+   "spk": "c"
+  },
+  {
+   "w": "o",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 12.72,
+   "end": 12.76,
+   "spk": "c"
+  },
+  {
+   "w": "dinheiro",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 12.84,
+   "end": 13.08,
+   "spk": "c"
+  },
+  {
+   "w": "da",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 13.16,
+   "end": 13.24,
+   "spk": "c"
+  },
+  {
+   "w": "bolsa.",
+   "line": 1,
+   "quote": false,
+   "s": 2,
+   "start": 13.28,
+   "end": 13.84,
+   "spk": "c"
+  },
+  {
+   "w": "Então",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 14.583,
+   "end": 14.73,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 14.81,
+   "end": 14.97,
+   "spk": "n"
+  },
+  {
+   "w": "vou...",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 15.05,
+   "end": 15.797,
+   "spk": "n"
+  },
+  {
+   "w": "pensar",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 15.823,
+   "end": 16.17,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 16.21,
+   "end": 16.25,
+   "spk": "n"
+  },
+  {
+   "w": "alguma",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 16.33,
+   "end": 16.65,
+   "spk": "n"
+  },
+  {
+   "w": "coisa.",
+   "line": 4,
+   "quote": false,
+   "s": 2,
+   "start": 16.73,
+   "end": 17.38,
+   "spk": "n"
+  },
+  {
+   "w": "Para",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 18.16,
+   "end": 18.2,
+   "spk": "c"
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 18.28,
+   "end": 18.36,
+   "spk": "c"
+  },
+  {
+   "w": "pensar.",
+   "line": 2,
+   "quote": false,
+   "s": 2,
+   "start": 18.44,
+   "end": 19.16,
+   "spk": "c"
+  },
+  {
+   "w": "Aí",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 19.61,
+   "end": 19.81,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 19.85,
+   "end": 20.01,
+   "spk": "n"
+  },
+  {
+   "w": "tive",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 20.05,
+   "end": 20.17,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 20.21,
+   "end": 20.25,
+   "spk": "n"
+  },
+  {
+   "w": "ideia",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 20.37,
+   "end": 20.73,
+   "spk": "n"
+  },
+  {
+   "w": "perfeita:",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 20.89,
+   "end": 21.77,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 21.81,
+   "end": 22.01,
+   "spk": "n"
+  },
+  {
+   "w": "pensar",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 22.09,
+   "end": 22.33,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 22.41,
+   "end": 22.57,
+   "spk": "n"
+  },
+  {
+   "w": "nada.",
+   "line": 5,
+   "quote": false,
+   "s": 2,
+   "start": 22.65,
+   "end": 23.22,
+   "spk": "n"
+  },
+  {
+   "w": "...Tá",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 24.447,
+   "end": 24.62,
+   "spk": "c"
+  },
+  {
+   "w": "pensando",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 24.727,
+   "end": 25.1,
+   "spk": "c"
+  },
+  {
+   "w": "em",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 25.18,
+   "end": 25.26,
+   "spk": "c"
+  },
+  {
+   "w": "não",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 25.313,
+   "end": 25.42,
+   "spk": "c"
+  },
+  {
+   "w": "pensar,",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 25.527,
+   "end": 25.98,
+   "spk": "c"
+  },
+  {
+   "w": "né?",
+   "line": 3,
+   "quote": false,
+   "s": 2,
+   "start": 26.06,
+   "end": 26.46,
+   "spk": "c"
+  },
+  {
+   "w": "Nessa",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 27.18,
+   "end": 27.42,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 27.5,
+   "end": 28.14,
+   "spk": "n"
+  },
+  {
+   "w": "mãe",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 28.22,
+   "end": 28.46,
+   "spk": "n"
+  },
+  {
+   "w": "sabe",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 28.54,
+   "end": 28.7,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 28.82,
+   "end": 28.94,
+   "spk": "n"
+  },
+  {
+   "w": "tudo.",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 29.02,
+   "end": 29.66,
+   "spk": "n"
+  },
+  {
+   "w": "Antes",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 29.74,
+   "end": 29.9,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 29.98,
+   "end": 30.02,
+   "spk": "n"
+  },
+  {
+   "w": "acontecer.",
+   "line": 6,
+   "quote": false,
+   "s": 2,
+   "start": 30.06,
+   "end": 30.86,
+   "spk": "n"
+  }
+ ],
+ "inserts": [
+  {
+   "after": 13,
+   "char": [
+    0.0,
+    1.2
+   ],
+   "pre": 0.35,
+   "at": 6.05,
+   "dur": 1.2,
+   "silence": [
+    5.45,
+    5.6
+   ]
+  },
+  {
+   "after": 26,
+   "char": [
+    1.2,
+    3.12
+   ],
+   "pre": 0.35,
+   "at": 12.04,
+   "dur": 1.92,
+   "silence": [
+    9.56,
+    9.7
+   ]
+  },
+  {
+   "after": 33,
+   "char": [
+    3.12,
+    4.5
+   ],
+   "pre": 0.3,
+   "at": 17.88,
+   "dur": 1.38,
+   "silence": [
+    12.84,
+    12.92
+   ]
+  },
+  {
+   "after": 43,
+   "char": [
+    4.5,
+    6.56
+   ],
+   "pre": 0.9,
+   "post": 0.5,
+   "at": 24.32,
+   "dur": 2.06,
+   "silence": [
+    16.6,
+    16.81
+   ]
+  }
+ ]
+}

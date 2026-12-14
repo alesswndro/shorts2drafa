@@ -1,0 +1,8 @@
+{"narr": "public/maesabe/narr.mp3", "narr_align": "public/maesabe/al_narr.json",
+ "char": "public/maesabe/mae.mp3", "char_align": "public/maesabe/al_mae.json",
+ "char_db": 1.0, "gap": 0.2,
+ "inserts": [{"after": 13, "char": [0.0, 1.2], "pre": 0.35},
+             {"after": 26, "char": [1.2, 3.12], "pre": 0.35},
+             {"after": 33, "char": [3.12, 4.5], "pre": 0.3},
+             {"after": 43, "char": [4.5, 6.56], "pre": 0.9, "post": 0.5}],
+ "out_wav": "public/maesabe/voz.wav", "out_json": "public/maesabe/align.json"}
