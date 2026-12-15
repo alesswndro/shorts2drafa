@@ -7,7 +7,7 @@ import {FPS} from '../theme';
 import {P2, Big2, Grain, makeCaptions2, Chunk2, F2} from '../components/estilo2';
 import {useR6} from '../blocky/r6';
 import {B, Luz, Placa} from '../blocky/cidade';
-import {Cam, ck, cc, CK, V3, CharDef, P, K, Hum, Cidade, Bolha, Stamp, Flash, blinkAt, Barba} from '../cinco/Cinco';
+import {Cam, ck, cc, CK, V3, CharDef, P, K, Hum, Cidade, Bolha, Stamp, blinkAt, Barba} from '../cinco/Cinco';
 import {C as C0, POSE_FONE} from '../tochegando/TC';
 import {C as CL, Lajes, CadeiraPraia} from '../lajewifi/LW';
 import {Casa} from '../maesabe/MS';
@@ -19,13 +19,15 @@ const t = (i: number) => sec(W[i].start);
 const cut = (i: number) => sec(W[i].start - 0.12);
 export const A18_DURATION = sec(align.duration + 0.85);
 
-export const COX = sec(W[71].end + 0.3); // pega a coxinha
-const SIR = sec(W[83].end + 0.05); // sirene / fiscal chega
-const CUFF = t(87); // "Teje preso" → algema
-export const FOTO = sec(W[97].end + 0.3); // Neide tira a foto
+export const COX = sec(W[75].end + 0.3); // pega a coxinha
+const SIR = sec(W[87].end + 0.05); // sirene / fiscal chega
+const CUFF = t(91); // "Teje preso" → algema
+const ROUBO = t(102); // "E roubou a minha coxinha"
+const PUXA = t(103); // a vara puxa a coxinha
+const COME = t(106); // Neide com a coxinha na boca
 const S = {
   rua: [0, cut(13)], regra: [cut(13), cut(24)], banco: [cut(24), cut(35)], gaba: [cut(35), cut(39)], jef: [cut(39), cut(47)],
-  neide: [cut(47), cut(60)], festa: [cut(60), cut(72)], mae: [cut(72), SIR], preso: [SIR, cut(89)], cela: [cut(89), cut(98)], explico: [cut(98), 99999],
+  neide: [cut(47), cut(60)], festa: [cut(60), cut(76)], mae: [cut(76), SIR], preso: [SIR, cut(93)], cela: [cut(93), cut(107)], explico: [cut(107), 99999],
 } as const;
 type SceneId = keyof typeof S;
 const sceneAt = (f: number) => (Object.keys(S) as SceneId[]).find((k) => f >= S[k][0] && f < S[k][1]) ?? 'explico';
@@ -39,11 +41,11 @@ const CHUNKS: Chunk2[] = [
   [24, 29, undefined, {1: Y, 2: Y}], [30, 34, undefined, {2: R}], [35, 38],
   [39, 42, undefined, {1: Y}], [43, 46, undefined, {3: R}],
   [47, 50, undefined, {2: Y, 3: Y}], [51, 54, undefined, {0: R}], [55, 59, undefined, {3: Y}],
-  [60, 64, undefined, {4: Y}], [65, 71, undefined, {6: R}],
-  [72, 72], [73, 79, undefined, {2: Y, 4: Y}], [80, 83, undefined, {2: R, 3: R}],
-  [84, 86, undefined, {0: R}], [87, 88],
-  [89, 93, undefined, {2: Y, 3: Y}], [94, 97, undefined, {2: R}],
-  [98, 99], [100, 101, 'NESSA CIDADE—'],
+  [60, 64, undefined, {4: Y}], [65, 71, undefined, {6: R}], [72, 75, undefined, {2: Y, 3: Y}],
+  [76, 76], [77, 83, undefined, {2: Y, 4: Y}], [84, 87, undefined, {2: R, 3: R}],
+  [88, 90, undefined, {0: R}], [91, 92],
+  [93, 97, undefined, {2: Y, 3: Y}], [98, 101, undefined, {2: R}], [102, 106, undefined, {1: R, 4: Y}],
+  [107, 108], [109, 110, 'NESSA CIDADE—'],
 ];
 const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
 
@@ -83,6 +85,19 @@ const Licenca: React.FC<{p: V3; glow?: number}> = ({p, glow = 0}) => <group posi
   <B p={[0, -0.06, 0.02]} s={[0.3, 0.04, 0.005]} c="#3A3340" round={0.002} shadow={false} />
   {glow > 0 && <pointLight position={[0, 0, 0.4]} intensity={glow * 6} distance={3} color="#FFD23F" />}
 </group>;
+/** vara de pescar na mão direita (referencial do boneco) */
+const Vara: React.FC<{up: number}> = ({up}) => <group position={[-0.45, 2.3, 1.1]} rotation={[-up, 0, 0]}>
+  <B p={[0, 0, 0.2]} s={[0.09, 0.09, 0.5]} c="#3A2A1A" round={0.03} />
+  <B p={[0, 0, 1.4]} s={[0.07, 0.07, 2.0]} c="#FFD23F" round={0.02} />
+  <mesh position={[0.07, 0, 0.3]} rotation={[0, 0, Math.PI / 2]}><cylinderGeometry args={[0.07, 0.07, 0.06, 14]} /><meshStandardMaterial color="#C9CED6" metalness={0.7} roughness={0.3} /></mesh>
+</group>;
+/** linha fina entre dois pontos (mundo) */
+const Linha: React.FC<{a: V3; b: V3}> = ({a, b}) => {
+  const va = new THREE.Vector3(...a), vb = new THREE.Vector3(...b), d = vb.clone().sub(va), L = d.length();
+  const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize());
+  const m = va.clone().add(vb).multiplyScalar(0.5);
+  return <mesh position={m} quaternion={q}><cylinderGeometry args={[0.016, 0.016, L, 5]} /><meshStandardMaterial color="#F4F4F4" /></mesh>;
+};
 const Celular: React.FC = () => <B p={[-0.45, 2.3, 1.15]} r={[0.2, 0, 0]} s={[0.24, 0.42, 0.04]} c="#1A1A22" round={0.03} />;
 export const Bolo: React.FC<{p: V3; f: number}> = ({p, f}) => <group position={p}>
   <mesh position={[0, 0.2, 0]} castShadow><cylinderGeometry args={[0.42, 0.42, 0.4, 28]} /><meshStandardMaterial color="#FFFFFF" roughness={0.5} /></mesh>
@@ -232,15 +247,24 @@ export const Aos18: React.FC = () => {
     } else if (sc === 'cela' || sc === 'explico') {
       const neideOn = sc === 'cela';
       let keys: CK[];
-      if (sc === 'cela') keys = f < t(93) ? [ck(S.cela[0], [0.4, 1.8, -0.4], -14, 6, 3.4, 42), ck(t(93), [0.4, 1.8, -0.4], -10, 6, 3.1, 42)]
-        : [ck(t(93), [1.6, 2.45, 1.9], 206, 3, 2.6, 32), ck(S.cela[1], [1.6, 2.45, 1.9], 202, 3, 2.3, 32)];
+      if (sc === 'cela') keys = f < t(97) ? [ck(S.cela[0], [0.4, 1.8, -0.4], -14, 6, 3.4, 42), ck(t(97), [0.4, 1.8, -0.4], -10, 6, 3.1, 42)]
+        : f < ROUBO ? [ck(t(97), [0.9, 2.1, 0.5], 50, 9, 4.4, 38), ck(ROUBO, [0.9, 2.1, 0.5], 54, 9, 4.0, 38)]
+        : f < COME ? [ck(ROUBO, [0.15, 1.8, -1.35], 12, 3, 2.3, 34), ck(COME, [0.15, 1.8, -1.35], 16, 3, 2.1, 34)]
+        : [ck(COME, [1.6, 2.4, 1.9], 206, 3, 2.4, 32), ck(S.cela[1], [1.6, 2.4, 1.9], 202, 3, 2.1, 32)];
       else keys = [ck(S.explico[0], [0, 1.95, -1.4], 0, 3, 2.6, 32), ck(A18_DURATION, [0, 1.98, -1.4], 0, 3, 2.1, 32)];
+      // coxinha puxada pela linha da vara (mundo): boca → fora da grade
+      const yank = interpolate(f, [PUXA, PUXA + 16], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+      const ye = yank * yank;
+      const coxL: V3 = [0.05 + ye * 2.4, 2.28 + ye * 0.7 + Math.sin(ye * Math.PI) * 0.25, 0.42 + ye * 3.0];
+      const tipL: V3 = [2.6, 3.6, 4.6];
+      const roubada = sc === 'cela' && f >= PUXA;
       scene = <>
         <Luz inside sun={[3, 12, 8]} warm="#EDE6D6" />
         <Cela />
-        <P base={base} ch={C.eu} p={[0, -0.545, -1.55]} expr={sc === 'explico' ? 'nervoso' : 'triste'} talk={talking('n', 98, 101)} blink={blinkAt(f, 9)}
-          pose={{...SIT, armL: [-1.0, 0, -0.35], armR: [-1.0, 0, 0.35]}}><CoxBoca /><Algema /></P>
-        {neideOn && <P base={base} ch={C.neide} p={[1.7, 0, 1.9]} r={Math.PI + 0.5} expr="sorrisao" blink={blinkAt(f, 6)} pose={f >= t(94) ? {armR: [-1.75, 0, 0.1]} : {}}>{f >= t(94) && <Celular />}</P>}
+        <P base={base} ch={C.eu} p={[0, -0.545, -1.55]} expr={sc === 'explico' ? 'nervoso' : roubada ? 'choque' : 'triste'} talk={talking('n', 107, 110)} blink={blinkAt(f, 9)}
+          pose={{...SIT, armL: [-1.0, 0, -0.35], armR: [-1.0, 0, 0.35]}}>{sc === 'cela' && f < ROUBO && <CoxBoca />}{neideOn && f >= ROUBO && f < COME && <><Coxinha p={coxL} r={[1.3 - ye * 2, ye * 3, 0.3]} /><Linha a={coxL} b={tipL} /></>}<Algema /></P>
+        {neideOn && <P base={base} ch={C.neide} p={[1.7, 0, 1.9]} r={Math.PI + 0.5} expr={f >= COME ? 'confiante' : 'sorrisao'} blink={blinkAt(f, 6)}
+          pose={f >= t(98) ? {armR: [-1.75, 0, 0.1]} : {}}>{f >= t(98) && <Vara up={f >= PUXA ? 1.0 : 0.6} />}{f >= COME && <CoxBoca />}</P>}
         <Cam f={f} keys={keys} />
       </>;
     } else {
@@ -268,11 +292,11 @@ export const Aos18: React.FC = () => {
         </group>
         <P base={base} ch={C.eu} p={[0.9, 0, -2.4]} expr={got ? (sc === 'festa' ? 'sorrisao' : sc === 'mae' ? 'nervoso' : 'choque') : f >= t(68) ? 'confiante' : 'feliz'} talk={false} blink={blinkAt(f, 9)}
           pose={cuffed ? {armL: [-1.0, 0, -0.35], armR: [-1.0, 0, 0.35]} : got ? POSE_FONE : {armL: [-0.3, 0, 0.1], armR: [-0.3, 0, -0.1]}}>{got && <CoxBoca />}{cuffed && <Algema />}</P>
-        <P base={base} ch={C.mae} p={[-1.4, 0, -0.4]} r={0.9} expr={sc === 'mae' ? 'preocupado' : allShock ? 'choque' : sc === 'preso' ? 'choque' : 'sorrisao'} talk={talking('c', 72, 83)} blink={blinkAt(f, 2)}
+        <P base={base} ch={C.mae} p={[-1.4, 0, -0.4]} r={0.9} expr={sc === 'mae' ? 'preocupado' : allShock ? 'choque' : sc === 'preso' ? 'choque' : 'sorrisao'} talk={talking('c', 76, 87)} blink={blinkAt(f, 2)}
           pose={sc === 'festa' && !got ? {armL: [-0.9, 0, -0.3 - Math.sin(f / 2.2) * 0.25], armR: [-0.9, 0, 0.3 + Math.sin(f / 2.2) * 0.25]} : {armL: [-0.3, 0, 0.1], armR: [-0.3, 0, -0.1]}} />
         <P base={base} ch={C.vo} p={[2.7, 0, -0.5]} r={-0.9} expr={allShock || sc === 'preso' ? 'choque' : 'feliz'} blink={blinkAt(f, 5)} pose={{armL: [-0.6, 0, 0.2], armR: [-0.6, 0, -0.2]}} />
         <P base={base} ch={C.jefC} p={[-0.4, 0, -3.0]} r={0.35} expr={allShock || sc === 'preso' ? 'susto' : 'feliz'} blink={blinkAt(f, 4)} />
-        {sc === 'preso' && <P base={base} ch={C.fiscal} p={[2.9, 0, 1.6]} r={-0.75} expr="bravo" talk={talking('c', 84, 88)} blink={blinkAt(f, 3)} pose={{armR: [-1.5, 0, 0.0]}}><Bone /></P>}
+        {sc === 'preso' && <P base={base} ch={C.fiscal} p={[2.9, 0, 1.6]} r={-0.75} expr="bravo" talk={talking('c', 88, 92)} blink={blinkAt(f, 3)} pose={{armR: [-1.5, 0, 0.0]}}><Bone /></P>}
         <Cam warm f={f} keys={keys} shake={allShock ? 0.01 : 0} />
       </>;
     }
@@ -287,7 +311,7 @@ export const Aos18: React.FC = () => {
         {base && <ThreeCanvas width={width} height={height} shadows gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05}}>{scene}</ThreeCanvas>}
       </AbsoluteFill>
       {dark > 0 && <AbsoluteFill style={{background: `radial-gradient(circle at 50% 42%, rgba(10,10,30,0) 18%, rgba(10,10,30,${dark * 2}) 75%)`}} />}
-      <Sirene from={SIR - 8} to={cut(89)} />
+      <Sirene from={SIR - 8} to={cut(93)} />
 
       {sepia && <Big2 at={S.banco[0] + 2} top={1180} size={150} color="#F4E2B8" shadow="#6B4A2A">1998</Big2>}
       <CardOverlay at={t(13) - 2} until={t(18)} />
@@ -295,10 +319,9 @@ export const Aos18: React.FC = () => {
       {f >= t(43) && f < S.jef[1] && <Big2 at={t(43)} top={300} size={110} color={P2.yellow} shadow={P2.magenta}>DEVOLVE!</Big2>}
       {f >= t(58) && f < S.neide[1] && <Big2 at={t(58)} top={300} size={150} color={P2.yellow} shadow={P2.magenta}>40 ANOS</Big2>}
       <Stamp at={COX + 6} until={S.festa[1]} x={540} y={330} text="CRIME USADO!" color="#E5484D" size={92} />
-      <Relogio at={t(75)} until={S.mae[1]} warn={t(80)} />
+      <Relogio at={t(79)} until={S.mae[1]} warn={t(84)} />
       <Stamp at={CUFF + 2} until={S.preso[1]} x={540} y={330} text="PRESO!" color="#2E6A8E" size={150} />
-      <Flash at={FOTO} f={f} />
-      <Grupo at={FOTO + 8} until={S.cela[1]} />
+      <Stamp at={COME + 4} until={S.cela[1]} x={540} y={330} text="CRIME USADO!" color="#E5484D" size={92} />
       <Captions />
       <Grain halftone={0.04} grain={0.06} />
     </AbsoluteFill>

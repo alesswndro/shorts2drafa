@@ -1,5 +1,5 @@
 {
- "duration": 44.58,
+ "duration": 49.15,
  "words": [
   {
    "w": "Nessa",
@@ -430,234 +430,288 @@
   {
    "w": "crime.",
    "start": 24.16,
-   "end": 24.7,
+   "end": 24.62,
    "spk": "n"
   },
   {
-   "w": "Filho...",
-   "start": 26.62,
-   "end": 27.58,
-   "spk": "c"
-  },
-  {
-   "w": "cê",
-   "start": 27.66,
-   "end": 27.78,
-   "spk": "c"
-  },
-  {
-   "w": "nasceu",
-   "start": 27.82,
-   "end": 28.22,
-   "spk": "c"
-  },
-  {
-   "w": "onze",
-   "start": 28.3,
-   "end": 28.54,
-   "spk": "c"
-  },
-  {
-   "w": "e",
-   "start": 28.62,
-   "end": 28.647,
-   "spk": "c"
-  },
-  {
-   "w": "quarenta",
-   "start": 28.673,
-   "end": 29.06,
-   "spk": "c"
-  },
-  {
-   "w": "da",
-   "start": 29.1,
-   "end": 29.18,
-   "spk": "c"
-  },
-  {
-   "w": "noite.",
-   "start": 29.34,
-   "end": 29.98,
-   "spk": "c"
-  },
-  {
-   "w": "Ainda",
-   "start": 30.22,
-   "end": 30.46,
-   "spk": "c"
-  },
-  {
-   "w": "falta",
-   "start": 30.5,
-   "end": 30.78,
-   "spk": "c"
-  },
-  {
-   "w": "vinte",
-   "start": 30.94,
-   "end": 31.18,
-   "spk": "c"
-  },
-  {
-   "w": "minuto.",
-   "start": 31.26,
-   "end": 32.06,
-   "spk": "c"
-  },
-  {
-   "w": "Crime",
-   "start": 32.98,
-   "end": 33.38,
-   "spk": "c"
-  },
-  {
-   "w": "sem",
-   "start": 33.54,
-   "end": 33.7,
-   "spk": "c"
-  },
-  {
-   "w": "licença.",
-   "start": 33.78,
-   "end": 34.58,
-   "spk": "c"
-  },
-  {
-   "w": "Teje",
-   "start": 34.74,
-   "end": 35.06,
-   "spk": "c"
-  },
-  {
-   "w": "preso.",
-   "start": 35.22,
-   "end": 35.94,
-   "spk": "c"
-  },
-  {
-   "w": "Aí",
-   "start": 36.96,
-   "end": 37.2,
+   "w": "Pegar",
+   "start": 25.0,
+   "end": 25.32,
    "spk": "n"
   },
   {
    "w": "a",
-   "start": 37.28,
-   "end": 37.32,
+   "start": 25.36,
+   "end": 25.4,
+   "spk": "n"
+  },
+  {
+   "w": "última",
+   "start": 25.48,
+   "end": 25.8,
+   "spk": "n"
+  },
+  {
+   "w": "coxinha.",
+   "start": 25.88,
+   "end": 26.48,
+   "spk": "n"
+  },
+  {
+   "w": "Filho...",
+   "start": 28.61,
+   "end": 29.57,
+   "spk": "c"
+  },
+  {
+   "w": "cê",
+   "start": 29.65,
+   "end": 29.77,
+   "spk": "c"
+  },
+  {
+   "w": "nasceu",
+   "start": 29.81,
+   "end": 30.21,
+   "spk": "c"
+  },
+  {
+   "w": "onze",
+   "start": 30.29,
+   "end": 30.53,
+   "spk": "c"
+  },
+  {
+   "w": "e",
+   "start": 30.61,
+   "end": 30.637,
+   "spk": "c"
+  },
+  {
+   "w": "quarenta",
+   "start": 30.663,
+   "end": 31.05,
+   "spk": "c"
+  },
+  {
+   "w": "da",
+   "start": 31.09,
+   "end": 31.17,
+   "spk": "c"
+  },
+  {
+   "w": "noite.",
+   "start": 31.33,
+   "end": 31.97,
+   "spk": "c"
+  },
+  {
+   "w": "Ainda",
+   "start": 32.21,
+   "end": 32.45,
+   "spk": "c"
+  },
+  {
+   "w": "falta",
+   "start": 32.49,
+   "end": 32.77,
+   "spk": "c"
+  },
+  {
+   "w": "vinte",
+   "start": 32.93,
+   "end": 33.17,
+   "spk": "c"
+  },
+  {
+   "w": "minuto.",
+   "start": 33.25,
+   "end": 34.05,
+   "spk": "c"
+  },
+  {
+   "w": "Crime",
+   "start": 34.97,
+   "end": 35.37,
+   "spk": "c"
+  },
+  {
+   "w": "sem",
+   "start": 35.53,
+   "end": 35.69,
+   "spk": "c"
+  },
+  {
+   "w": "licença.",
+   "start": 35.77,
+   "end": 36.57,
+   "spk": "c"
+  },
+  {
+   "w": "Teje",
+   "start": 36.73,
+   "end": 37.05,
+   "spk": "c"
+  },
+  {
+   "w": "preso.",
+   "start": 37.21,
+   "end": 37.93,
+   "spk": "c"
+  },
+  {
+   "w": "Aí",
+   "start": 39.02,
+   "end": 39.26,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 39.34,
+   "end": 39.38,
    "spk": "n"
   },
   {
    "w": "Dona",
-   "start": 37.36,
-   "end": 37.52,
+   "start": 39.42,
+   "end": 39.58,
    "spk": "n"
   },
   {
    "w": "Neide",
-   "start": 37.6,
-   "end": 38.0,
+   "start": 39.66,
+   "end": 40.06,
    "spk": "n"
   },
   {
    "w": "finalmente",
-   "start": 38.08,
-   "end": 38.72,
+   "start": 40.14,
+   "end": 40.78,
    "spk": "n"
   },
   {
    "w": "usou",
-   "start": 38.8,
-   "end": 38.96,
+   "start": 40.86,
+   "end": 41.02,
    "spk": "n"
   },
   {
    "w": "o",
-   "start": 39.0,
-   "end": 39.04,
+   "start": 41.06,
+   "end": 41.1,
    "spk": "n"
   },
   {
    "w": "crime",
-   "start": 39.12,
-   "end": 39.28,
+   "start": 41.18,
+   "end": 41.34,
    "spk": "n"
   },
   {
    "w": "dela.",
-   "start": 39.36,
-   "end": 39.97,
+   "start": 41.42,
+   "end": 42.06,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 42.55,
+   "end": 42.71,
+   "spk": "n"
+  },
+  {
+   "w": "roubou",
+   "start": 42.87,
+   "end": 43.27,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 43.31,
+   "end": 43.35,
+   "spk": "n"
+  },
+  {
+   "w": "minha",
+   "start": 43.39,
+   "end": 43.51,
+   "spk": "n"
+  },
+  {
+   "w": "coxinha.",
+   "start": 43.59,
+   "end": 44.31,
    "spk": "n"
   },
   {
    "w": "...Eu",
-   "start": 42.334,
-   "end": 42.42,
+   "start": 46.904,
+   "end": 46.99,
    "spk": "n"
   },
   {
    "w": "explico.",
-   "start": 42.54,
-   "end": 43.38,
+   "start": 47.11,
+   "end": 47.95,
    "spk": "n"
   },
   {
    "w": "Nessa",
-   "start": 43.42,
-   "end": 43.7,
+   "start": 47.99,
+   "end": 48.27,
    "spk": "n"
   },
   {
    "w": "cidade—",
-   "start": 43.98,
-   "end": 44.66,
+   "start": 48.55,
+   "end": 49.15,
    "spk": "n"
   }
  ],
  "inserts": [
   {
-   "after": 71,
+   "after": 75,
    "char": [
     0.2,
     5.8
    ],
    "pre": 1.6,
    "post": 0.0,
-   "at": 26.5,
+   "at": 28.49,
    "dur": 5.6,
    "silence": [
-    24.65,
-    24.83
+    26.66,
+    26.69
    ]
   },
   {
-   "after": 71,
+   "after": 75,
    "char": [
     5.95,
     9.1
    ],
    "pre": 0.35,
    "post": 0.6,
-   "at": 32.85,
+   "at": 34.84,
    "dur": 3.15,
    "silence": [
-    24.65,
-    24.83
+    26.66,
+    26.69
    ]
   },
   {
-   "after": 80,
+   "after": 89,
    "char": [
     5.78,
     5.9
    ],
    "pre": 1.0,
    "post": 0.8,
-   "at": 41.17,
+   "at": 45.6,
    "dur": 0.12,
    "silence": [
-    27.92,
-    28.22
+    32.25,
+    32.37
    ]
   }
  ]

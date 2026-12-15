@@ -21,16 +21,17 @@ Duração alvo: ~35 s
    - Dona Neide na janela, olhar sinistro, carteirinha intacta. NARR: "E a Dona Neide… nunca gastou o dela. Tá guardando há quarenta anos."
 
 4. **Eu (15–21 s)**: festa, bolo com vela "18", sobra uma única coxinha na bandeja.
-   NARR: "E hoje era o meu aniversário. E eu já sabia o meu crime."
+   NARR: "E hoje era o meu aniversário. E eu já sabia o meu crime: pegar a última coxinha."
    Eu pego a última coxinha. Carimbo gigante na tela: **CRIME UTILIZADO ✓**. Todos chocados.
 
 5. **Virada 1 (21–26 s)**:
    MÃE: "Filho… você nasceu onze e quarenta da noite. Ainda falta vinte minuto."
    Sirene. O fiscal reaparece: "Crime sem licença." Algema na hora, coxinha ainda na boca.
 
-6. **Virada 2 (26–32 s)**: eu na cela da prefeitura. Dona Neide aparece na grade, tira a carteirinha intacta.
-   NARR: "Aí a Dona Neide finalmente usou o crime dela."
-   Ela tira foto da minha cara na cela → corte pro celular: **GRUPO DA FAMÍLIA — Neide enviou uma foto**. Chuva de notificação.
+6. **Virada 2 (v2, refeita: a Neide comete um crime de verdade)**: eu na cela, algemado, coxinha ainda na boca.
+   NARR: "Aí a Dona Neide finalmente usou o crime dela… e roubou a minha coxinha."
+   Ela enfia uma vara de pescar pela grade, a linha puxa a coxinha da minha boca, corte pra ela comendo do lado de fora. Carimbo **CRIME USADO!**
+   (v1 tinha ela tirando foto e mandando no grupo da família: descartado porque isso não é crime e ninguém entendia.)
 
 7. **Loop (32–35 s)**: eu olho pra câmera.
    EU: "Eu explico… nessa cidade—" → corta pro primeiro frame.
