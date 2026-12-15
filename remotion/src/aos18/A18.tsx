@@ -72,7 +72,7 @@ export const Algema: React.FC = () => <group position={[0, 1.35, 0.62]}>
   {[-0.18, 0.18].map((x) => <mesh key={x} position={[x, 0, 0]} rotation={[0, 0, 0]}><torusGeometry args={[0.11, 0.03, 8, 20]} /><meshStandardMaterial color="#C9CED6" metalness={0.8} roughness={0.25} /></mesh>)}
   <B p={[0, 0, 0]} s={[0.16, 0.03, 0.03]} c="#C9CED6" metal={0.8} round={0.01} shadow={false} />
 </group>;
-const Carregador: React.FC = () => <group position={[0, 1.55, 0.55]}>
+const Carregador: React.FC = () => <group position={[0, 1.95, 0.72]} scale={1.3}>
   <B p={[0, 0, 0]} s={[0.32, 0.38, 0.22]} c="#F4F4F4" round={0.05} />
   {[-0.07, 0.07].map((x) => <B key={x} p={[x, 0.26, 0]} s={[0.04, 0.14, 0.03]} c="#C9CED6" metal={0.7} round={0.005} />)}
   <B p={[0.16, -0.32, 0.02]} s={[0.05, 0.4, 0.05]} c="#F4F4F4" round={0.02} />
@@ -84,7 +84,7 @@ const Licenca: React.FC<{p: V3; glow?: number}> = ({p, glow = 0}) => <group posi
   {glow > 0 && <pointLight position={[0, 0, 0.4]} intensity={glow * 6} distance={3} color="#FFD23F" />}
 </group>;
 const Celular: React.FC = () => <B p={[-0.45, 2.3, 1.15]} r={[0.2, 0, 0]} s={[0.24, 0.42, 0.04]} c="#1A1A22" round={0.03} />;
-const Bolo: React.FC<{p: V3; f: number}> = ({p, f}) => <group position={p}>
+export const Bolo: React.FC<{p: V3; f: number}> = ({p, f}) => <group position={p}>
   <mesh position={[0, 0.2, 0]} castShadow><cylinderGeometry args={[0.42, 0.42, 0.4, 28]} /><meshStandardMaterial color="#FFFFFF" roughness={0.5} /></mesh>
   <mesh position={[0, 0.41, 0]} castShadow><cylinderGeometry args={[0.43, 0.43, 0.05, 28]} /><meshStandardMaterial color="#FF6FA3" roughness={0.5} /></mesh>
   {[-0.12, 0.12].map((x, i) => <group key={x} position={[x, 0.62, 0]}>
@@ -107,7 +107,7 @@ const Banco: React.FC = () => <group>
   <B p={[-1.2, 1.24, -2.1]} s={[2.1, 0.08, 1.05]} c="#5A3A22" round={0.02} />
   <B p={[-1.2, 1.9, -2.55]} s={[1.9, 1.2, 0.04]} c="#BFE6FF" opacity={0.35} round={0.01} shadow={false} />
   <Placa p={[-1.2, 3.5, -3.05]} w={2.2} h={0.7} text="CAIXA" bg="#2E6A8E" fg="#FFFFFF" frame="#FFFFFF" />
-  <Placa p={[3.2, 3.6, -3.05]} w={2.6} h={0.7} text="BANCO 1998" bg="#FFFFFF" fg="#2E6A8E" frame="#2E6A8E" />
+  <Placa p={[3.2, 3.6, -3.05]} w={2.6} h={0.7} text="BANCO" bg="#FFFFFF" fg="#2E6A8E" frame="#2E6A8E" />
   {[1.0, 3.0, 5.0].map((x) => <group key={x}><B p={[x, 0.5, -1.0]} s={[0.08, 1.0, 0.08]} c="#C9CED6" metal={0.6} round={0.02} /></group>)}
   <B p={[3.0, 0.95, -1.0]} s={[4.0, 0.06, 0.04]} c="#C0392B" round={0.02} />
 </group>;
@@ -120,6 +120,7 @@ const Cela: React.FC = () => <group>
   {[-0.8, 0.8].map((x) => <B key={x} p={[x, 0.22, -1.85]} s={[0.15, 0.45, 0.5]} c="#5E5A50" round={0.02} />)}
   {Array.from({length: 15}, (_, i) => <B key={i} p={[-2.45 + i * 0.35, 2.1, 0.7]} s={[0.07, 4.2, 0.07]} c="#5A5E66" metal={0.7} round={0.03} />)}
   {[0.3, 4.1].map((y) => <B key={y} p={[0, y, 0.7]} s={[5.2, 0.1, 0.1]} c="#5A5E66" metal={0.7} round={0.03} />)}
+  <B p={[0, 3, 4.6]} s={[10, 6, 0.2]} c="#B9B4A6" round={0.02} rough={0.95} />
   <B p={[0, 4.6, -2.25]} s={[0.9, 0.5, 0.05]} c="#2A2A30" round={0.02} />
   {[-0.3, -0.1, 0.1, 0.3].map((x) => <B key={x} p={[x, 4.6, -2.2]} s={[0.04, 0.5, 0.04]} c="#8A8F98" round={0.01} shadow={false} />)}
 </group>;
@@ -193,8 +194,8 @@ export const Aos18: React.FC = () => {
             <Hum p={[0.15, 0.24, -4.0]} r={-0.55}><P base={base} ch={C.novo} p={[0, 0, 0]} expr={shocked ? 'nervoso' : 'sorrisao'} blink={blinkAt(f, 5)} pose={{armL: [-0.9, 0, -0.2]}} /></Hum>
           </>}
           {sc === 'jef' && <>
-            <Hum p={[5.6, 0.24, -4.0]} r={0.35}><P base={base} ch={C.jefC} p={[0, 0, 0]} expr="confiante" blink={blinkAt(f, 4)} pose={{armL: [-1.0, 0, -0.45], armR: [-1.0, 0, 0.45]}}><Carregador /></P></Hum>
-            <Hum p={[6.9, 0.24, -4.3]} r={-0.6}><P base={base} ch={C.v1} p={[0, 0, 0]} expr="bravo" talk={flap && f > t(43)} blink={blinkAt(f, 6)} pose={{armR: [-1.5, 0, -0.15]}} /></Hum>
+            <Hum p={[0.0, 0.24, -4.0]} r={0.35}><P base={base} ch={C.jefC} p={[0, 0, 0]} expr="confiante" blink={blinkAt(f, 4)} pose={{armL: [-0.75, 0, -0.5], armR: [-0.75, 0, 0.5]}}><Carregador /></P></Hum>
+            <Hum p={[1.4, 0.24, -4.3]} r={-1.4}><P base={base} ch={C.v1} p={[0, 0, 0]} expr="bravo" talk={flap && f > t(43)} blink={blinkAt(f, 6)} pose={{armR: [-1.5, 0, -0.15]}} /></Hum>
           </>}
           {sc === 'neide' && <Hum p={[-9.4, 0.24, -4.3]} r={0.15}>
             <P base={base} ch={C.neide} p={[0, 0, 0]} expr={f >= t(55) ? 'confiante' : 'desconfiado'} blink={false} pose={{armL: [-1.25, 0, -0.25], armR: [-1.25, 0, 0.25]}}><Licenca p={[0, 1.75, 0.85]} glow={1.2} /></P>
@@ -203,7 +204,7 @@ export const Aos18: React.FC = () => {
         {sc === 'rua' && <Cam f={f} keys={[cc(0, [-2, 1.5, -4], 22, 34, 26, 50), cc(t(2), [-3.2, 3.2, -3.5], 15, 8, 9), cc(S.rua[1], [-3.2, 3.3, -3.5], 8, 6, 7.5)]} />}
         {sc === 'regra' && <Cam f={f} keys={f < t(18) ? [cc(S.regra[0], [-0.4, 1.7, -4.0], 12, 4, 3.6, 34), cc(t(18), [-0.4, 1.72, -4.0], 6, 4, 3.2, 34)]
           : [cc(t(18), [0.15, 1.85, -4.0], -18, 3, 1.9, 32), cc(S.regra[1], [0.15, 1.87, -4.0], -22, 3, 1.6, 32)]} />}
-        {sc === 'jef' && <Cam f={f} keys={[cc(S.jef[0], [6.1, 1.7, -4.1], 6, 4, 3.4, 34), cc(S.jef[1], [6.0, 1.72, -4.1], 2, 4, 3.0, 34)]} />}
+        {sc === 'jef' && <Cam f={f} keys={[cc(S.jef[0], [0.65, 1.7, -4.1], 8, 4, 4.4, 34), cc(S.jef[1], [0.6, 1.72, -4.1], 4, 4, 3.9, 34)]} />}
         {sc === 'neide' && <Cam f={f} keys={[cc(S.neide[0], [-9.4, 1.8, -4.3], 8, 3, 4.2, 34), cc(S.neide[1], [-9.4, 1.9, -4.3], 4, 2, 1.9, 32)]} shake={scare ? 0.004 : 0} />}
       </>;
     } else if (sc === 'banco') {
@@ -231,15 +232,15 @@ export const Aos18: React.FC = () => {
     } else if (sc === 'cela' || sc === 'explico') {
       const neideOn = sc === 'cela';
       let keys: CK[];
-      if (sc === 'cela') keys = f < t(93) ? [ck(S.cela[0], [0.3, 1.9, -0.4], 36, 6, 5.2, 36), ck(t(93), [0.3, 1.9, -0.4], 32, 6, 4.8, 36)]
-        : [ck(t(93), [0.6, 2.2, 0.8], 60, 4, 3.6, 34), ck(S.cela[1], [0.6, 2.2, 0.8], 64, 4, 3.4, 34)];
+      if (sc === 'cela') keys = f < t(93) ? [ck(S.cela[0], [0.2, 1.8, -0.6], -14, 6, 4.6, 36), ck(t(93), [0.2, 1.8, -0.6], -10, 6, 4.2, 36)]
+        : [ck(t(93), [1.6, 2.45, 1.9], 206, 3, 2.6, 32), ck(S.cela[1], [1.6, 2.45, 1.9], 202, 3, 2.3, 32)];
       else keys = [ck(S.explico[0], [0, 1.95, -1.4], 0, 3, 2.6, 32), ck(A18_DURATION, [0, 1.98, -1.4], 0, 3, 2.1, 32)];
       scene = <>
         <Luz inside sun={[3, 12, 8]} warm="#EDE6D6" />
         <Cela />
         <P base={base} ch={C.eu} p={[0, -0.545, -1.55]} expr={sc === 'explico' ? 'nervoso' : 'triste'} talk={talking('n', 98, 101)} blink={blinkAt(f, 9)}
           pose={{...SIT, armL: [-1.0, 0, -0.35], armR: [-1.0, 0, 0.35]}}><CoxBoca /><Algema /></P>
-        {neideOn && <P base={base} ch={C.neide} p={[0.9, 0, 2.1]} r={Math.PI + 0.25} expr="sorrisao" blink={blinkAt(f, 6)} pose={f >= t(94) ? {armR: [-1.75, 0, 0.1]} : {}}>{f >= t(94) && <Celular />}</P>}
+        {neideOn && <P base={base} ch={C.neide} p={[1.7, 0, 1.9]} r={Math.PI + 0.5} expr="sorrisao" blink={blinkAt(f, 6)} pose={f >= t(94) ? {armR: [-1.75, 0, 0.1]} : {}}>{f >= t(94) && <Celular />}</P>}
         <Cam f={f} keys={keys} />
       </>;
     } else {
@@ -253,7 +254,7 @@ export const Aos18: React.FC = () => {
           : f < COX ? [ck(t(68), [1.25, 1.45, -1.0], 10, 22, 1.6, 34), ck(COX, [1.25, 1.42, -1.0], 10, 26, 1.2, 34)]
           : [ck(COX, [0.9, 2.3, -2.4], 0, 4, 2.6, 32), ck(S.festa[1], [0.9, 2.35, -2.4], 0, 3, 2.3, 32)]; break;
         case 'mae': keys = [ck(S.mae[0], [-1.4, 2.35, -0.4], 52, 4, 2.6, 32), ck(S.mae[1], [-1.4, 2.4, -0.4], 56, 3, 2.1, 32)]; break;
-        default: keys = f < CUFF ? [ck(S.preso[0], [1.6, 1.9, -0.6], 8, 8, 6.0, 38), ck(CUFF, [1.8, 1.9, -0.6], 4, 8, 5.2, 38)]
+        default: keys = f < CUFF ? [ck(S.preso[0], [2.9, 2.35, 1.6], -40, 4, 2.9, 32), ck(CUFF, [2.9, 2.4, 1.6], -44, 3, 2.5, 32)]
           : [ck(CUFF, [0.9, 2.1, -2.2], -6, 6, 3.0, 34), ck(S.preso[1], [0.9, 2.15, -2.2], -10, 5, 2.6, 34)];
       }
       scene = <>
@@ -288,12 +289,12 @@ export const Aos18: React.FC = () => {
       {dark > 0 && <AbsoluteFill style={{background: `radial-gradient(circle at 50% 42%, rgba(10,10,30,0) 18%, rgba(10,10,30,${dark * 2}) 75%)`}} />}
       <Sirene from={SIR - 8} to={cut(89)} />
 
-      {sepia && <Big2 at={S.banco[0] + 2} top={260} size={150} color="#F4E2B8" shadow="#6B4A2A">1998</Big2>}
+      {sepia && <Big2 at={S.banco[0] + 2} top={1180} size={150} color="#F4E2B8" shadow="#6B4A2A">1998</Big2>}
       <CardOverlay at={t(13) - 2} until={t(18)} />
       <Bolha at={S.gaba[0] + 2} until={S.gaba[1]} x={250} y={360} tail="r" r={4} text={'EU FUREI A FILA\nEM 98, PÔ!'} />
       {f >= t(43) && f < S.jef[1] && <Big2 at={t(43)} top={300} size={110} color={P2.yellow} shadow={P2.magenta}>DEVOLVE!</Big2>}
       {f >= t(58) && f < S.neide[1] && <Big2 at={t(58)} top={300} size={150} color={P2.yellow} shadow={P2.magenta}>40 ANOS</Big2>}
-      <Stamp at={COX + 6} until={S.festa[1]} x={540} y={330} text="CRIME USADO ✓" color="#E5484D" size={110} />
+      <Stamp at={COX + 6} until={S.festa[1]} x={540} y={330} text="CRIME USADO!" color="#E5484D" size={92} />
       <Relogio at={t(75)} until={S.mae[1]} warn={t(80)} />
       <Stamp at={CUFF + 2} until={S.preso[1]} x={540} y={330} text="PRESO!" color="#2E6A8E" size={150} />
       <Flash at={FOTO} f={f} />

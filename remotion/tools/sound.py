@@ -107,6 +107,8 @@ LIB = {
     "beep": lambda: P(note(2093, .12, .002, .05) * .6, np.pad(note(2093, .14, .002, .06) * .6, (int(.16 * SR), 0))),
     "radar": lambda: P(note(1568, .5, .002, .2, (1, .2)) * .6, np.pad(note(1568, .5, .002, .2, (1, .2)) * .25, (int(.18 * SR), 0)), np.pad(note(1568, .5, .002, .2, (1, .2)) * .1, (int(.36 * SR), 0))),
     "thunder": lambda: lp(noise(2.2), .02) * env(int(2.2 * SR), .3, 1.4) * 5,
+    "shutter": lambda: P(lp(noise(.04), .6) * env(int(.04 * SR), .0005, .01) * 2, np.pad(lp(noise(.05), .4) * env(int(.05 * SR), .0005, .015) * 1.6, (int(.09 * SR), 0))),
+    "cuffs": lambda: P(*[np.pad(note(f, .25, .001, .12, (1, .6, .3)) * .5, (int(k * .07 * SR), 0)) for k, f in enumerate([2400, 3100, 2700])]),
     "sting": lambda: P(*[note(f, 1.6, .01, .7, (1, .3)) for f in (220, 277.2, 329.6, 440)]) * .35,
 }
 for t, kind in cues["sfx"]:
