@@ -232,7 +232,7 @@ export const Aos18: React.FC = () => {
     } else if (sc === 'cela' || sc === 'explico') {
       const neideOn = sc === 'cela';
       let keys: CK[];
-      if (sc === 'cela') keys = f < t(93) ? [ck(S.cela[0], [0.2, 1.8, -0.6], -14, 6, 4.6, 36), ck(t(93), [0.2, 1.8, -0.6], -10, 6, 4.2, 36)]
+      if (sc === 'cela') keys = f < t(93) ? [ck(S.cela[0], [0.4, 1.8, -0.4], -14, 6, 3.4, 42), ck(t(93), [0.4, 1.8, -0.4], -10, 6, 3.1, 42)]
         : [ck(t(93), [1.6, 2.45, 1.9], 206, 3, 2.6, 32), ck(S.cela[1], [1.6, 2.45, 1.9], 202, 3, 2.3, 32)];
       else keys = [ck(S.explico[0], [0, 1.95, -1.4], 0, 3, 2.6, 32), ck(A18_DURATION, [0, 1.98, -1.4], 0, 3, 2.1, 32)];
       scene = <>
