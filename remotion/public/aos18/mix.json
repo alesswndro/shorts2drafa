@@ -1,0 +1,7 @@
+{"narr": "public/aos18/narr.mp3", "narr_align": "public/aos18/al_narr.json",
+ "char": "public/aos18/chars.wav", "char_align": "public/aos18/al_char.json",
+ "char_db": 1.0, "gap": 0.2,
+ "inserts": [{"after": 71, "char": [0.2, 5.8], "pre": 1.6, "post": 0.0},
+             {"after": 71, "char": [5.95, 9.1], "pre": 0.35, "post": 0.6},
+             {"after": 80, "char": [5.78, 5.9], "pre": 1.0, "post": 0.8}],
+ "out_wav": "public/aos18/voz.wav", "out_json": "public/aos18/align.json"}

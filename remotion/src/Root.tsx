@@ -1,6 +1,7 @@
 import {LajeWifi, LW_DURATION} from './lajewifi/LW';
 import {MaeSabe, MS_DURATION} from './maesabe/MS';
 import {Juro, JR_DURATION} from './juro/JR';
+import {Aos18, A18_DURATION} from './aos18/A18';
 import {CoverJR} from './juro/Cover';
 import {CoverLW} from './lajewifi/Cover';
 import {CoverTC} from './tochegando/Cover';
@@ -76,6 +77,7 @@ export const Root: React.FC = () => (
     <Composition id="JR-capa-9x16" component={CoverJR} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="JR-capa-3x4" component={CoverJR} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="JURO" component={Juro} durationInFrames={JR_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="AOS18" component={Aos18} durationInFrames={A18_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="MAESABE" component={MaeSabe} durationInFrames={MS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="LAJEWIFI" component={LajeWifi} durationInFrames={LW_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="TOCHEGANDO" component={ToChegando} durationInFrames={TC_DURATION} fps={30} width={1080} height={1920} />

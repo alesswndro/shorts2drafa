@@ -143,3 +143,12 @@
 
 ## REGRA DE PUBLICAÇÃO (usuário, 2026-12-14)
 - Todo vídeo sai com **YouTube** (título ≤ 100 caracteres com #shorts + descrição) **e TikTok** (legenda curta + hashtags), no `descricao.md` da pasta do episódio.
+
+## Resultado (dez/2026): "Só mais cinco minutinhos" é o melhor até agora
+- YouTube: ~5 mil views e subindo (os outros ficavam em ~1,2 mil). TikTok: ~3,1 mil e subindo.
+- O que ele tem que os outros não têm:
+  1. frase que TODO MUNDO fala todo dia, levada ao pé da letra;
+  2. consequência ABSURDA e gigante (5 minutos viram 5 anos);
+  3. escalada visual (barba crescendo, calendário girando);
+  4. o protagonista é a vítima: o público se vê nele.
+- Regra: priorizar roteiros com frase universal + consequência exagerada que escala na tela.
