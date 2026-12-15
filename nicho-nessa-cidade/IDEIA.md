@@ -141,6 +141,19 @@
 - "Cinco minutinhos" e "Tô chegando" já começam assim.
 - Estrutura: não repetir "regra → 3 exemplos → protagonista" 3 vezes seguidas. O 3º vídeo (Wi-Fi da laje) é cena única com diálogo e virada.
 
+## REGRA DOS 2 PRIMEIROS SEGUNDOS (usuário, 2026-12-15) — A MAIS IMPORTANTE DE TODAS
+- O 1º e o 2º segundo decidem se a pessoa fica ou passa no feed. Tudo no vídeo vem depois disso.
+- O 1º quadro é PADRONIZADO: ou a placa da cidade, ou uma pessoa ocupando a tela inteira. Nada de abrir em plano genérico.
+- Tem que gerar interesse desde o frame 0, não só depois do push-in.
+- Checklist (rodar em TODO vídeo antes de entregar: extrair os frames de 0 s, 0,5 s, 1 s e 2 s e olhar no tamanho de celular):
+  1. No frame 0 o texto da placa já é LEGÍVEL no celular (placa grande na tela, não um ponto no plano aberto).
+  2. Legenda "NESSA CIDADE," na tela desde o frame 0, junto com a voz.
+  3. Até 1 s a premissa absurda já está dita ou escrita (o gancho).
+  4. Movimento desde o frame 0 (câmera já andando), nada parado.
+- Diagnóstico honesto dos vídeos até o Aos 18: o padrão (plano aberto da cidade com a placa) começa com a placa pequena e ilegível
+  no celular; só fica legível perto de 1 s, e a legenda só aparece em ~0,5 s. Ou seja, o 1º segundo foi desperdiçado.
+  A partir do próximo vídeo: abrir JÁ perto da placa (enquadramento do ~1 s atual) e fazer o movimento a partir daí.
+
 ## REGRA DE PUBLICAÇÃO (usuário, 2026-12-14)
 - Todo vídeo sai com **YouTube** (título ≤ 100 caracteres com #shorts + descrição) **e TikTok** (legenda curta + hashtags), no `descricao.md` da pasta do episódio.
 
