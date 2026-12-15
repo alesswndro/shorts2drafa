@@ -47,7 +47,8 @@ const CHUNKS: Chunk2[] = [
   [93, 97, undefined, {2: Y, 3: Y}], [98, 101, undefined, {2: R}], [102, 106, undefined, {1: R, 4: Y}],
   [107, 108], [109, 110, 'NESSA CIDADE—'],
 ];
-const Captions = makeCaptions2(W, CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
+// 1ª legenda já inteira no frame 0 (regra dos 2 primeiros segundos)
+const Captions = makeCaptions2(W.map((w, i) => (i === 0 ? {...w, start: -0.5} : w)), CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
 
 // ---------- elenco ----------
 export const C: Record<string, CharDef> = {
@@ -216,7 +217,7 @@ export const Aos18: React.FC = () => {
             <P base={base} ch={C.neide} p={[0, 0, 0]} expr={f >= t(55) ? 'confiante' : 'desconfiado'} blink={false} pose={{armL: [-1.25, 0, -0.25], armR: [-1.25, 0, 0.25]}}><Licenca p={[0, 1.75, 0.85]} glow={1.2} /></P>
           </Hum>}
         </group>
-        {sc === 'rua' && <Cam f={f} keys={[cc(0, [-2, 1.5, -4], 22, 34, 26, 50), cc(t(2), [-3.2, 3.2, -3.5], 15, 8, 9), cc(S.rua[1], [-3.2, 3.3, -3.5], 8, 6, 7.5)]} />}
+        {sc === 'rua' && <Cam f={f} keys={[cc(0, [-3.2, 3.15, -3.5], 22, 9, 10.2), cc(t(2), [-3.2, 3.2, -3.5], 15, 8, 8.6), cc(S.rua[1], [-3.2, 3.3, -3.5], 8, 6, 7.2)]} />}
         {sc === 'regra' && <Cam f={f} keys={f < t(18) ? [cc(S.regra[0], [-0.4, 1.7, -4.0], 12, 4, 3.6, 34), cc(t(18), [-0.4, 1.72, -4.0], 6, 4, 3.2, 34)]
           : [cc(t(18), [0.15, 1.85, -4.0], -18, 3, 1.9, 32), cc(S.regra[1], [0.15, 1.87, -4.0], -22, 3, 1.6, 32)]} />}
         {sc === 'jef' && <Cam f={f} keys={[cc(S.jef[0], [0.65, 1.7, -4.1], 8, 4, 4.4, 34), cc(S.jef[1], [0.6, 1.72, -4.1], 4, 4, 3.9, 34)]} />}

@@ -153,6 +153,8 @@
 - Diagnóstico honesto dos vídeos até o Aos 18: o padrão (plano aberto da cidade com a placa) começa com a placa pequena e ilegível
   no celular; só fica legível perto de 1 s, e a legenda só aparece em ~0,5 s. Ou seja, o 1º segundo foi desperdiçado.
   A partir do próximo vídeo: abrir JÁ perto da placa (enquadramento do ~1 s atual) e fazer o movimento a partir daí.
+- PADRÃO NOVO (implementado no Aos 18, usar em todos): câmera `cc(0, [-3.2, 3.15, -3.5], 22, 9, 10.2)` → `cc(t(2), [-3.2, 3.2, -3.5], 15, 8, 8.6)` → `cc(fim, [-3.2, 3.3, -3.5], 8, 6, 7.2)`
+  e legenda 1 já inteira no frame 0: `makeCaptions2(W.map((w, i) => (i === 0 ? {...w, start: -0.5} : w)), ...)`.
 
 ## REGRA DE PUBLICAÇÃO (usuário, 2026-12-14)
 - Todo vídeo sai com **YouTube** (título ≤ 100 caracteres com #shorts + descrição) **e TikTok** (legenda curta + hashtags), no `descricao.md` da pasta do episódio.
