@@ -143,7 +143,7 @@ export const Achar: React.FC = () => {
         <Geladeira abre={g} />
         {!g && <P base={base} ch={C.mae} p={[3.0, 0, -2.6]} r={0.15} expr="bravo" talk={maeTalk} blink={blinkAt(f, 2)} pose={HOLD}><Colher /></P>}
         {g && <P base={base} ch={C.euT} p={[4.4, 0, -2.0]} r={Math.PI / 2} expr="nervoso" blink={blinkAt(f, 5)} pose={{armL: [-1.4, 0, -0.2], armR: [-1.4, 0, 0.2]}} />}
-        <Cam warm f={f} shake={g ? 0 : 0.006} keys={g ? [ck(S.gela[0], [5.0, 2.0, -2.0], 140, 6, 3.6, 36), ck(S.gela[1], [5.0, 2.0, -2.0], 132, 6, 3.2, 36)]
+        <Cam warm f={f} shake={g ? 0 : 0.006} keys={g ? [ck(S.gela[0], [5.0, 2.0, -2.0], -100, 6, 3.6, 36), ck(S.gela[1], [5.0, 2.0, -2.0], -108, 6, 3.2, 36)]
           : [ck(S.grito[0], [3.0, 2.3, -2.6], 6, 3, 3.0, 34), ck(S.grito[1], [3.0, 2.35, -2.6], 2, 3, 2.3, 32)]} />
       </>;
     } else {
@@ -164,20 +164,20 @@ export const Achar: React.FC = () => {
         case 'pede': keys = [ck(S.pede[0], [0.4, 2.1, 0.6], 18, 4, 3.0, 34), ck(S.pede[1], [0.4, 2.15, 0.6], 24, 4, 2.6, 32)]; break;
         case 'cama': keys = [ck(S.cama[0], [-1.6, 0.7, -1.0], 70, 8, 4.4, 38), ck(S.cama[1], [-1.8, 0.7, -1.0], 76, 6, 3.6, 36)]; break;
         case 'guarda': keys = [ck(S.guarda[0], [-5.4, 2.4, 2.2], 120, 6, 4.0, 36), ck(S.guarda[1], [-5.4, 2.4, 2.2], 112, 6, 3.6, 36)]; break;
-        case 'veio': keys = [ck(S.veio[0], [4.4, 2.6, -3.6], 20, -8, 5.0, 40), ck(S.veio[1], [2.8, 2.6, -0.8], 30, -10, 4.0, 40)]; break;
-        case 'pe': keys = [ck(S.pe[0], [0.4, 0.3, 0.6], 10, 14, 1.6, 34), ck(S.pe[1], [0.4, 0.3, 0.6], 4, 16, 1.4, 34)]; break;
-        case 'radar': keys = [ck(S.radar[0], [2.6, 2.4, -0.6], 40, 3, 2.8, 32), ck(S.radar[1], [2.6, 2.45, -0.6], 34, 2, 1.8, 30)]; break;
-        case 'achados': case 'presente': case 'emo': keys = [ck(S[sc][0], [2.4, 2.3, -0.4], 36, 3, 2.8, 32), ck(S[sc][1], [2.4, 2.3, -0.4], 30, 3, 2.5, 32)]; break;
-        case 'preco': keys = [ck(S.preco[0], [2.25, 2.2, -0.2], 40, 4, 1.6, 30), ck(S.preco[1], [2.25, 2.2, -0.2], 36, 4, 1.4, 30)]; break;
-        case 'castigo': keys = [ck(S.castigo[0], [0.4, 2.1, 0.6], -20, 4, 3.2, 34), ck(S.castigo[1], [0.4, 2.15, 0.6], -16, 4, 2.6, 32)]; break;
-        default: keys = [ck(S.explico[0], [0.4, 2.2, 0.6], 0, 3, 2.6, 32), ck(ACH_DURATION, [0.4, 2.25, 0.6], 0, 3, 2.1, 32)];
+        case 'veio': keys = [ck(S.veio[0], [4.4, 2.6, -3.6], -25, -8, 5.0, 40), ck(S.veio[1], [2.8, 2.6, -0.8], -30, -10, 4.0, 40)]; break;
+        case 'pe': keys = [ck(S.pe[0], [0.4, 0.45, 0.6], -20, 22, 2.4, 36), ck(S.pe[1], [0.4, 0.45, 0.6], -24, 24, 2.1, 36)]; break;
+        case 'radar': keys = [ck(S.radar[0], [2.6, 2.4, -0.6], -34, 3, 2.8, 32), ck(S.radar[1], [2.6, 2.45, -0.6], -40, 2, 1.8, 30)]; break;
+        case 'achados': case 'presente': case 'emo': keys = [ck(S[sc][0], [2.1, 2.3, -0.3], -30, 3, 3.0, 32), ck(S[sc][1], [2.1, 2.3, -0.3], -36, 3, 2.7, 32)]; break;
+        case 'preco': keys = [ck(S.preco[0], [1.6, 2.2, 0.0], -30, 4, 1.7, 30), ck(S.preco[1], [1.6, 2.2, 0.0], -34, 4, 1.5, 30)]; break;
+        case 'castigo': keys = [ck(S.castigo[0], [0.4, 2.5, 0.6], -30, 4, 3.4, 34), ck(S.castigo[1], [0.4, 2.55, 0.6], -26, 4, 3.0, 32)]; break;
+        default: keys = [ck(S.explico[0], [0.4, 2.55, 0.6], -30, 3, 3.0, 32), ck(ACH_DURATION, [0.4, 2.6, 0.6], -30, 3, 2.6, 32)];
       }
       scene = <>
         <Luz inside sun={[4, 12, 8]} warm="#FFF1D6" />
         <QuartoX abre={sc === 'guarda'} />
         <P base={base} ch={C.euT} p={euP} r={euR} lie={lying} expr={euExpr} talk={euTalk} blink={blinkAt(f, 9)}
           pose={sc === 'pede' ? {armR: [-2.6, 0, 0.3]} : sc === 'guarda' ? {armL: [-1.5, 0, -0.3], armR: [-1.5, 0, 0.3]} : lying ? {armL: [-3.0, 0, 0], armR: [-3.0, 0, 0]} : {}} />
-        {maeIn && <P base={base} ch={C.mae} p={maeP} r={sc === 'veio' ? -2.6 + walk * 0.4 : -0.9} expr={maeExpr} talk={maeTalk} blink={sc !== 'radar' && blinkAt(f, 2)}
+        {maeIn && <P base={base} ch={C.mae} p={maeP} r={sc === 'veio' ? -0.53 : -0.7} expr={maeExpr} talk={maeTalk} blink={sc !== 'radar' && blinkAt(f, 2)}
           pose={item ? HOLD : sc === 'castigo' ? {armR: [-1.6, 0, 0.5]} : {}}>{item}</P>}
         <Cam f={f} keys={keys} shake={sc === 'veio' ? 0.012 : sc === 'radar' ? 0.004 : 0} />
       </>;
@@ -191,7 +191,7 @@ export const Achar: React.FC = () => {
       {base && <ThreeCanvas width={width} height={height} shadows gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05}}>{scene}</ThreeCanvas>}
       {radarA > 0 && <Vinheta c="#FF2A2A" a={radarA} />}
       {sc === 'veio' && <Vinheta c="#1A1A30" a={0.5} />}
-      {sc === 'radar' && <Big2 at={S.radar[0] + 4} top={300} size={120} color="#FF4A4A" shadow={P2.yellow}>RADAR DE MÃE<br />ATIVADO</Big2>}
+      {sc === 'radar' && <Big2 at={S.radar[0] + 4} top={560} size={110} color="#FF4A4A" shadow={P2.yellow}>RADAR DE MÃE<br />ATIVADO</Big2>}
       <Stamp at={t(33)} until={S.cama[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />
       <Stamp at={t(35)} until={S.guarda[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} r={8} />
       <Stamp at={t(38)} until={S.gela[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />

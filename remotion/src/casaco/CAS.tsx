@@ -139,7 +139,7 @@ export const Casaco_: React.FC = () => {
   const talking = (spk: string, i0 = 0, i1 = W.length - 1) => W.slice(i0, i1 + 1).some((w) => w.spk === spk && f >= sec(w.start - 0.03) && f <= sec(w.end + 0.03)) && Math.floor(f / 3) % 2 === 0;
   const maeTalk = talking('c');
   const euTalk = talking('n', 18, 22) || talking('n', 70, 73);
-  const DOOR: V3 = [-1.08, 0.3, -5.45], FRENTE: V3 = [-1.08, 0.24, -4.55], RUA: V3 = [1.6, 0.24, -4.1];
+  const DOOR: V3 = [-1.08, 0.3, -5.45], FRENTE: V3 = [0.05, 0.24, -4.65], RUA: V3 = [1.6, 0.24, -4.1];
 
   let scene: React.ReactNode = null;
   if (base) {
@@ -148,9 +148,9 @@ export const Casaco_: React.FC = () => {
       scene = <>
         <Luz inside sun={[3, 10, 8]} warm="#E6EEFF" />
         <Estudio f={f} chuva={chuva} />
-        <P base={base} ch={C.mae} p={[-1.9, 0, -1.6]} r={0.35} expr={f >= t(66) ? 'confiante' : 'sorrisao'} talk={maeTalk} blink={blinkAt(f, 2)} pose={{armL: [-1.9, 0, -0.9]}} />
-        <Cam f={f} keys={f < t(61) ? [ck(S.tv[0], [-0.2, 2.4, -1.8], 6, 4, 4.6, 38), ck(t(61), [-0.4, 2.4, -1.8], 4, 4, 4.2, 38)]
-          : [ck(t(61), [-1.4, 2.4, -1.6], 12, 3, 2.9, 34), ck(S.tv[1], [-1.5, 2.45, -1.6], 8, 3, 2.5, 32)]} />
+        <P base={base} ch={C.mae} p={[-1.5, 0, -1.6]} r={0.3} expr={f >= t(66) ? 'confiante' : 'sorrisao'} talk={maeTalk} blink={blinkAt(f, 2)} pose={{armL: [-0.2, 0, -1.25]}} />
+        <Cam f={f} keys={f < t(61) ? [ck(S.tv[0], [-0.5, 2.5, -1.8], 6, 4, 5.4, 40), ck(t(61), [-0.6, 2.5, -1.8], 4, 4, 5.0, 40)]
+          : [ck(t(61), [-1.1, 2.4, -1.6], 12, 3, 3.0, 34), ck(S.tv[1], [-1.15, 2.45, -1.6], 8, 3, 2.7, 32)]} />
       </>;
     } else {
       const wearing = f >= S.volta[0];
@@ -171,10 +171,10 @@ export const Casaco_: React.FC = () => {
           : [cc(t(18), head(FRENTE), -10, 3, 2.2, 32), cc(S.porta[1], head(FRENTE), -6, 3, 1.9, 32)]; break;
         case 'sai': keys = [cc(S.sai[0], [0.2, 1.3, -4.4], 8, 6, 5.0, 38), cc(S.sai[1], [0.6, 1.3, -4.3], 6, 6, 4.6, 38)]; break;
         case 'neve': keys = f < NEVA ? [cc(S.neve[0], head(RUA, 1.6), 6, 5, 3.4, 36), cc(NEVA, head(RUA, 1.8), 6, 5, 3.6, 36)]
-          : [cc(NEVA, head(RUA, 1.9), 6, 5, 4.4, 38), cc(S.neve[1], head(RUA, 1.9), 2, 5, 4.0, 38)]; break;
+          : [cc(NEVA, head(RUA, 2.3), 6, 5, 5.0, 38), cc(S.neve[1], head(RUA, 2.3), 2, 5, 4.6, 38)]; break;
         case 'volta': keys = f < t(38) ? [cc(S.volta[0], head(FRENTE), 14, 3, 2.6, 32), cc(t(38), head(FRENTE), 10, 3, 2.3, 32)]
           : [cc(t(38), head(DOOR, 1.8), -8, 4, 2.4, 32), cc(S.volta[1], head(DOOR, 1.82), -4, 4, 2.0, 32)]; break;
-        case 'calor': keys = [cc(S.calor[0], head(RUA, 1.9), 8, 6, 4.4, 38), cc(S.calor[1], head(RUA, 1.9), 4, 6, 3.9, 38)]; break;
+        case 'calor': keys = [cc(S.calor[0], head(RUA, 2.3), 8, 6, 5.0, 38), cc(S.calor[1], head(RUA, 2.3), 4, 6, 4.6, 38)]; break;
         default: keys = [cc(S.explico[0], head(RUA, 1.85), 0, 4, 3.4, 34), cc(CAS_DURATION, head(RUA, 1.85), 0, 4, 2.8, 34)];
       }
       scene = <>
@@ -208,7 +208,7 @@ export const Casaco_: React.FC = () => {
       {sc === 'calor' && <Tinta c="#FF7A1A" a={0.5} />}
       {termo !== null && <Termo v={termo} at={sc === 'porta' ? S.porta[0] : sc === 'neve' ? S.neve[0] : S.calor[0]} />}
       <Stamp at={GELO + 6} until={S.neve[1]} x={540} y={380} text="SÓ EM MIM" color="#2E6A8E" size={120} />
-      <Stamp at={t(51)} until={S.calor[1]} x={540} y={380} text="SÓ EM MIM" color="#E5484D" size={120} r={8} />
+      <Stamp at={t(51)} until={S.calor[1]} x={540} y={380} text="SÓ EM MIM" color="#E5484D" size={100} r={6} />
       {sc === 'tv' && <TV at={S.tv[0] + 4} chuva={t(64)} />}
       <Captions />
       <Grain halftone={0.04} grain={0.06} />
