@@ -47,14 +47,14 @@ const CAP_W = W.map((w, i) => (i === 0 ? {...w, start: -0.5} : w)); // legenda 1
 const Captions = makeCaptions2(CAP_W, CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
 
 // ---------- elenco ----------
-const C: Record<string, CharDef> = {
+export const C: Record<string, CharDef> = {
   ...C0,
   euT: {o: {skin: '#C68B5E', top: {kind: 'moletom', c: '#3E5A8C', c2: '#EDEDED'}, bottom: {kind: 'jeans', c: '#2F4566', shoes: '#E5484D'}}, h: {style: 'franja', c: '#1E1A22'}},
 };
 
 // ---------- props (referencial do boneco: item na mão direita erguida) ----------
-const NA_MAO: V3 = [-0.45, 2.3, 1.15];
-const Boletim: React.FC = () => <group position={NA_MAO}><Placa p={[0, 0, 0]} w={0.62} h={0.8} text={'BOLETIM\nMAT: 2,0\nPORT: 3,5'} bg="#FFFFFF" fg="#E5484D" frame="#2B2733" /></group>;
+export const NA_MAO: V3 = [-0.45, 2.3, 1.15];
+export const Boletim: React.FC = () => <group position={NA_MAO}><Placa p={[0, 0, 0]} w={0.62} h={0.8} text={'BOLETIM\nMAT: 2,0\nPORT: 3,5'} bg="#FFFFFF" fg="#E5484D" frame="#2B2733" /></group>;
 const Miojo: React.FC = () => <group position={[-0.45, 2.15, 1.15]} rotation={[0.9, 0, 0]}>
   <mesh><cylinderGeometry args={[0.42, 0.34, 0.06, 24]} /><meshStandardMaterial color="#FFFFFF" roughness={0.4} /></mesh>
   <mesh position={[0, 0.07, 0]} scale={[1, 0.35, 1]}><sphereGeometry args={[0.28, 16, 10]} /><meshStandardMaterial color="#E8C35A" roughness={0.8} /></mesh>
@@ -65,7 +65,7 @@ const Controle: React.FC = () => <group position={NA_MAO}>
   {[0.18, 0.06, -0.06, -0.18].map((y) => <B key={y} p={[0, y, 0.045]} s={[0.12, 0.05, 0.02]} c={y > 0.1 ? '#E5484D' : '#8A8F98'} round={0.01} shadow={false} />)}
   <Teia p={[0.05, 0.1, 0.06]} s={0.3} />
 </group>;
-const Presente: React.FC<{tag?: boolean}> = ({tag}) => <group position={[-0.45, 2.2, 1.15]}>
+export const Presente: React.FC<{tag?: boolean}> = ({tag}) => <group position={[-0.45, 2.2, 1.15]}>
   <B p={[0, 0, 0]} s={[0.6, 0.48, 0.48]} c="#E5484D" round={0.04} />
   <B p={[0, 0, 0]} s={[0.12, 0.5, 0.5]} c="#FFD23F" round={0.02} />
   <B p={[0, 0, 0]} s={[0.62, 0.12, 0.5]} c="#FFD23F" round={0.02} />
@@ -75,7 +75,7 @@ const Presente: React.FC<{tag?: boolean}> = ({tag}) => <group position={[-0.45, 
 </group>;
 const Colher: React.FC = () => <group position={NA_MAO}><B p={[0, 0.1, 0]} s={[0.07, 0.6, 0.04]} c="#A0673E" round={0.02} /><B p={[0, 0.45, 0]} s={[0.2, 0.22, 0.06]} c="#A0673E" round={0.06} /></group>;
 /** quarto: porta + guarda-roupa extras */
-const QuartoX: React.FC<{abre?: boolean}> = ({abre}) => <group>
+export const QuartoX: React.FC<{abre?: boolean}> = ({abre}) => <group>
   <Quarto poster="GOL!" />
   <B p={[5.2, 1.65, -5.86]} s={[1.7, 3.3, 0.1]} c="#FFFFFF" round={0.03} />
   <B p={[5.2, 1.6, -5.8]} s={[1.45, 3.15, 0.08]} c="#A0673E" round={0.03} />

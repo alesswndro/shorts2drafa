@@ -44,7 +44,7 @@ const CAP_W = W.map((w, i) => (i === 0 ? {...w, start: -0.5} : w));
 const Captions = makeCaptions2(CAP_W, CHUNKS, () => 1470, (k) => (W[CHUNKS[k][0]].spk === 'c' ? P2.cyan : P2.magenta));
 
 // ---------- elenco ----------
-const C: Record<string, CharDef> = {
+export const C: Record<string, CharDef> = {
   ...C0,
   euR: {o: {skin: '#C68B5E', top: {kind: 'regata', c: '#FFD23F'}, bottom: {kind: 'bermuda', c: '#2B9FE6', shoes: '#F2F2F2'}}, h: {style: 'franja', c: '#1E1A22'}},
   euC: {o: {skin: '#C68B5E', top: {kind: 'jaqueta', c: '#7A3B2E', c2: '#F2E6D0'}, bottom: {kind: 'bermuda', c: '#2B9FE6', shoes: '#F2F2F2'}}, h: {style: 'franja', c: '#1E1A22'}},
@@ -60,7 +60,7 @@ const Ovo: React.FC = () => <group position={[0, 2.86, 0]}>
   <mesh position={[0.03, 0.05, 0.02]} scale={[1, 0.6, 1]}><sphereGeometry args={[0.12, 16, 10]} /><meshStandardMaterial color="#FFB000" roughness={0.3} /></mesh>
 </group>;
 /** nuvem pessoal + neve/chuva caindo só em volta de um ponto (unidades da cidade) */
-const NuvemPessoal: React.FC<{p: V3; f: number; from: number; kind: 'neve' | 'chuva'; dark?: boolean}> = ({p, f, from, kind, dark}) => {
+export const NuvemPessoal: React.FC<{p: V3; f: number; from: number; kind: 'neve' | 'chuva'; dark?: boolean}> = ({p, f, from, kind, dark}) => {
   const k = Math.min(1, Math.max(0, (f - from) / 8));
   if (k <= 0) return null;
   const n = kind === 'neve' ? 70 : 90;

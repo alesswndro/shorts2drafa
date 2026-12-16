@@ -4,6 +4,8 @@ import {Juro, JR_DURATION} from './juro/JR';
 import {Aos18, A18_DURATION} from './aos18/A18';
 import {CoverJR} from './juro/Cover';
 import {CoverA18} from './aos18/Cover';
+import {CoverACH} from './achar/Cover';
+import {CoverCAS} from './casaco/Cover';
 import {Achar, ACH_DURATION} from './achar/ACH';
 import {Casaco_, CAS_DURATION} from './casaco/CAS';
 import {CoverLW} from './lajewifi/Cover';
@@ -85,6 +87,10 @@ export const Root: React.FC = () => (
     <Composition id="AOS18" component={Aos18} durationInFrames={A18_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="A18-capa-9x16" component={CoverA18} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="A18-capa-3x4" component={CoverA18} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="ACH-capa-9x16" component={CoverACH} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="ACH-capa-3x4" component={CoverACH} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="CAS-capa-9x16" component={CoverCAS} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="CAS-capa-3x4" component={CoverCAS} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="MAESABE" component={MaeSabe} durationInFrames={MS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="LAJEWIFI" component={LajeWifi} durationInFrames={LW_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="TOCHEGANDO" component={ToChegando} durationInFrames={TC_DURATION} fps={30} width={1080} height={1920} />
