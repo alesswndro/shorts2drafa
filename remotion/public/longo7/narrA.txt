@@ -1,0 +1,22 @@
+[excited] Eu me mudei pra uma cidade onde tudo que você fala... vira verdade. Na hora.
+[matter-of-factly] E a prefeitura me deu sete dias. Se eu quebrasse sete regras... eu era expulso.
+[nervous] Eu cheguei na sexta infração no dia seis. E o dia sete... foi o pior.
+[matter-of-factly] Mas deixa eu começar do começo.
+[happy] Dia um. Eu tava no ônibus da mudança, feliz da vida.
+[matter-of-factly] Na entrada da cidade, um fiscal da prefeitura subiu no ônibus e me entregou um livro.
+[confident] Eu não li. Ninguém lê manual.
+[matter-of-factly] Aí minha mãe ligou.
+[casually] Tô chegando, mãe.
+[stunned] Regra número um: quem fala "tô chegando"... chega. Na hora. Do jeito que tiver.
+[ominous] E isso foi o dia mais tranquilo.
+[matter-of-factly] Dia dois. Quarenta graus. Eu ia conhecer a rua.
+[annoyed] Mãe. Quarenta graus.
+[matter-of-factly] Eu não levei. Dois passos depois... nevou. Só em mim.
+[shivering] Voltei, peguei o casaco... e aí fez cinquenta graus. Também só em mim.
+[matter-of-factly] Regra dois: mãe sempre tem razão. Mesmo quando não tem.
+[matter-of-factly] Dia três. Eu perdi meu celular na mudança.
+[innocent] Mãe, cadê meu celular?
+[matter-of-factly] Ela veio. Os olhos dela ficaram vermelhos. Radar de mãe. E ela achou o celular. Na minha mão.
+[nervous] E depois ela achou o boletim. O miojo de três semanas. E o controle que sumiu em 2019.
+[defeated] Castigo de um ano. No terceiro dia.
+[ominous] E foi aí que eu cometi o pior erro da semana.
