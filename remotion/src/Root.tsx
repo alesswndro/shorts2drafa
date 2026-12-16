@@ -8,6 +8,7 @@ import {CoverACH} from './achar/Cover';
 import {CoverCAS} from './casaco/Cover';
 import {Achar, ACH_DURATION} from './achar/ACH';
 import {Casaco_, CAS_DURATION} from './casaco/CAS';
+import {Fome, FOME_DURATION} from './fome/FOME';
 import {CoverLW} from './lajewifi/Cover';
 import {CoverTC} from './tochegando/Cover';
 import {ToChegando, TC_DURATION} from './tochegando/TC';
@@ -82,6 +83,7 @@ export const Root: React.FC = () => (
     <Composition id="JR-capa-9x16" component={CoverJR} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="JR-capa-3x4" component={CoverJR} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
     <Composition id="JURO" component={Juro} durationInFrames={JR_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="FOME" component={Fome} durationInFrames={FOME_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CASACO" component={Casaco_} durationInFrames={CAS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="ACHAR" component={Achar} durationInFrames={ACH_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="AOS18" component={Aos18} durationInFrames={A18_DURATION} fps={30} width={1080} height={1920} />

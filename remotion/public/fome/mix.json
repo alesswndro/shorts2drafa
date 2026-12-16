@@ -1,0 +1,30 @@
+{
+ "narr": "public/fome/narr.mp3",
+ "narr_align": "public/fome/al_narr.json",
+ "char": "public/fome/mae.mp3",
+ "char_align": "public/fome/al_char.json",
+ "char_db": 1.0,
+ "gap": 0.1,
+ "inserts": [
+  {
+   "after": 50,
+   "char": [
+    0.08,
+    3.6
+   ],
+   "pre": 0.35,
+   "post": 0.35
+  },
+  {
+   "after": 56,
+   "char": [
+    0.0,
+    0.1
+   ],
+   "pre": 0.9,
+   "post": 0.0
+  }
+ ],
+ "out_wav": "public/fome/voz.wav",
+ "out_json": "public/fome/align.json"
+}

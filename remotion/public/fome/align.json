@@ -1,0 +1,445 @@
+{
+ "duration": 27.01,
+ "words": [
+  {
+   "w": "Nessa",
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "start": 0.4,
+   "end": 0.96,
+   "spk": "n"
+  },
+  {
+   "w": "quem",
+   "start": 1.04,
+   "end": 1.2,
+   "spk": "n"
+  },
+  {
+   "w": "fala",
+   "start": 1.28,
+   "end": 1.52,
+   "spk": "n"
+  },
+  {
+   "w": "\"não",
+   "start": 1.76,
+   "end": 1.92,
+   "spk": "n"
+  },
+  {
+   "w": "tô",
+   "start": 2.08,
+   "end": 2.16,
+   "spk": "n"
+  },
+  {
+   "w": "com",
+   "start": 2.24,
+   "end": 2.4,
+   "spk": "n"
+  },
+  {
+   "w": "fome\"...",
+   "start": 2.48,
+   "end": 3.12,
+   "spk": "n"
+  },
+  {
+   "w": "come",
+   "start": 3.24,
+   "end": 3.36,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 3.4,
+   "end": 3.44,
+   "spk": "n"
+  },
+  {
+   "w": "comida",
+   "start": 3.52,
+   "end": 3.76,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 3.92,
+   "end": 4.08,
+   "spk": "n"
+  },
+  {
+   "w": "todo",
+   "start": 4.2,
+   "end": 4.32,
+   "spk": "n"
+  },
+  {
+   "w": "mundo.",
+   "start": 4.48,
+   "end": 5.04,
+   "spk": "n"
+  },
+  {
+   "w": "Na",
+   "start": 5.12,
+   "end": 5.2,
+   "spk": "n"
+  },
+  {
+   "w": "hora.",
+   "start": 5.36,
+   "end": 5.68,
+   "spk": "n"
+  },
+  {
+   "w": "O",
+   "start": 6.15,
+   "end": 6.16,
+   "spk": "n"
+  },
+  {
+   "w": "Jefferson",
+   "start": 6.24,
+   "end": 6.72,
+   "spk": "n"
+  },
+  {
+   "w": "falou",
+   "start": 6.8,
+   "end": 7.04,
+   "spk": "n"
+  },
+  {
+   "w": "na",
+   "start": 7.12,
+   "end": 7.2,
+   "spk": "n"
+  },
+  {
+   "w": "festa",
+   "start": 7.28,
+   "end": 7.44,
+   "spk": "n"
+  },
+  {
+   "w": "da",
+   "start": 7.52,
+   "end": 7.6,
+   "spk": "n"
+  },
+  {
+   "w": "firma.",
+   "start": 7.68,
+   "end": 8.32,
+   "spk": "n"
+  },
+  {
+   "w": "Comeu",
+   "start": 8.44,
+   "end": 8.6,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 8.64,
+   "end": 8.68,
+   "spk": "n"
+  },
+  {
+   "w": "bolo",
+   "start": 8.72,
+   "end": 8.88,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 8.96,
+   "end": 9.04,
+   "spk": "n"
+  },
+  {
+   "w": "chefe.",
+   "start": 9.12,
+   "end": 9.76,
+   "spk": "n"
+  },
+  {
+   "w": "Com",
+   "start": 9.8,
+   "end": 9.84,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 9.88,
+   "end": 9.92,
+   "spk": "n"
+  },
+  {
+   "w": "vela",
+   "start": 10.0,
+   "end": 10.347,
+   "spk": "n"
+  },
+  {
+   "w": "acesa.",
+   "start": 10.533,
+   "end": 11.28,
+   "spk": "n"
+  },
+  {
+   "w": "A",
+   "start": 11.32,
+   "end": 11.36,
+   "spk": "n"
+  },
+  {
+   "w": "Dona",
+   "start": 11.4,
+   "end": 11.6,
+   "spk": "n"
+  },
+  {
+   "w": "Neide",
+   "start": 11.68,
+   "end": 12.0,
+   "spk": "n"
+  },
+  {
+   "w": "falou",
+   "start": 12.08,
+   "end": 12.24,
+   "spk": "n"
+  },
+  {
+   "w": "no",
+   "start": 12.32,
+   "end": 12.4,
+   "spk": "n"
+  },
+  {
+   "w": "churrasco.",
+   "start": 12.44,
+   "end": 13.2,
+   "spk": "n"
+  },
+  {
+   "w": "Levou",
+   "start": 13.28,
+   "end": 13.44,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 13.52,
+   "end": 13.6,
+   "spk": "n"
+  },
+  {
+   "w": "picanha.",
+   "start": 13.733,
+   "end": 14.347,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 14.373,
+   "end": 14.4,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 14.48,
+   "end": 14.52,
+   "spk": "n"
+  },
+  {
+   "w": "espeto.",
+   "start": 14.56,
+   "end": 15.36,
+   "spk": "n"
+  },
+  {
+   "w": "Por",
+   "start": 15.44,
+   "end": 15.6,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 15.68,
+   "end": 15.84,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "start": 15.96,
+   "end": 16.08,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "start": 16.16,
+   "end": 16.48,
+   "spk": "n"
+  },
+  {
+   "w": "falo",
+   "start": 16.56,
+   "end": 16.8,
+   "spk": "n"
+  },
+  {
+   "w": "isso.",
+   "start": 16.88,
+   "end": 17.44,
+   "spk": "n"
+  },
+  {
+   "w": "Nunca.",
+   "start": 17.52,
+   "end": 18.13,
+   "spk": "n"
+  },
+  {
+   "w": "Filho,",
+   "start": 18.66,
+   "end": 19.22,
+   "spk": "c"
+  },
+  {
+   "w": "vem!",
+   "start": 19.3,
+   "end": 19.86,
+   "spk": "c"
+  },
+  {
+   "w": "A",
+   "start": 20.02,
+   "end": 20.1,
+   "spk": "c"
+  },
+  {
+   "w": "ceia",
+   "start": 20.18,
+   "end": 20.42,
+   "spk": "c"
+  },
+  {
+   "w": "de",
+   "start": 20.46,
+   "end": 20.5,
+   "spk": "c"
+  },
+  {
+   "w": "Natal",
+   "start": 20.58,
+   "end": 20.9,
+   "spk": "c"
+  },
+  {
+   "w": "tá",
+   "start": 20.98,
+   "end": 21.06,
+   "spk": "c"
+  },
+  {
+   "w": "na",
+   "start": 21.14,
+   "end": 21.22,
+   "spk": "c"
+  },
+  {
+   "w": "mesa!",
+   "start": 21.42,
+   "end": 22.02,
+   "spk": "c"
+  },
+  {
+   "w": "Não,",
+   "start": 22.54,
+   "end": 22.807,
+   "spk": "n"
+  },
+  {
+   "w": "mãe...",
+   "start": 22.833,
+   "end": 23.38,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 23.42,
+   "end": 23.5,
+   "spk": "n"
+  },
+  {
+   "w": "tô",
+   "start": 23.58,
+   "end": 23.66,
+   "spk": "n"
+  },
+  {
+   "w": "com",
+   "start": 23.74,
+   "end": 23.9,
+   "spk": "n"
+  },
+  {
+   "w": "fome.",
+   "start": 23.94,
+   "end": 24.7,
+   "spk": "n"
+  },
+  {
+   "w": "...Eu",
+   "start": 26.043,
+   "end": 26.13,
+   "spk": "n"
+  },
+  {
+   "w": "explico.",
+   "start": 26.21,
+   "end": 27.09,
+   "spk": "n"
+  }
+ ],
+ "inserts": [
+  {
+   "after": 50,
+   "char": [
+    0.08,
+    3.6
+   ],
+   "pre": 0.35,
+   "post": 0.35,
+   "at": 18.58,
+   "dur": 3.52,
+   "silence": [
+    18.08,
+    18.28
+   ]
+  },
+  {
+   "after": 56,
+   "char": [
+    0.0,
+    0.1
+   ],
+   "pre": 0.9,
+   "post": 0.0,
+   "at": 25.73,
+   "dur": 0.1,
+   "silence": [
+    20.54,
+    20.63
+   ]
+  }
+ ]
+}
