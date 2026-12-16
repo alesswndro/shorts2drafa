@@ -167,6 +167,11 @@
     4. 2,0 s: **POOF + Flash + carimbo** com a consequência (ACHOU!/CHEGOU!/ESFRIOU!), com SFX pop (balão) e poof+ding (consequência).
   - Teste em andamento: Casaco (abertura antiga, só a placa) × Achar (abertura nova). Comparar o "ficaram assistindo" nas primeiras 24 h.
 
+## REGRA DO LOOP (usuário, 2026-12-16)
+- O vídeo termina em **"…Eu explico."** e corta seco, sem falar "Nessa cidade—" no final. O loop recomeça com o "Nessa cidade," do início,
+  então falar 2 vezes vira gagueira na emenda. Cortar no intervalo entre "explico." e "Nessa" (fade de 20 ms no áudio).
+- Nos próximos roteiros, nem gravar o "Nessa cidade—" final.
+
 ## REGRA DE PUBLICAÇÃO (usuário, 2026-12-14)
 - Todo vídeo sai com **YouTube** (título ≤ 100 caracteres com #shorts + descrição) **e TikTok** (legenda curta + hashtags), no `descricao.md` da pasta do episódio.
 
