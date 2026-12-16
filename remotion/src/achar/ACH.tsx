@@ -165,7 +165,7 @@ export const Achar: React.FC = () => {
         case 'cama': keys = [ck(S.cama[0], [-1.6, 0.7, -1.0], 70, 8, 4.4, 38), ck(S.cama[1], [-1.8, 0.7, -1.0], 76, 6, 3.6, 36)]; break;
         case 'guarda': keys = [ck(S.guarda[0], [-5.4, 2.4, 2.2], 120, 6, 4.0, 36), ck(S.guarda[1], [-5.4, 2.4, 2.2], 112, 6, 3.6, 36)]; break;
         case 'veio': keys = [ck(S.veio[0], [4.4, 2.6, -3.6], -25, -8, 5.0, 40), ck(S.veio[1], [2.8, 2.6, -0.8], -30, -10, 4.0, 40)]; break;
-        case 'pe': keys = [ck(S.pe[0], [0.4, 0.2, 0.6], -25, 28, 2.0, 36), ck(S.pe[1], [0.4, 0.2, 0.6], -28, 30, 1.7, 36)]; break;
+        case 'pe': keys = [ck(S.pe[0], [0.4, 0.45, 0.6], -26, 30, 2.6, 36), ck(S.pe[1], [0.4, 0.4, 0.6], -28, 32, 2.2, 36)]; break;
         case 'radar': keys = [ck(S.radar[0], [2.6, 2.4, -0.6], -34, 3, 2.8, 32), ck(S.radar[1], [2.6, 2.45, -0.6], -40, 2, 1.8, 30)]; break;
         case 'achados': case 'presente': case 'emo': keys = [ck(S[sc][0], [2.1, 2.3, -0.3], -30, 3, 3.0, 32), ck(S[sc][1], [2.1, 2.3, -0.3], -36, 3, 2.7, 32)]; break;
         case 'preco': keys = [ck(S.preco[0], [1.6, 2.2, 0.0], -30, 4, 1.7, 30), ck(S.preco[1], [1.6, 2.2, 0.0], -34, 4, 1.5, 30)]; break;
@@ -176,7 +176,13 @@ export const Achar: React.FC = () => {
         <Luz inside sun={[4, 12, 8]} warm="#FFF1D6" />
         <QuartoX abre={sc === 'guarda'} />
         <P base={base} ch={C.euT} p={euP} r={euR} lie={lying} expr={euExpr} talk={euTalk} blink={blinkAt(f, 9)}
-          pose={sc === 'pede' ? {armR: [-2.6, 0, 0.3]} : sc === 'guarda' ? {armL: [-1.5, 0, -0.3], armR: [-1.5, 0, 0.3]} : lying ? {armL: [-3.0, 0, 0], armR: [-3.0, 0, 0]} : {}} />
+          pose={sc === 'pede' ? {armR: [-2.6, 0, 0.3]} : sc === 'guarda' ? {armL: [-1.5, 0, -0.3], armR: [-1.5, 0, 0.3]} : lying ? {armL: [-3.0, 0, 0], armR: [-3.0, 0, 0]} : {}}>
+          {sc === 'pe' && [-0.26, 0.26].map((x) => <group key={x} position={[x, 0, 0.08]} scale={0.52}>
+            <B p={[0, 0.28, 0]} s={[1.1, 0.5, 1.45]} c="#E5484D" round={0.12} />
+            <B p={[0, 0.06, 0.02]} s={[1.14, 0.12, 1.5]} c="#FFFFFF" round={0.04} />
+            <B p={[0, 0.36, 0.5]} s={[0.7, 0.08, 0.3]} c="#FFFFFF" round={0.03} />
+          </group>)}
+        </P>
         {maeIn && <P base={base} ch={C.mae} p={maeP} r={sc === 'veio' ? -0.53 : -0.7} expr={maeExpr} talk={maeTalk} blink={sc !== 'radar' && blinkAt(f, 2)}
           pose={item ? HOLD : sc === 'castigo' ? {armR: [-1.6, 0, 0.5]} : {}}>{item}</P>}
         <Cam f={f} keys={keys} shake={sc === 'veio' ? 0.012 : sc === 'radar' ? 0.004 : 0} />
@@ -195,7 +201,7 @@ export const Achar: React.FC = () => {
       <Stamp at={t(33)} until={S.cama[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />
       <Stamp at={t(35)} until={S.guarda[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} r={8} />
       <Stamp at={t(38)} until={S.gela[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />
-      {sc === 'pe' && f >= t(44) && <Big2 at={t(44)} top={560} size={130} color={P2.yellow}>⬇ TÊNIS ⬇</Big2>}
+      {sc === 'pe' && f >= t(44) && <Big2 at={t(44)} top={780} size={130} color={P2.yellow}>⬇ TÊNIS ⬇</Big2>}
       <Stamp at={t(45) + 6} until={S.pe[1]} x={540} y={420} text="ACHOU!" color="#E5484D" size={150} r={-6} />
       <Castigo until={S.presente[0]} />
       {sc === 'emo' && <Big2 at={S.emo[0] + 4} top={320} size={170}>💖🥹💖</Big2>}
