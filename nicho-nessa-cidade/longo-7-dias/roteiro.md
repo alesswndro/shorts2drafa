@@ -256,5 +256,3 @@ Título: **Sobrevivi 7 DIAS na cidade onde tudo que você fala vira verdade**
 1. **Retenção de longo é outro esporte.** A meta do piloto é retenção média ≥ 40% e um gráfico sem "queda de penhasco" entre os dias.
 2. **A virada do dia 7** depende de a regra do "juramento verdadeiro" ser plantada no dia 5. Se ninguém lembrar, o final parece forçado.
    Por isso o dia 5 mostra a página brilhando e eu falando "ia precisar no dia sete".
-3. **Licença da voz:** o plano **gratuito** do ElevenLabs não libera uso comercial (e pede atribuição).
-   Pra monetizar vídeo longo de verdade, vai precisar de um plano pago (o Starter já libera).
