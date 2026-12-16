@@ -165,7 +165,7 @@ export const Achar: React.FC = () => {
         case 'cama': keys = [ck(S.cama[0], [-1.6, 0.7, -1.0], 70, 8, 4.4, 38), ck(S.cama[1], [-1.8, 0.7, -1.0], 76, 6, 3.6, 36)]; break;
         case 'guarda': keys = [ck(S.guarda[0], [-5.4, 2.4, 2.2], 120, 6, 4.0, 36), ck(S.guarda[1], [-5.4, 2.4, 2.2], 112, 6, 3.6, 36)]; break;
         case 'veio': keys = [ck(S.veio[0], [4.4, 2.6, -3.6], -25, -8, 5.0, 40), ck(S.veio[1], [2.8, 2.6, -0.8], -30, -10, 4.0, 40)]; break;
-        case 'pe': keys = [ck(S.pe[0], [0.4, 0.45, 0.6], -20, 22, 2.4, 36), ck(S.pe[1], [0.4, 0.45, 0.6], -24, 24, 2.1, 36)]; break;
+        case 'pe': keys = [ck(S.pe[0], [0.4, 0.2, 0.6], -25, 28, 2.0, 36), ck(S.pe[1], [0.4, 0.2, 0.6], -28, 30, 1.7, 36)]; break;
         case 'radar': keys = [ck(S.radar[0], [2.6, 2.4, -0.6], -34, 3, 2.8, 32), ck(S.radar[1], [2.6, 2.45, -0.6], -40, 2, 1.8, 30)]; break;
         case 'achados': case 'presente': case 'emo': keys = [ck(S[sc][0], [2.1, 2.3, -0.3], -30, 3, 3.0, 32), ck(S[sc][1], [2.1, 2.3, -0.3], -36, 3, 2.7, 32)]; break;
         case 'preco': keys = [ck(S.preco[0], [1.6, 2.2, 0.0], -30, 4, 1.7, 30), ck(S.preco[1], [1.6, 2.2, 0.0], -34, 4, 1.5, 30)]; break;
@@ -195,8 +195,8 @@ export const Achar: React.FC = () => {
       <Stamp at={t(33)} until={S.cama[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />
       <Stamp at={t(35)} until={S.guarda[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} r={8} />
       <Stamp at={t(38)} until={S.gela[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />
-      {sc === 'pe' && f >= t(44) && <Big2 at={t(44)} top={640} size={150} color={P2.yellow}>⬇ TÊNIS ⬇</Big2>}
-      <Stamp at={t(45) + 6} until={S.pe[1]} x={540} y={1150} text="ACHOU!" color="#E5484D" size={150} r={-6} />
+      {sc === 'pe' && f >= t(44) && <Big2 at={t(44)} top={560} size={130} color={P2.yellow}>⬇ TÊNIS ⬇</Big2>}
+      <Stamp at={t(45) + 6} until={S.pe[1]} x={540} y={420} text="ACHOU!" color="#E5484D" size={150} r={-6} />
       <Castigo until={S.presente[0]} />
       {sc === 'emo' && <Big2 at={S.emo[0] + 4} top={320} size={170}>💖🥹💖</Big2>}
       <Etiqueta at={t(91) - 4} until={S.preco[1]} />
