@@ -155,6 +155,17 @@
   A partir do próximo vídeo: abrir JÁ perto da placa (enquadramento do ~1 s atual) e fazer o movimento a partir daí.
 - PADRÃO NOVO (implementado no Aos 18, usar em todos): câmera `cc(0, [-3.2, 3.15, -3.5], 22, 9, 10.2)` → `cc(t(2), [-3.2, 3.2, -3.5], 15, 8, 8.6)` → `cc(fim, [-3.2, 3.3, -3.5], 8, 6, 7.2)`
   e legenda 1 já inteira no frame 0: `makeCaptions2(W.map((w, i) => (i === 0 ? {...w, start: -0.5} : w)), ...)`.
+- **CORREÇÃO (2026-12-16, com dados do YouTube Studio): a placa sozinha NÃO segura. A REGRA TEM QUE ACONTECER NA TELA ATÉ 2 s.**
+  - Dados: Tô chegando 27k views, **79,5% ficaram** | Juro 1,6k, 61,4% | outro Short 2,2k, 68,7%. Acima de ~75% o YouTube libera mais views; abaixo de ~70% morre em horas.
+  - Frame a frame: o Juro (clone de roteiro e visual do Tô chegando) só ficava na placa até 3 s e o 1º raio vinha em ~5 s.
+    O Tô chegando, em **1,5 s**, já mostra uma figurante falando "TÔ CHEGANDO!" (balão) e, em **2 s**, POOF + carimbo "CHEGOU!".
+    A placa dele nem estava legível no frame 0. Quem segurou foi a DEMONSTRAÇÃO.
+  - PADRÃO (implementado no Achar, constantes `OP_CUT = 28, OP_BUB = 32, OP_POP = 60`):
+    1. 0–0,9 s: placa de perto + legenda "NESSA CIDADE,".
+    2. 0,93 s: corte pra figurante (mãe/pessoa qualquer + vítima do lado) em plano médio.
+    3. 1,07 s: **balão com a frase** (o visual ADIANTA a narração; não precisa regravar).
+    4. 2,0 s: **POOF + Flash + carimbo** com a consequência (ACHOU!/CHEGOU!/ESFRIOU!), com SFX pop (balão) e poof+ding (consequência).
+  - Teste em andamento: Casaco (abertura antiga, só a placa) × Achar (abertura nova). Comparar o "ficaram assistindo" nas primeiras 24 h.
 
 ## REGRA DE PUBLICAÇÃO (usuário, 2026-12-14)
 - Todo vídeo sai com **YouTube** (título ≤ 100 caracteres com #shorts + descrição) **e TikTok** (legenda curta + hashtags), no `descricao.md` da pasta do episódio.

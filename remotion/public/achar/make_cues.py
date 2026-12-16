@@ -5,7 +5,7 @@ fr = lambda s: round(s * 30) / 30
 t = lambda i: fr(W[i]['start'])
 cut = lambda i: fr(W[i]['start'] - 0.1)
 D = round(round((a['duration'] + 0.8) * 30) / 30, 3)
-sfx = [[0.0, 'whoosh'], [t(2), 'thump'], [t(13), 'sting'], [cut(14), 'whoosh'], [cut(18), 'whoosh'], [t(24), 'boom'],
+sfx = [[0.0, 'whoosh'], [28 / 30, 'whoosh'], [32 / 30, 'pop'], [2.0, 'poof'], [2.07, 'ding'], [t(2), 'thump'], [t(13), 'sting'], [cut(14), 'whoosh'], [cut(18), 'whoosh'], [t(24), 'boom'],
        [cut(27), 'whoosh'], [t(33), 'thump'], [cut(34), 'whoosh'], [t(35), 'thump'], [cut(36), 'whoosh'], [t(38), 'thump'],
        [cut(39), 'thunder'], [cut(39) + 0.5, 'boom'], [cut(42), 'whoosh'], [t(44), 'ding'], [t(45) + 0.2, 'thump'],
        [cut(46), 'radar'], [t(52), 'beep'], [t(57), 'pop'], [t(57) + 0.15, 'thump'], [t(59), 'pop'], [t(59) + 0.3, 'thump'],

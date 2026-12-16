@@ -7,8 +7,8 @@ import {FPS} from '../theme';
 import {P2, Big2, Grain, makeCaptions2, Chunk2, F2} from '../components/estilo2';
 import {useR6} from '../blocky/r6';
 import {B, Luz, Placa, Quarto, Teia} from '../blocky/cidade';
-import {Cam, ck, cc, CK, V3, CharDef, P, K, Cidade, Stamp, blinkAt} from '../cinco/Cinco';
-import {C as C0} from '../tochegando/TC';
+import {Cam, ck, cc, CK, V3, CharDef, P, K, Hum, Cidade, Stamp, Bolha, Flash, blinkAt} from '../cinco/Cinco';
+import {C as C0, Poof} from '../tochegando/TC';
 import {Casa} from '../maesabe/MS';
 
 type W2 = {w: string; start: number; end: number; spk: string};
@@ -26,6 +26,8 @@ const S = {
 } as const;
 type SceneId = keyof typeof S;
 const sceneAt = (f: number) => (Object.keys(S) as SceneId[]).find((k) => f >= S[k][0] && f < S[k][1]) ?? 'explico';
+// abertura: a regra acontece na tela em 2 s (placa → figurante fala → POOF)
+const OP_CUT = 28, OP_BUB = 32, OP_POP = 60;
 const BOL = t(57), MIO = t(59), CTL = t(65);
 
 // ---------- legendas ----------
@@ -132,8 +134,16 @@ export const Achar: React.FC = () => {
     if (sc === 'rua') {
       scene = <>
         <Luz />
-        <group scale={K}><Cidade placa={PLACA_ACH} /></group>
-        <Cam f={f} keys={[cc(0, [-3.2, 3.15, -3.5], 22, 9, 10.2), cc(t(2), [-3.2, 3.2, -3.5], 15, 8, 8.6), cc(S.rua[1], [-3.2, 3.3, -3.5], 8, 6, 7.2)]} />
+        <group scale={K}>
+          <Cidade placa={PLACA_ACH} />
+          <Hum p={[-1.9, 0.24, -4.1]} r={0.45}><P base={base} ch={C.fiel2} p={[0, 0, 0]} expr={f >= OP_POP ? 'confiante' : 'bravo'} blink={blinkAt(f, 3)}
+            talk={f >= OP_BUB && f < OP_POP && Math.floor(f / 3) % 2 === 0}
+            pose={f >= OP_POP ? {armR: [-2.6, 0, 0.15]} : {armL: [-0.35, 0, -0.55], armR: [-0.35, 0, 0.55]}}>{f >= OP_POP + 2 && <group position={[-0.45, 3.1, 0.6]} scale={1.6}><group position={[0.45, -2.3, -1.15]}><Controle /></group></group>}</P></Hum>
+          <Hum p={[-0.9, 0.24, -4.0]} r={-0.45}><P base={base} ch={C.kid} p={[0, 0, 0]} expr={f >= OP_POP + 3 ? 'susto' : 'nervoso'} blink={blinkAt(f, 6)} face={{sweat: f >= OP_POP + 3 ? 1 : 0}} /></Hum>
+          <Hum p={[-1.9, 0.24, -4.1]}><Poof at={OP_POP} p={[-0.25, 1.6, 0.3]} s={0.4} /></Hum>
+        </group>
+        <Cam f={f} keys={f < OP_CUT ? [cc(0, [-3.2, 3.15, -3.5], 22, 9, 10.2), cc(OP_CUT, [-3.2, 3.18, -3.5], 18, 9, 9.4)]
+          : [cc(OP_CUT, [-1.55, 2.2, -4.05], 12, 4, 4.3, 34), cc(OP_POP, [-1.65, 2.35, -4.05], 10, 4, 4.1, 34), cc(S.rua[1], [-1.7, 2.4, -4.05], 8, 4, 3.8, 34)]} />
       </>;
     } else if (sc === 'grito' || sc === 'gela') {
       const g = sc === 'gela';
@@ -202,6 +212,9 @@ export const Achar: React.FC = () => {
       <Stamp at={t(35)} until={S.guarda[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} r={8} />
       <Stamp at={t(38)} until={S.gela[1]} x={540} y={340} text="NÃO TÁ" color="#2E6A8E" size={130} />
       {sc === 'pe' && f >= t(44) && <Big2 at={t(44)} top={780} size={130} color={P2.yellow}>⬇ TÊNIS ⬇</Big2>}
+      <Bolha at={OP_BUB} until={OP_POP + 6} x={70} y={360} tail="l" r={-4} text={'SE EU FOR AÍ\nE ACHAR...'} />
+      <Stamp at={OP_POP + 2} until={S.rua[1]} x={540} y={330} text="ACHOU!" color="#E5484D" size={150} r={-6} />
+      <Flash at={OP_POP} f={f} />
       <Stamp at={t(45) + 6} until={S.pe[1]} x={540} y={420} text="ACHOU!" color="#E5484D" size={150} r={-6} />
       <Castigo until={S.presente[0]} />
       {sc === 'emo' && <Big2 at={S.emo[0] + 4} top={320} size={170}>💖🥹💖</Big2>}
