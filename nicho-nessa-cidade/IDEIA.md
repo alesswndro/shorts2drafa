@@ -167,3 +167,10 @@
   3. escalada visual (barba crescendo, calendário girando);
   4. o protagonista é a vítima: o público se vê nele.
 - Regra: priorizar roteiros com frase universal + consequência exagerada que escala na tela.
+
+## REGRA DA IDENTIFICAÇÃO (usuário, 2026-12-16)
+- O tema tem que ser algo que a pessoa VIVEU e se reconhece ("isso sou eu / isso é minha mãe"). É isso que faz compartilhar e marcar amigo.
+- Confirma o que deu certo: "Só mais cinco minutinhos" (todo mundo fala) e "Tô chegando" (todo mundo mente) > "Aos 18" (regra inventada, ninguém viveu).
+- Teste antes de produzir: a pessoa consegue marcar alguém nos comentários dizendo "é você"? Se não, o tema é fraco.
+- Identificação sozinha não basta: precisa da consequência absurda levada ao pé da letra + escalada + protagonista vítima (fórmula do Cinco).
+- A série "Nessa cidade, aos X anos..." só funciona se a permissão for algo real da vida (ex.: a primeira vez que a mãe deixa ir sozinho na padaria), não um poder inventado.
