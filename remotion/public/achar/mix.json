@@ -1,0 +1,75 @@
+{
+ "narr": "public/achar/narr.mp3",
+ "narr_align": "public/achar/al_narr.json",
+ "char": "public/achar/mae.mp3",
+ "char_align": "public/achar/al_char.json",
+ "char_db": 1.0,
+ "gap": 0.1,
+ "inserts": [
+  {
+   "after": 17,
+   "char": [
+    0.05,
+    2.98
+   ],
+   "pre": 0.1,
+   "post": 0.25
+  },
+  {
+   "after": 32,
+   "char": [
+    3.05,
+    4.3
+   ],
+   "pre": 0.9,
+   "post": 0.45
+  },
+  {
+   "after": 43,
+   "char": [
+    4.42,
+    6.1
+   ],
+   "pre": 0.15,
+   "post": 0.0
+  },
+  {
+   "after": 43,
+   "char": [
+    6.12,
+    8.58
+   ],
+   "pre": 0.2,
+   "post": 0.0
+  },
+  {
+   "after": 43,
+   "char": [
+    8.6,
+    11.32
+   ],
+   "pre": 0.2,
+   "post": 0.3
+  },
+  {
+   "after": 53,
+   "char": [
+    11.32,
+    13.95
+   ],
+   "pre": 0.2,
+   "post": 0.0
+  },
+  {
+   "after": 53,
+   "char": [
+    13.98,
+    15.75
+   ],
+   "pre": 0.55,
+   "post": 0.3
+  }
+ ],
+ "out_wav": "public/achar/voz_raw.wav",
+ "out_json": "public/achar/align_raw.json"
+}

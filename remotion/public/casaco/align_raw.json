@@ -1,0 +1,496 @@
+{
+ "duration": 33.23,
+ "words": [
+  {
+   "w": "Nessa",
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "start": 0.4,
+   "end": 1.12,
+   "spk": "n"
+  },
+  {
+   "w": "quando",
+   "start": 1.16,
+   "end": 1.36,
+   "spk": "n"
+  },
+  {
+   "w": "sua",
+   "start": 1.44,
+   "end": 1.6,
+   "spk": "n"
+  },
+  {
+   "w": "mãe",
+   "start": 1.64,
+   "end": 1.84,
+   "spk": "n"
+  },
+  {
+   "w": "fala",
+   "start": 1.92,
+   "end": 2.24,
+   "spk": "n"
+  },
+  {
+   "w": "\"leva",
+   "start": 2.56,
+   "end": 2.88,
+   "spk": "n"
+  },
+  {
+   "w": "casaco",
+   "start": 3.04,
+   "end": 3.44,
+   "spk": "n"
+  },
+  {
+   "w": "que",
+   "start": 3.52,
+   "end": 3.6,
+   "spk": "n"
+  },
+  {
+   "w": "vai",
+   "start": 3.627,
+   "end": 3.68,
+   "spk": "n"
+  },
+  {
+   "w": "esfriar\"...",
+   "start": 3.76,
+   "end": 4.88,
+   "spk": "n"
+  },
+  {
+   "w": "vai",
+   "start": 4.92,
+   "end": 5.04,
+   "spk": "n"
+  },
+  {
+   "w": "esfriar.",
+   "start": 5.12,
+   "end": 5.68,
+   "spk": "n"
+  },
+  {
+   "w": "Leva",
+   "start": 6.188,
+   "end": 6.3,
+   "spk": "c"
+  },
+  {
+   "w": "casaco",
+   "start": 6.38,
+   "end": 6.94,
+   "spk": "c"
+  },
+  {
+   "w": "que",
+   "start": 7.02,
+   "end": 7.1,
+   "spk": "c"
+  },
+  {
+   "w": "vai",
+   "start": 7.14,
+   "end": 7.26,
+   "spk": "c"
+  },
+  {
+   "w": "esfriar!",
+   "start": 7.34,
+   "end": 8.06,
+   "spk": "c"
+  },
+  {
+   "w": "Mãe,",
+   "start": 8.74,
+   "end": 9.14,
+   "spk": "n"
+  },
+  {
+   "w": "tá",
+   "start": 9.22,
+   "end": 9.3,
+   "spk": "n"
+  },
+  {
+   "w": "fazendo",
+   "start": 9.34,
+   "end": 9.62,
+   "spk": "n"
+  },
+  {
+   "w": "quarenta",
+   "start": 9.7,
+   "end": 10.18,
+   "spk": "n"
+  },
+  {
+   "w": "graus.",
+   "start": 10.26,
+   "end": 10.9,
+   "spk": "n"
+  },
+  {
+   "w": "Eu",
+   "start": 11.193,
+   "end": 11.22,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 11.3,
+   "end": 11.38,
+   "spk": "n"
+  },
+  {
+   "w": "levei.",
+   "start": 11.46,
+   "end": 12.06,
+   "spk": "n"
+  },
+  {
+   "w": "Dois",
+   "start": 12.26,
+   "end": 12.42,
+   "spk": "n"
+  },
+  {
+   "w": "passos",
+   "start": 12.58,
+   "end": 12.82,
+   "spk": "n"
+  },
+  {
+   "w": "depois...",
+   "start": 12.9,
+   "end": 13.78,
+   "spk": "n"
+  },
+  {
+   "w": "nevou.",
+   "start": 13.86,
+   "end": 14.66,
+   "spk": "n"
+  },
+  {
+   "w": "Só",
+   "start": 14.7,
+   "end": 14.82,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 14.9,
+   "end": 14.98,
+   "spk": "n"
+  },
+  {
+   "w": "mim.",
+   "start": 15.02,
+   "end": 15.54,
+   "spk": "n"
+  },
+  {
+   "w": "Voltei",
+   "start": 15.72,
+   "end": 16.02,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 16.18,
+   "end": 16.26,
+   "spk": "n"
+  },
+  {
+   "w": "peguei",
+   "start": 16.34,
+   "end": 16.58,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 16.62,
+   "end": 16.66,
+   "spk": "n"
+  },
+  {
+   "w": "casaco.",
+   "start": 16.78,
+   "end": 17.31,
+   "spk": "n"
+  },
+  {
+   "w": "Tira",
+   "start": 17.81,
+   "end": 17.97,
+   "spk": "c"
+  },
+  {
+   "w": "esse",
+   "start": 18.09,
+   "end": 18.21,
+   "spk": "c"
+  },
+  {
+   "w": "casaco",
+   "start": 18.41,
+   "end": 18.77,
+   "spk": "c"
+  },
+  {
+   "w": "que",
+   "start": 18.85,
+   "end": 18.93,
+   "spk": "c"
+  },
+  {
+   "w": "você",
+   "start": 19.01,
+   "end": 19.17,
+   "spk": "c"
+  },
+  {
+   "w": "vai",
+   "start": 19.223,
+   "end": 19.33,
+   "spk": "c"
+  },
+  {
+   "w": "suar",
+   "start": 19.41,
+   "end": 19.73,
+   "spk": "c"
+  },
+  {
+   "w": "e",
+   "start": 19.77,
+   "end": 19.81,
+   "spk": "c"
+  },
+  {
+   "w": "pegar",
+   "start": 19.89,
+   "end": 20.13,
+   "spk": "c"
+  },
+  {
+   "w": "um",
+   "start": 20.17,
+   "end": 20.21,
+   "spk": "c"
+  },
+  {
+   "w": "resfriado!",
+   "start": 20.33,
+   "end": 20.97,
+   "spk": "c"
+  },
+  {
+   "w": "Cinquenta",
+   "start": 21.7,
+   "end": 22.18,
+   "spk": "n"
+  },
+  {
+   "w": "graus.",
+   "start": 22.26,
+   "end": 22.98,
+   "spk": "n"
+  },
+  {
+   "w": "Só",
+   "start": 23.02,
+   "end": 23.14,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 23.22,
+   "end": 23.3,
+   "spk": "n"
+  },
+  {
+   "w": "mim.",
+   "start": 23.34,
+   "end": 23.86,
+   "spk": "n"
+  },
+  {
+   "w": "Agora",
+   "start": 23.98,
+   "end": 24.34,
+   "spk": "n"
+  },
+  {
+   "w": "ela",
+   "start": 24.42,
+   "end": 24.58,
+   "spk": "n"
+  },
+  {
+   "w": "apresenta",
+   "start": 24.62,
+   "end": 25.087,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 25.113,
+   "end": 25.14,
+   "spk": "n"
+  },
+  {
+   "w": "previsão",
+   "start": 25.22,
+   "end": 25.54,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 25.62,
+   "end": 25.7,
+   "spk": "n"
+  },
+  {
+   "w": "tempo.",
+   "start": 25.82,
+   "end": 26.28,
+   "spk": "n"
+  },
+  {
+   "w": "Previsão",
+   "start": 26.972,
+   "end": 27.31,
+   "spk": "c"
+  },
+  {
+   "w": "pra",
+   "start": 27.35,
+   "end": 27.39,
+   "spk": "c"
+  },
+  {
+   "w": "amanhã:",
+   "start": 27.51,
+   "end": 28.19,
+   "spk": "c"
+  },
+  {
+   "w": "chuva",
+   "start": 28.27,
+   "end": 28.67,
+   "spk": "c"
+  },
+  {
+   "w": "forte...",
+   "start": 28.87,
+   "end": 29.63,
+   "spk": "c"
+  },
+  {
+   "w": "só",
+   "start": 29.67,
+   "end": 29.79,
+   "spk": "c"
+  },
+  {
+   "w": "no",
+   "start": 29.83,
+   "end": 29.87,
+   "spk": "c"
+  },
+  {
+   "w": "meu",
+   "start": 29.95,
+   "end": 30.11,
+   "spk": "c"
+  },
+  {
+   "w": "filho.",
+   "start": 30.19,
+   "end": 30.67,
+   "spk": "c"
+  },
+  {
+   "w": "...Eu",
+   "start": 31.29,
+   "end": 31.31,
+   "spk": "n"
+  },
+  {
+   "w": "explico.",
+   "start": 31.39,
+   "end": 32.19,
+   "spk": "n"
+  },
+  {
+   "w": "Nessa",
+   "start": 32.23,
+   "end": 32.43,
+   "spk": "n"
+  },
+  {
+   "w": "cidade—",
+   "start": 32.51,
+   "end": 33.31,
+   "spk": "n"
+  }
+ ],
+ "inserts": [
+  {
+   "after": 12,
+   "char": [
+    0.1,
+    2.25
+   ],
+   "pre": 0.15,
+   "post": 0.25,
+   "at": 6.08,
+   "dur": 2.15,
+   "silence": [
+    5.78,
+    5.95
+   ]
+  },
+  {
+   "after": 32,
+   "char": [
+    2.3,
+    5.75
+   ],
+   "pre": 0.3,
+   "post": 0.3,
+   "at": 17.71,
+   "dur": 3.45,
+   "silence": [
+    14.6,
+    14.77
+   ]
+  },
+  {
+   "after": 44,
+   "char": [
+    5.95,
+    9.9
+   ],
+   "pre": 0.4,
+   "post": 0.5,
+   "at": 26.78,
+   "dur": 3.95,
+   "silence": [
+    19.41,
+    19.51
+   ]
+  }
+ ]
+}
