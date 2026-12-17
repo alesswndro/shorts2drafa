@@ -1,0 +1,3782 @@
+{
+"duration": 228.625,
+"marks": {
+"ab1": 0.0,
+"ab2": 15.99,
+"d1a": 19.23,
+"fis1": 27.61,
+"d1b": 34.44,
+"mae1": 38.4,
+"toch": 41.79,
+"regra1": 44.6,
+"d2a": 54.31,
+"mae2": 57.96,
+"d2b": 60.46,
+"d2c": 66.17,
+"d3a": 74.25,
+"mae3": 79.12,
+"d3b": 82.28,
+"d3c": 99.97,
+"mae4": 106.89,
+"juro1": 109.68,
+"d4b": 113.92,
+"neide1": 123.91,
+"d5a": 129.18,
+"d5b": 133.69,
+"jorge": 151.22,
+"d5c": 156.72,
+"d6a": 171.52,
+"neide2": 177.21,
+"fome": 179.62,
+"neide3": 184.41,
+"d6b": 188.175,
+"fis2": 194.235,
+"d7a": 197.535,
+"juro2": 207.475,
+"neide4": 212.475,
+"desejo": 215.405,
+"mae5": 221.815,
+"toch2": 224.715,
+"explico": 227.505
+},
+"words": [
+{
+"w": "Eu",
+"start": 0.0,
+"end": 0.236,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "me",
+"start": 0.236,
+"end": 0.472,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "mudei",
+"start": 0.472,
+"end": 0.856,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "pra",
+"start": 0.856,
+"end": 1.092,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "uma",
+"start": 1.092,
+"end": 1.476,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "cidade",
+"start": 1.476,
+"end": 2.008,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "onde",
+"start": 2.008,
+"end": 2.391,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "tudo",
+"start": 2.391,
+"end": 2.775,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "que",
+"start": 2.775,
+"end": 3.012,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "você",
+"start": 3.012,
+"end": 3.395,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "fala...",
+"start": 3.395,
+"end": 3.779,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "vira",
+"start": 3.779,
+"end": 4.163,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "verdade.",
+"start": 4.163,
+"end": 4.694,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "Na",
+"start": 5.059,
+"end": 5.305,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "hora.",
+"start": 5.305,
+"end": 5.705,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "E",
+"start": 5.705,
+"end": 5.952,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "a",
+"start": 5.952,
+"end": 6.198,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "prefeitura",
+"start": 6.198,
+"end": 6.906,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "me",
+"start": 6.906,
+"end": 7.153,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "deu",
+"start": 7.153,
+"end": 7.399,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "sete",
+"start": 7.399,
+"end": 7.8,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "dias.",
+"start": 7.8,
+"end": 8.046,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "Se",
+"start": 8.046,
+"end": 8.292,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "eu",
+"start": 8.292,
+"end": 8.539,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "quebrasse",
+"start": 8.539,
+"end": 9.093,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "sete",
+"start": 9.093,
+"end": 9.493,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "regras...",
+"start": 9.493,
+"end": 9.894,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "eu",
+"start": 10.191,
+"end": 10.397,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "era",
+"start": 10.397,
+"end": 10.732,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "expulso.",
+"start": 10.732,
+"end": 11.196,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "Eu",
+"start": 11.196,
+"end": 11.402,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "cheguei",
+"start": 11.402,
+"end": 11.737,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "na",
+"start": 11.737,
+"end": 11.944,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "sexta",
+"start": 11.944,
+"end": 12.279,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "infração",
+"start": 12.279,
+"end": 12.743,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "no",
+"start": 12.743,
+"end": 12.949,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "dia",
+"start": 12.949,
+"end": 13.155,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "seis.",
+"start": 13.155,
+"end": 13.361,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "E",
+"start": 13.361,
+"end": 13.568,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "o",
+"start": 13.568,
+"end": 13.774,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "dia",
+"start": 13.774,
+"end": 13.98,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "sete...",
+"start": 13.98,
+"end": 14.315,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "foi",
+"start": 14.315,
+"end": 14.521,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "o",
+"start": 14.521,
+"end": 14.728,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "pior.",
+"start": 14.728,
+"end": 14.934,
+"spk": "n",
+"clip": "ab1"
+},
+{
+"w": "Mas",
+"start": 16.148,
+"end": 16.325,
+"spk": "n",
+"clip": "ab2"
+},
+{
+"w": "deixa",
+"start": 16.325,
+"end": 16.614,
+"spk": "n",
+"clip": "ab2"
+},
+{
+"w": "eu",
+"start": 16.614,
+"end": 16.792,
+"spk": "n",
+"clip": "ab2"
+},
+{
+"w": "começar",
+"start": 16.792,
+"end": 17.192,
+"spk": "n",
+"clip": "ab2"
+},
+{
+"w": "do",
+"start": 17.192,
+"end": 17.37,
+"spk": "n",
+"clip": "ab2"
+},
+{
+"w": "começo.",
+"start": 17.37,
+"end": 17.77,
+"spk": "n",
+"clip": "ab2"
+},
+{
+"w": "Dia",
+"start": 19.404,
+"end": 19.616,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "um.",
+"start": 19.616,
+"end": 19.827,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "Eu",
+"start": 19.827,
+"end": 20.039,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "tava",
+"start": 20.039,
+"end": 20.384,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "no",
+"start": 20.384,
+"end": 20.596,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "ônibus",
+"start": 20.596,
+"end": 21.073,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "da",
+"start": 21.073,
+"end": 21.285,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "mudança,",
+"start": 21.285,
+"end": 21.762,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "feliz",
+"start": 21.762,
+"end": 22.106,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "da",
+"start": 22.106,
+"end": 22.318,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "vida.",
+"start": 22.318,
+"end": 22.662,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "Na",
+"start": 22.969,
+"end": 23.141,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "entrada",
+"start": 23.141,
+"end": 23.527,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "da",
+"start": 23.527,
+"end": 23.699,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "cidade,",
+"start": 23.699,
+"end": 24.085,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "um",
+"start": 24.085,
+"end": 24.257,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "fiscal",
+"start": 24.257,
+"end": 24.536,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "da",
+"start": 24.536,
+"end": 24.708,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "prefeitura",
+"start": 24.708,
+"end": 25.201,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "subiu",
+"start": 25.201,
+"end": 25.481,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "no",
+"start": 25.481,
+"end": 25.652,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "ônibus",
+"start": 25.652,
+"end": 26.039,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "e",
+"start": 26.039,
+"end": 26.21,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "me",
+"start": 26.21,
+"end": 26.382,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "entregou",
+"start": 26.382,
+"end": 26.768,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "um",
+"start": 26.768,
+"end": 26.94,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "livro.",
+"start": 26.94,
+"end": 27.219,
+"spk": "n",
+"clip": "d1a"
+},
+{
+"w": "Manual",
+"start": 27.683,
+"end": 27.74,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "de",
+"start": 27.82,
+"end": 27.9,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "regras",
+"start": 27.98,
+"end": 28.46,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "do",
+"start": 28.5,
+"end": 28.54,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "morador.",
+"start": 28.66,
+"end": 29.34,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "Duzentas",
+"start": 29.58,
+"end": 30.22,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "páginas.",
+"start": 30.3,
+"end": 31.1,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "Lê",
+"start": 31.26,
+"end": 31.42,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "tudo.",
+"start": 31.5,
+"end": 32.22,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "Sete",
+"start": 32.3,
+"end": 32.58,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "infrações,",
+"start": 32.62,
+"end": 33.5,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "rua.",
+"start": 33.66,
+"end": 34.18,
+"spk": "f",
+"clip": "fis1"
+},
+{
+"w": "Eu",
+"start": 34.582,
+"end": 34.84,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "não",
+"start": 34.84,
+"end": 35.099,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "li.",
+"start": 35.099,
+"end": 35.357,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "Ninguém",
+"start": 35.357,
+"end": 35.777,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "lê",
+"start": 35.777,
+"end": 36.036,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "manual.",
+"start": 36.036,
+"end": 36.456,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "Aí",
+"start": 36.752,
+"end": 36.945,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "minha",
+"start": 36.945,
+"end": 37.259,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "mãe",
+"start": 37.259,
+"end": 37.452,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "ligou.",
+"start": 37.452,
+"end": 37.765,
+"spk": "n",
+"clip": "d1b"
+},
+{
+"w": "Cadê",
+"start": 38.42,
+"end": 38.53,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "você?",
+"start": 38.57,
+"end": 39.17,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "O",
+"start": 39.41,
+"end": 39.45,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "caminhão",
+"start": 39.49,
+"end": 39.81,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "da",
+"start": 39.89,
+"end": 39.93,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "mudança",
+"start": 39.97,
+"end": 40.37,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "já",
+"start": 40.45,
+"end": 40.61,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "chegou!",
+"start": 40.69,
+"end": 41.37,
+"spk": "m",
+"clip": "mae1"
+},
+{
+"w": "Tô",
+"start": 41.923,
+"end": 42.133,
+"spk": "n",
+"clip": "toch"
+},
+{
+"w": "chegando,",
+"start": 42.133,
+"end": 42.604,
+"spk": "n",
+"clip": "toch"
+},
+{
+"w": "mãe.",
+"start": 42.604,
+"end": 42.814,
+"spk": "n",
+"clip": "toch"
+},
+{
+"w": "Regra",
+"start": 44.781,
+"end": 45.099,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "número",
+"start": 45.099,
+"end": 45.539,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "um:",
+"start": 45.539,
+"end": 45.735,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "quem",
+"start": 45.99,
+"end": 46.267,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "fala",
+"start": 46.267,
+"end": 46.717,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "\"tô",
+"start": 46.717,
+"end": 46.994,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "chegando\"...",
+"start": 46.994,
+"end": 47.617,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "chega.",
+"start": 47.617,
+"end": 48.067,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "Na",
+"start": 48.345,
+"end": 48.572,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "hora.",
+"start": 48.572,
+"end": 48.94,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "Do",
+"start": 49.141,
+"end": 49.337,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "jeito",
+"start": 49.337,
+"end": 49.656,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "que",
+"start": 49.656,
+"end": 49.853,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "tiver.",
+"start": 49.853,
+"end": 50.172,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "E",
+"start": 50.558,
+"end": 50.816,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "isso",
+"start": 50.816,
+"end": 51.235,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "foi",
+"start": 51.235,
+"end": 51.493,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "o",
+"start": 51.493,
+"end": 51.751,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "dia",
+"start": 51.751,
+"end": 52.01,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "mais",
+"start": 52.01,
+"end": 52.268,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "tranquilo.",
+"start": 52.268,
+"end": 52.848,
+"spk": "n",
+"clip": "regra1"
+},
+{
+"w": "Dia",
+"start": 54.471,
+"end": 54.844,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "dois.",
+"start": 54.844,
+"end": 55.217,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "Quarenta",
+"start": 55.422,
+"end": 55.93,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "graus.",
+"start": 55.93,
+"end": 56.157,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "Eu",
+"start": 56.157,
+"end": 56.383,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "ia",
+"start": 56.383,
+"end": 56.609,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "conhecer",
+"start": 56.609,
+"end": 57.117,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "a",
+"start": 57.117,
+"end": 57.344,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "rua.",
+"start": 57.344,
+"end": 57.57,
+"spk": "n",
+"clip": "d2a"
+},
+{
+"w": "Leva",
+"start": 58.1,
+"end": 58.34,
+"spk": "m",
+"clip": "mae2"
+},
+{
+"w": "casaco",
+"start": 58.42,
+"end": 58.9,
+"spk": "m",
+"clip": "mae2"
+},
+{
+"w": "que",
+"start": 58.98,
+"end": 59.06,
+"spk": "m",
+"clip": "mae2"
+},
+{
+"w": "vai",
+"start": 59.14,
+"end": 59.3,
+"spk": "m",
+"clip": "mae2"
+},
+{
+"w": "esfriar!",
+"start": 59.38,
+"end": 60.06,
+"spk": "m",
+"clip": "mae2"
+},
+{
+"w": "Mãe.",
+"start": 60.623,
+"end": 61.041,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "Quarenta",
+"start": 61.295,
+"end": 61.689,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "graus.",
+"start": 61.689,
+"end": 61.864,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "Eu",
+"start": 61.864,
+"end": 62.04,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "não",
+"start": 62.04,
+"end": 62.215,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "levei.",
+"start": 62.215,
+"end": 62.5,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "Dois",
+"start": 62.763,
+"end": 62.93,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "passos",
+"start": 62.93,
+"end": 63.202,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "depois...",
+"start": 63.202,
+"end": 63.474,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "nevou.",
+"start": 63.766,
+"end": 64.176,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "Só",
+"start": 64.176,
+"end": 64.429,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "em",
+"start": 64.429,
+"end": 64.682,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "mim.",
+"start": 64.68,
+"end": 65.07,
+"spk": "n",
+"clip": "d2b"
+},
+{
+"w": "Voltei,",
+"start": 66.27,
+"end": 66.8,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "peguei",
+"start": 66.99,
+"end": 67.24,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "o",
+"start": 67.24,
+"end": 67.32,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "casaco...",
+"start": 67.32,
+"end": 67.58,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "e",
+"start": 67.916,
+"end": 68.134,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "aí",
+"start": 68.134,
+"end": 68.352,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "fez",
+"start": 68.352,
+"end": 68.57,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "cinquenta",
+"start": 68.57,
+"end": 69.06,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "graus.",
+"start": 69.06,
+"end": 69.278,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "Também",
+"start": 69.278,
+"end": 69.632,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "só",
+"start": 69.632,
+"end": 69.849,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "em",
+"start": 69.849,
+"end": 70.067,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "mim.",
+"start": 70.067,
+"end": 70.285,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "Regra",
+"start": 70.285,
+"end": 70.639,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "dois:",
+"start": 70.639,
+"end": 70.857,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "mãe",
+"start": 70.857,
+"end": 71.074,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "sempre",
+"start": 71.074,
+"end": 71.428,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "tem",
+"start": 71.428,
+"end": 71.646,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "razão.",
+"start": 71.646,
+"end": 72.0,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "Mesmo",
+"start": 72.0,
+"end": 72.32,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "quando",
+"start": 72.32,
+"end": 72.54,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "não",
+"start": 72.58,
+"end": 72.77,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "tem.",
+"start": 72.78,
+"end": 72.94,
+"spk": "n",
+"clip": "d2c"
+},
+{
+"w": "Dia",
+"start": 74.26,
+"end": 74.46,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "três.",
+"start": 74.48,
+"end": 74.88,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "Eu",
+"start": 75.223,
+"end": 75.449,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "perdi",
+"start": 75.449,
+"end": 75.817,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "meu",
+"start": 75.817,
+"end": 76.044,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "celular",
+"start": 76.044,
+"end": 76.553,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "na",
+"start": 76.553,
+"end": 76.779,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "mudança.",
+"start": 76.779,
+"end": 77.289,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "Mãe,",
+"start": 77.289,
+"end": 77.515,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "cadê",
+"start": 77.751,
+"end": 78.071,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "meu",
+"start": 78.071,
+"end": 78.268,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "celular?",
+"start": 78.268,
+"end": 78.711,
+"spk": "n",
+"clip": "d3a"
+},
+{
+"w": "Se",
+"start": 79.18,
+"end": 79.26,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "eu",
+"start": 79.34,
+"end": 79.5,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "for",
+"start": 79.58,
+"end": 79.74,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "aí",
+"start": 79.82,
+"end": 79.98,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "e",
+"start": 80.02,
+"end": 80.06,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "achar,",
+"start": 80.14,
+"end": 80.78,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "você",
+"start": 80.913,
+"end": 81.18,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "vai",
+"start": 81.26,
+"end": 81.42,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "ver!",
+"start": 81.54,
+"end": 81.98,
+"spk": "m",
+"clip": "mae3"
+},
+{
+"w": "Ela",
+"start": 82.441,
+"end": 82.812,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "veio.",
+"start": 82.812,
+"end": 83.041,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "Os",
+"start": 83.041,
+"end": 83.269,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "olhos",
+"start": 83.269,
+"end": 83.64,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "dela",
+"start": 83.64,
+"end": 84.011,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "ficaram",
+"start": 84.011,
+"end": 84.525,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "vermelhos.",
+"start": 84.525,
+"end": 85.038,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "Radar",
+"start": 85.347,
+"end": 85.973,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "de",
+"start": 85.973,
+"end": 86.357,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "mãe.",
+"start": 86.357,
+"end": 86.742,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "E",
+"start": 87.026,
+"end": 87.346,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "ela",
+"start": 87.346,
+"end": 87.864,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "achou",
+"start": 87.864,
+"end": 88.383,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "o",
+"start": 88.383,
+"end": 88.703,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "celular.",
+"start": 88.703,
+"end": 89.421,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "Na",
+"start": 89.421,
+"end": 89.74,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "minha",
+"start": 89.74,
+"end": 90.259,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "mão.",
+"start": 90.259,
+"end": 90.578,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "E",
+"start": 90.885,
+"end": 91.104,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "depois",
+"start": 91.104,
+"end": 91.459,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "ela",
+"start": 91.459,
+"end": 91.814,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "achou",
+"start": 91.814,
+"end": 92.17,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "o",
+"start": 92.17,
+"end": 92.388,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "boletim.",
+"start": 92.388,
+"end": 92.88,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "O",
+"start": 93.212,
+"end": 93.496,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "miojo",
+"start": 93.496,
+"end": 93.957,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "de",
+"start": 93.957,
+"end": 94.241,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "três",
+"start": 94.241,
+"end": 94.525,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "semanas.",
+"start": 94.525,
+"end": 95.164,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "E",
+"start": 95.164,
+"end": 95.448,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "o",
+"start": 95.448,
+"end": 95.732,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "controle",
+"start": 95.732,
+"end": 96.37,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "que",
+"start": 96.37,
+"end": 96.654,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "sumiu",
+"start": 96.654,
+"end": 97.116,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "em",
+"start": 97.116,
+"end": 97.4,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "2019.",
+"start": 97.4,
+"end": 98.926,
+"spk": "n",
+"clip": "d3b"
+},
+{
+"w": "Castigo",
+"start": 100.137,
+"end": 100.675,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "de",
+"start": 100.675,
+"end": 100.914,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "um",
+"start": 100.914,
+"end": 101.154,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "ano.",
+"start": 101.154,
+"end": 101.542,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "No",
+"start": 101.542,
+"end": 101.782,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "terceiro",
+"start": 101.782,
+"end": 102.32,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "dia.",
+"start": 102.32,
+"end": 102.559,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "E",
+"start": 102.898,
+"end": 103.091,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "foi",
+"start": 103.091,
+"end": 103.284,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "aí",
+"start": 103.284,
+"end": 103.478,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "que",
+"start": 103.478,
+"end": 103.671,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "eu",
+"start": 103.671,
+"end": 103.864,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "cometi",
+"start": 103.864,
+"end": 104.298,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "o",
+"start": 104.298,
+"end": 104.491,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "pior",
+"start": 104.491,
+"end": 104.684,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "erro",
+"start": 104.684,
+"end": 104.998,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "da",
+"start": 104.998,
+"end": 105.191,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "semana.",
+"start": 105.191,
+"end": 105.62,
+"spk": "n",
+"clip": "d3c"
+},
+{
+"w": "Foi",
+"start": 106.92,
+"end": 107.08,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "você",
+"start": 107.16,
+"end": 107.56,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "que",
+"start": 107.64,
+"end": 107.72,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "comeu",
+"start": 107.8,
+"end": 108.093,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "o",
+"start": 108.147,
+"end": 108.2,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "bolo",
+"start": 108.28,
+"end": 108.44,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "da",
+"start": 108.48,
+"end": 108.52,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "tua",
+"start": 108.6,
+"end": 108.76,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "vó?",
+"start": 108.84,
+"end": 109.28,
+"spk": "m",
+"clip": "mae4"
+},
+{
+"w": "Juro",
+"start": 109.68,
+"end": 110.142,
+"spk": "n",
+"clip": "juro1"
+},
+{
+"w": "por",
+"start": 110.142,
+"end": 110.426,
+"spk": "n",
+"clip": "juro1"
+},
+{
+"w": "Deus",
+"start": 110.426,
+"end": 110.71,
+"spk": "n",
+"clip": "juro1"
+},
+{
+"w": "que",
+"start": 110.71,
+"end": 110.994,
+"spk": "n",
+"clip": "juro1"
+},
+{
+"w": "não,",
+"start": 110.994,
+"end": 111.278,
+"spk": "n",
+"clip": "juro1"
+},
+{
+"w": "mãe.",
+"start": 111.278,
+"end": 111.562,
+"spk": "n",
+"clip": "juro1"
+},
+{
+"w": "Regra",
+"start": 114.065,
+"end": 114.437,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "quatro:",
+"start": 114.437,
+"end": 114.809,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "jurou",
+"start": 115.226,
+"end": 115.635,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "mentindo,",
+"start": 115.635,
+"end": 116.202,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "leva",
+"start": 116.398,
+"end": 116.835,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "raio.",
+"start": 116.835,
+"end": 117.104,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "E",
+"start": 117.104,
+"end": 117.373,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "nessa",
+"start": 117.373,
+"end": 117.81,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "cidade,",
+"start": 117.81,
+"end": 118.415,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "notícia",
+"start": 118.649,
+"end": 119.867,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "corre.",
+"start": 119.867,
+"end": 120.747,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "Porque",
+"start": 121.038,
+"end": 121.369,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "nessa",
+"start": 121.369,
+"end": 121.699,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "cidade",
+"start": 121.699,
+"end": 122.157,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "existe",
+"start": 122.157,
+"end": 122.614,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "a",
+"start": 122.614,
+"end": 122.818,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "Dona",
+"start": 122.818,
+"end": 123.148,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "Neide.",
+"start": 123.148,
+"end": 123.479,
+"spk": "n",
+"clip": "d4b"
+},
+{
+"w": "Gente,",
+"start": 123.96,
+"end": 124.64,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "o",
+"start": 124.76,
+"end": 124.84,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "menino",
+"start": 124.92,
+"end": 125.16,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "novo",
+"start": 125.24,
+"end": 125.48,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "levou",
+"start": 125.56,
+"end": 125.8,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "raio!",
+"start": 125.88,
+"end": 126.52,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "Mentiroso!",
+"start": 126.68,
+"end": 127.8,
+"spk": "m",
+"clip": "neide1"
+},
+{
+"w": "Dia",
+"start": 129.372,
+"end": 129.841,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "cinco.",
+"start": 129.841,
+"end": 130.604,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "O",
+"start": 130.733,
+"end": 130.864,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "despertador",
+"start": 130.864,
+"end": 131.241,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "tocou",
+"start": 131.241,
+"end": 131.455,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "e",
+"start": 131.455,
+"end": 131.586,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "eu",
+"start": 131.586,
+"end": 131.717,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "quase",
+"start": 131.717,
+"end": 131.931,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "falei:",
+"start": 131.931,
+"end": 132.144,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "\"só",
+"start": 132.293,
+"end": 132.442,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "mais",
+"start": 132.442,
+"end": 132.591,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "cinco",
+"start": 132.591,
+"end": 132.833,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "minu—\"",
+"start": 132.833,
+"end": 133.075,
+"spk": "n",
+"clip": "d5a"
+},
+{
+"w": "Eu",
+"start": 133.798,
+"end": 134.157,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "parei",
+"start": 134.157,
+"end": 134.741,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "no",
+"start": 134.741,
+"end": 135.1,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "meio.",
+"start": 135.1,
+"end": 135.459,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Aqui,",
+"start": 135.582,
+"end": 136.482,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "quem",
+"start": 136.703,
+"end": 136.951,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "fala",
+"start": 136.951,
+"end": 137.356,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "isso",
+"start": 137.356,
+"end": 137.76,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "congela",
+"start": 137.76,
+"end": 138.319,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "por",
+"start": 138.319,
+"end": 138.568,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "cinco",
+"start": 138.568,
+"end": 138.972,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "anos.",
+"start": 138.972,
+"end": 139.376,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Eu",
+"start": 139.548,
+"end": 139.702,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "tinha",
+"start": 139.702,
+"end": 139.953,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "lido",
+"start": 139.953,
+"end": 140.203,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "isso",
+"start": 140.203,
+"end": 140.453,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "na",
+"start": 140.453,
+"end": 140.607,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "capa",
+"start": 140.607,
+"end": 140.858,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "do",
+"start": 140.858,
+"end": 141.012,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "manual.",
+"start": 141.012,
+"end": 141.262,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Foi",
+"start": 141.504,
+"end": 141.677,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "aí",
+"start": 141.677,
+"end": 141.851,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "que",
+"start": 141.851,
+"end": 142.025,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "eu",
+"start": 142.025,
+"end": 142.199,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "decidi:",
+"start": 142.199,
+"end": 142.59,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "eu",
+"start": 142.907,
+"end": 143.107,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "ia",
+"start": 143.107,
+"end": 143.307,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "ler",
+"start": 143.307,
+"end": 143.507,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "aquele",
+"start": 143.507,
+"end": 143.956,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "manual",
+"start": 143.956,
+"end": 144.281,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "inteiro.",
+"start": 144.281,
+"end": 144.73,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Mas",
+"start": 145.047,
+"end": 145.214,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "o",
+"start": 145.214,
+"end": 145.38,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "manual",
+"start": 145.38,
+"end": 145.651,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "era",
+"start": 145.651,
+"end": 145.922,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "online.",
+"start": 145.922,
+"end": 146.297,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "E",
+"start": 146.576,
+"end": 146.779,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "nessa",
+"start": 146.779,
+"end": 147.109,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "cidade...",
+"start": 147.109,
+"end": 147.565,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "a",
+"start": 147.565,
+"end": 147.768,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "internet",
+"start": 147.768,
+"end": 148.225,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "só",
+"start": 148.225,
+"end": 148.428,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "pega",
+"start": 148.428,
+"end": 148.757,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "num",
+"start": 148.757,
+"end": 148.96,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "lugar.",
+"start": 148.96,
+"end": 149.29,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Na",
+"start": 149.57,
+"end": 149.771,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "laje",
+"start": 149.771,
+"end": 150.099,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "do",
+"start": 150.099,
+"end": 150.301,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Seu",
+"start": 150.301,
+"end": 150.503,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Jorge.",
+"start": 150.503,
+"end": 150.831,
+"spk": "n",
+"clip": "d5b"
+},
+{
+"w": "Dez",
+"start": 151.24,
+"end": 151.56,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "conto",
+"start": 151.64,
+"end": 151.96,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "a",
+"start": 152.0,
+"end": 152.04,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "hora.",
+"start": 152.12,
+"end": 152.6,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "Senha:",
+"start": 153.16,
+"end": 153.72,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "SeuJorgeLindo.",
+"start": 154.04,
+"end": 155.24,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "Tudo",
+"start": 155.48,
+"end": 155.64,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "junto.",
+"start": 155.72,
+"end": 156.32,
+"spk": "f",
+"clip": "jorge"
+},
+{
+"w": "Eu",
+"start": 156.862,
+"end": 157.066,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "paguei.",
+"start": 157.066,
+"end": 157.398,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "E",
+"start": 157.621,
+"end": 157.88,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "li",
+"start": 157.88,
+"end": 158.14,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "tudo.",
+"start": 158.14,
+"end": 158.563,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "Duzentas",
+"start": 158.563,
+"end": 159.148,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "páginas.",
+"start": 159.148,
+"end": 159.733,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "E",
+"start": 160.099,
+"end": 160.279,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "na",
+"start": 160.279,
+"end": 160.459,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "última",
+"start": 160.459,
+"end": 160.864,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "página",
+"start": 160.864,
+"end": 161.269,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "tinha",
+"start": 161.269,
+"end": 161.562,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "uma",
+"start": 161.562,
+"end": 161.854,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "regra",
+"start": 161.854,
+"end": 162.147,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "que",
+"start": 162.147,
+"end": 162.327,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "ninguém",
+"start": 162.327,
+"end": 162.62,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "lia...",
+"start": 162.62,
+"end": 162.8,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "\"Quem",
+"start": 163.076,
+"end": 163.338,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "jurar",
+"start": 163.338,
+"end": 163.763,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "por",
+"start": 163.763,
+"end": 164.025,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "Deus...",
+"start": 164.025,
+"end": 164.286,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "falando",
+"start": 164.286,
+"end": 164.875,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "a",
+"start": 164.875,
+"end": 165.137,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "verdade...",
+"start": 165.137,
+"end": 165.725,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "ganha",
+"start": 166.079,
+"end": 166.413,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "um",
+"start": 166.413,
+"end": 166.619,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "desejo.\"",
+"start": 166.619,
+"end": 167.081,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "Eu",
+"start": 167.422,
+"end": 167.656,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "guardei",
+"start": 167.656,
+"end": 168.036,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "isso.",
+"start": 168.036,
+"end": 168.417,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "Ia",
+"start": 168.642,
+"end": 168.851,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "precisar",
+"start": 168.851,
+"end": 169.321,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "no",
+"start": 169.321,
+"end": 169.53,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "dia",
+"start": 169.53,
+"end": 169.739,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "sete.",
+"start": 169.739,
+"end": 170.079,
+"spk": "n",
+"clip": "d5c"
+},
+{
+"w": "Dia",
+"start": 171.654,
+"end": 172.042,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "seis.",
+"start": 172.042,
+"end": 172.43,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "A",
+"start": 172.642,
+"end": 172.804,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "Dona",
+"start": 172.804,
+"end": 173.067,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "Neide",
+"start": 173.067,
+"end": 173.33,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "me",
+"start": 173.33,
+"end": 173.491,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "chamou",
+"start": 173.491,
+"end": 173.754,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "pra",
+"start": 173.754,
+"end": 173.916,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "festa",
+"start": 173.916,
+"end": 174.179,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "dela.",
+"start": 174.179,
+"end": 174.442,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "Pra",
+"start": 174.726,
+"end": 174.918,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "fazer",
+"start": 174.918,
+"end": 175.232,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "as",
+"start": 175.232,
+"end": 175.424,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "pazes.",
+"start": 175.424,
+"end": 175.738,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "Eu",
+"start": 176.087,
+"end": 176.323,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "desconfiei.",
+"start": 176.323,
+"end": 176.854,
+"spk": "n",
+"clip": "d6a"
+},
+{
+"w": "Come,",
+"start": 177.247,
+"end": 177.34,
+"spk": "m",
+"clip": "neide2"
+},
+{
+"w": "meu",
+"start": 177.38,
+"end": 177.62,
+"spk": "m",
+"clip": "neide2"
+},
+{
+"w": "filho!",
+"start": 177.78,
+"end": 178.18,
+"spk": "m",
+"clip": "neide2"
+},
+{
+"w": "Pega",
+"start": 178.26,
+"end": 178.42,
+"spk": "m",
+"clip": "neide2"
+},
+{
+"w": "um",
+"start": 178.46,
+"end": 178.5,
+"spk": "m",
+"clip": "neide2"
+},
+{
+"w": "pratinho!",
+"start": 178.54,
+"end": 179.26,
+"spk": "m",
+"clip": "neide2"
+},
+{
+"w": "Não,",
+"start": 179.751,
+"end": 179.979,
+"spk": "n",
+"clip": "fome"
+},
+{
+"w": "obrigado.",
+"start": 179.979,
+"end": 180.637,
+"spk": "n",
+"clip": "fome"
+},
+{
+"w": "Não",
+"start": 180.637,
+"end": 180.865,
+"spk": "n",
+"clip": "fome"
+},
+{
+"w": "tô",
+"start": 180.865,
+"end": 181.094,
+"spk": "n",
+"clip": "fome"
+},
+{
+"w": "com",
+"start": 181.094,
+"end": 181.322,
+"spk": "n",
+"clip": "fome"
+},
+{
+"w": "fome.",
+"start": 181.322,
+"end": 181.694,
+"spk": "n",
+"clip": "fome"
+},
+{
+"w": "Eu",
+"start": 184.436,
+"end": 184.47,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "sabia!",
+"start": 184.51,
+"end": 185.457,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "Fiscal,",
+"start": 185.483,
+"end": 185.95,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "ele",
+"start": 185.99,
+"end": 186.15,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "comeu",
+"start": 186.27,
+"end": 186.43,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "a",
+"start": 186.47,
+"end": 186.63,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "festa",
+"start": 186.67,
+"end": 186.95,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "inteira!",
+"start": 187.15,
+"end": 187.86,
+"spk": "m",
+"clip": "neide3"
+},
+{
+"w": "Ela",
+"start": 188.302,
+"end": 188.765,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "armou",
+"start": 188.765,
+"end": 189.228,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "pra",
+"start": 189.228,
+"end": 189.512,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "mim.",
+"start": 189.512,
+"end": 189.797,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "Seis",
+"start": 189.797,
+"end": 190.082,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "infrações.",
+"start": 190.082,
+"end": 190.723,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "Mais",
+"start": 190.962,
+"end": 191.172,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "uma...",
+"start": 191.172,
+"end": 191.514,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "e",
+"start": 191.514,
+"end": 191.724,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "eu",
+"start": 191.724,
+"end": 191.934,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "tava",
+"start": 191.934,
+"end": 192.275,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "fora.",
+"start": 192.275,
+"end": 192.616,
+"spk": "n",
+"clip": "d6b"
+},
+{
+"w": "O",
+"start": 194.255,
+"end": 194.335,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "réu",
+"start": 194.455,
+"end": 194.655,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "tem",
+"start": 194.735,
+"end": 194.895,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "alguma",
+"start": 194.975,
+"end": 195.215,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "coisa",
+"start": 195.295,
+"end": 195.535,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "a",
+"start": 195.575,
+"end": 195.615,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "dizer",
+"start": 195.655,
+"end": 196.015,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "antes",
+"start": 196.095,
+"end": 196.335,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "da",
+"start": 196.375,
+"end": 196.415,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "expulsão?",
+"start": 196.495,
+"end": 197.165,
+"spk": "f",
+"clip": "fis2"
+},
+{
+"w": "Cada",
+"start": 197.663,
+"end": 197.952,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "palavra",
+"start": 197.952,
+"end": 198.352,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "ali",
+"start": 198.352,
+"end": 198.64,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "podia",
+"start": 198.64,
+"end": 198.929,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "ser",
+"start": 198.929,
+"end": 199.107,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "uma",
+"start": 199.107,
+"end": 199.395,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "infração.",
+"start": 199.395,
+"end": 199.795,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "Eu",
+"start": 200.089,
+"end": 200.276,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "não",
+"start": 200.276,
+"end": 200.462,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "podia",
+"start": 200.462,
+"end": 200.765,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "mentir.",
+"start": 200.765,
+"end": 201.068,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "Eu",
+"start": 201.222,
+"end": 201.406,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "não",
+"start": 201.406,
+"end": 201.59,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "podia",
+"start": 201.59,
+"end": 201.889,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "prometer.",
+"start": 201.889,
+"end": 202.303,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "Eu",
+"start": 202.474,
+"end": 202.634,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "não",
+"start": 202.634,
+"end": 202.795,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "podia",
+"start": 202.795,
+"end": 203.056,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "nem",
+"start": 203.056,
+"end": 203.217,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "falar",
+"start": 203.217,
+"end": 203.478,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "que",
+"start": 203.478,
+"end": 203.638,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "tava",
+"start": 203.638,
+"end": 203.899,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "com",
+"start": 203.899,
+"end": 204.06,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "fome.",
+"start": 204.06,
+"end": 204.321,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "Aí",
+"start": 204.581,
+"end": 204.772,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "eu",
+"start": 204.772,
+"end": 204.964,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "lembrei",
+"start": 204.964,
+"end": 205.275,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "da",
+"start": 205.275,
+"end": 205.466,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "última",
+"start": 205.466,
+"end": 205.896,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "página",
+"start": 205.896,
+"end": 206.327,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "do",
+"start": 206.327,
+"end": 206.518,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "manual.",
+"start": 206.518,
+"end": 206.829,
+"spk": "n",
+"clip": "d7a"
+},
+{
+"w": "Eu",
+"start": 207.601,
+"end": 207.903,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "juro",
+"start": 207.903,
+"end": 208.394,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "por",
+"start": 208.394,
+"end": 208.696,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "Deus...",
+"start": 208.696,
+"end": 208.998,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "que",
+"start": 209.252,
+"end": 209.414,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "a",
+"start": 209.414,
+"end": 209.576,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "Dona",
+"start": 209.576,
+"end": 209.839,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "Neide",
+"start": 209.839,
+"end": 210.102,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "armou",
+"start": 210.102,
+"end": 210.365,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "pra",
+"start": 210.365,
+"end": 210.526,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "mim.",
+"start": 210.526,
+"end": 210.688,
+"spk": "n",
+"clip": "juro2"
+},
+{
+"w": "Eu",
+"start": 212.495,
+"end": 212.525,
+"spk": "m",
+"clip": "neide4"
+},
+{
+"w": "juro",
+"start": 212.605,
+"end": 212.925,
+"spk": "m",
+"clip": "neide4"
+},
+{
+"w": "por",
+"start": 213.045,
+"end": 213.165,
+"spk": "m",
+"clip": "neide4"
+},
+{
+"w": "Deus",
+"start": 213.245,
+"end": 213.485,
+"spk": "m",
+"clip": "neide4"
+},
+{
+"w": "que",
+"start": 213.525,
+"end": 213.565,
+"spk": "m",
+"clip": "neide4"
+},
+{
+"w": "n—",
+"start": 213.645,
+"end": 213.858,
+"spk": "m",
+"clip": "neide4"
+},
+{
+"w": "Verdade",
+"start": 215.596,
+"end": 216.163,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "não",
+"start": 216.163,
+"end": 216.414,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "dá",
+"start": 216.414,
+"end": 216.666,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "raio.",
+"start": 216.666,
+"end": 216.917,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "Dá",
+"start": 216.917,
+"end": 217.169,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "desejo.",
+"start": 217.169,
+"end": 217.735,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "E",
+"start": 218.054,
+"end": 218.28,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "eu",
+"start": 218.28,
+"end": 218.507,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "pedi:",
+"start": 218.507,
+"end": 218.875,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "zerar",
+"start": 218.875,
+"end": 219.243,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "minhas",
+"start": 219.243,
+"end": 219.612,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "infrações.",
+"start": 219.612,
+"end": 220.121,
+"spk": "n",
+"clip": "desejo"
+},
+{
+"w": "Cadê",
+"start": 221.832,
+"end": 221.935,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "você,",
+"start": 221.975,
+"end": 222.375,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "menino?",
+"start": 222.415,
+"end": 223.082,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "A",
+"start": 223.108,
+"end": 223.135,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "janta",
+"start": 223.215,
+"end": 223.455,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "tá",
+"start": 223.495,
+"end": 223.535,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "esfriando!",
+"start": 223.615,
+"end": 224.455,
+"spk": "m",
+"clip": "mae5"
+},
+{
+"w": "Tô",
+"start": 224.816,
+"end": 225.1,
+"spk": "n",
+"clip": "toch2"
+},
+{
+"w": "chegando,",
+"start": 225.1,
+"end": 225.738,
+"spk": "n",
+"clip": "toch2"
+},
+{
+"w": "mã—",
+"start": 226.079,
+"end": 226.294,
+"spk": "n",
+"clip": "toch2"
+},
+{
+"w": "...Eu",
+"start": 227.585,
+"end": 227.691,
+"spk": "n",
+"clip": "explico"
+},
+{
+"w": "explico.",
+"start": 227.691,
+"end": 228.33,
+"spk": "n",
+"clip": "explico"
+}
+]
+}

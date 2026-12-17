@@ -15,6 +15,7 @@ import {CoverTC} from './tochegando/Cover';
 import {ToChegando, TC_DURATION} from './tochegando/TC';
 import React from 'react';
 import {Composition} from 'remotion';
+import {L7, L7_DURATION, L7Preview} from './longo7/L7';
 import {CastTest} from './CastTest';
 import {BikeTest} from './BikeTest';
 import {JetaoTest} from './JetaoTest';
@@ -86,6 +87,8 @@ export const Root: React.FC = () => (
     <Composition id="JURO" component={Juro} durationInFrames={JR_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="FOME-capa-9x16" component={CoverFOME} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
     <Composition id="FOME-capa-3x4" component={CoverFOME} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="L7" component={L7} durationInFrames={L7_DURATION} fps={30} width={1920} height={1080} />
+    <Composition id="L7P" component={L7Preview} defaultProps={{step: 60, off: 30}} durationInFrames={L7_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="FOME" component={Fome} durationInFrames={FOME_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CASACO" component={Casaco_} durationInFrames={CAS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="ACHAR" component={Achar} durationInFrames={ACH_DURATION} fps={30} width={1080} height={1920} />

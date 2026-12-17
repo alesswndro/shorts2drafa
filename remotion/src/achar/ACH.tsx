@@ -57,12 +57,12 @@ export const C: Record<string, CharDef> = {
 // ---------- props (referencial do boneco: item na mão direita erguida) ----------
 export const NA_MAO: V3 = [-0.45, 2.3, 1.15];
 export const Boletim: React.FC = () => <group position={NA_MAO}><Placa p={[0, 0, 0]} w={0.62} h={0.8} text={'BOLETIM\nMAT: 2,0\nPORT: 3,5'} bg="#FFFFFF" fg="#E5484D" frame="#2B2733" /></group>;
-const Miojo: React.FC = () => <group position={[-0.45, 2.15, 1.15]} rotation={[0.9, 0, 0]}>
+export const Miojo: React.FC = () => <group position={[-0.45, 2.15, 1.15]} rotation={[0.9, 0, 0]}>
   <mesh><cylinderGeometry args={[0.42, 0.34, 0.06, 24]} /><meshStandardMaterial color="#FFFFFF" roughness={0.4} /></mesh>
   <mesh position={[0, 0.07, 0]} scale={[1, 0.35, 1]}><sphereGeometry args={[0.28, 16, 10]} /><meshStandardMaterial color="#E8C35A" roughness={0.8} /></mesh>
   {[[0.12, 0.14, 0.05], [-0.1, 0.13, -0.08], [0.02, 0.16, 0.12], [-0.16, 0.12, 0.1]].map((q, i) => <mesh key={i} position={q as V3}><sphereGeometry args={[0.07, 10, 8]} /><meshStandardMaterial color="#5FA35A" roughness={1} /></mesh>)}
 </group>;
-const Controle: React.FC = () => <group position={NA_MAO}>
+export const Controle: React.FC = () => <group position={NA_MAO}>
   <B p={[0, 0, 0]} s={[0.2, 0.6, 0.08]} c="#1E1E24" round={0.04} />
   {[0.18, 0.06, -0.06, -0.18].map((y) => <B key={y} p={[0, y, 0.045]} s={[0.12, 0.05, 0.02]} c={y > 0.1 ? '#E5484D' : '#8A8F98'} round={0.01} shadow={false} />)}
   <Teia p={[0.05, 0.1, 0.06]} s={0.3} />
@@ -87,7 +87,7 @@ export const QuartoX: React.FC<{abre?: boolean}> = ({abre}) => <group>
     {abre && [-0.6, -0.2, 0.2, 0.6].map((z, i) => <B key={z} p={[0.2, 2.6, z]} s={[0.5, 1.2, 0.3]} c={['#E5484D', '#2B9FE6', '#FFD23F', '#3DBF6B'][i]} round={0.05} />)}
   </group>
 </group>;
-const Geladeira: React.FC<{abre?: boolean}> = ({abre}) => <group position={[6.0, 0, -2.0]} rotation={[0, -Math.PI / 2, 0]}>
+export const Geladeira: React.FC<{abre?: boolean}> = ({abre}) => <group position={[6.0, 0, -2.0]} rotation={[0, -Math.PI / 2, 0]}>
   <B p={[0, 1.9, 0]} s={[1.5, 3.8, 1.3]} c="#F4F4F4" round={0.1} />
   {abre ? <group position={[0.75, 1.9, 0.65]} rotation={[0, 1.6, 0]}><B p={[-0.75, 0, 0.05]} s={[1.5, 3.7, 0.1]} c="#E8E8EE" round={0.05} /></group>
     : <B p={[0, 1.9, 0.68]} s={[1.45, 3.7, 0.06]} c="#ECECF2" round={0.04} />}
@@ -116,7 +116,7 @@ const Etiqueta: React.FC<{at: number; until: number}> = ({at, until}) => {
     <div style={{fontSize: 190, color: '#E5484D', lineHeight: 1}}>R$ 9,90</div>
   </div>;
 };
-const Vinheta: React.FC<{c: string; a: number}> = ({c, a}) => <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, rgba(0,0,0,0) 25%, ${c}${Math.round(a * 255).toString(16).padStart(2, '0')} 80%)`}} />;
+export const Vinheta: React.FC<{c: string; a: number}> = ({c, a}) => <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, rgba(0,0,0,0) 25%, ${c}${Math.round(a * 255).toString(16).padStart(2, '0')} 80%)`}} />;
 
 // ---------- composição ----------
 export const Achar: React.FC = () => {

@@ -96,7 +96,7 @@ export const Prato: React.FC<{sujo?: boolean}> = ({sujo}) => <group position={[-
   <mesh castShadow><cylinderGeometry args={[0.34, 0.28, 0.05, 28]} /><meshStandardMaterial color="#FFFFFF" roughness={0.3} /></mesh>
   {sujo && <B p={[0.05, 0.035, 0.02]} s={[0.3, 0.02, 0.14]} c="#5A2E14" round={0.01} shadow={false} />}
 </group>;
-const Nuvem: React.FC<{k: number; p: V3}> = ({k, p}) => k <= 0 ? null : (
+export const NuvemPreta: React.FC<{k: number; p: V3}> = ({k, p}) => k <= 0 ? null : (
   <group position={p} scale={k}>
     {[[0, 0, 0, 0.9], [0.9, -0.1, 0.1, 0.7], [-0.9, -0.05, -0.1, 0.75], [0.4, 0.35, -0.1, 0.65], [-0.4, 0.3, 0.15, 0.6]].map(([x, y, z, r], i) =>
       <mesh key={i} position={[x, y, z]}><sphereGeometry args={[r, 20, 14]} /><meshStandardMaterial color="#4A4E5A" roughness={1} /></mesh>)}
@@ -224,7 +224,7 @@ export const Juro: React.FC = () => {
         </P>
         <Raio at={R_EU} p={[-3.4, 2.4, 1.4]} f={f} top={5.5} />
         <Fumaca from={R_EU + 3} p={[-3.4, 2.4, 1.4]} f={f} />
-        <Nuvem k={sc === 'juro' || (sc === 'raio' && f < R_EU + 10) ? cloudK : 0} p={[-3.4, 4.1, 1.4]} />
+        <NuvemPreta k={sc === 'juro' || (sc === 'raio' && f < R_EU + 10) ? cloudK : 0} p={[-3.4, 4.1, 1.4]} />
         <P base={base} ch={C.mae} p={[-0.6, 0, 0.4]} r={-1.23} expr={hit ? 'choque' : 'desconfiado'} talk={talking('c')} blink={!hit && blinkAt(f, 2)}
           pose={hit ? {armL: [0, 0, 0.5], armR: [0, 0, -0.5]} : {armR: [-1.0, 0, 0.2], armL: [-0.3, 0, -0.1]}}>{!hit && <Prato sujo />}</P>
         <P base={base} ch={C.vo} p={[1.2, 0, -0.4]} r={-0.9} expr={hit ? 'choque' : 'normal'} blink={!hit && blinkAt(f, 5)} pose={{armL: [-0.6, 0, 0.2], armR: [-0.6, 0, -0.2]}} />

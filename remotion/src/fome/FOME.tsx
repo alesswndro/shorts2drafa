@@ -63,7 +63,7 @@ export const Boca: React.FC<{skin: string; children?: React.ReactNode; k?: numbe
   <group position={[0, 2.3, 0.45]}>{children}</group>
 </group>;
 const BatataBoca: React.FC = () => <>{[-0.08, 0, 0.08].map((x, i) => <B key={x} p={[x, 0.02 * i, 0.12]} r={[1.35, 0, (i - 1) * 0.3]} s={[0.04, 0.28, 0.04]} c="#F5C84C" round={0.01} />)}</>;
-const Bolo: React.FC<{f: number}> = ({f}) => <group>
+export const Bolo: React.FC<{f: number}> = ({f}) => <group>
   <mesh position={[0, 0.18, 0]} castShadow><cylinderGeometry args={[0.45, 0.45, 0.36, 28]} /><meshStandardMaterial color="#6B3A22" roughness={0.6} /></mesh>
   <mesh position={[0, 0.38, 0]} castShadow><cylinderGeometry args={[0.46, 0.46, 0.06, 28]} /><meshStandardMaterial color="#FFFFFF" roughness={0.5} /></mesh>
   {Array.from({length: 8}, (_, i) => <mesh key={i} position={[Math.cos(i * 0.785) * 0.36, 0.44, Math.sin(i * 0.785) * 0.36]}><sphereGeometry args={[0.05, 10, 8]} /><meshStandardMaterial color="#E5484D" roughness={0.3} /></mesh>)}
@@ -72,12 +72,12 @@ const Bolo: React.FC<{f: number}> = ({f}) => <group>
 </group>;
 const Faca: React.FC = () => <group position={[-0.45, 2.3, 1.15]}><B p={[0, 0, 0]} s={[0.08, 0.3, 0.08]} c="#2B2733" round={0.02} /><B p={[0, 0.35, 0]} s={[0.12, 0.45, 0.02]} c="#D9DDE3" round={0.01} metal={0.7} /></group>;
 const Cracha: React.FC = () => <group position={[0.25, 1.55, 0.52]}><B p={[0, 0, 0]} s={[0.26, 0.34, 0.02]} c="#FFFFFF" round={0.02} /><B p={[0, 0.08, 0.012]} s={[0.18, 0.08, 0.005]} c="#2E6A8E" round={0.005} shadow={false} /></group>;
-const Picanha: React.FC = () => <group>
+export const Picanha: React.FC = () => <group>
   <B p={[0, 0, 0]} s={[1.3, 0.05, 0.05]} c="#C9CED6" round={0.01} metal={0.7} />
   <B p={[0.15, 0, 0]} s={[0.42, 0.3, 0.32]} c="#8B3A2A" round={0.08} />
   <B p={[0.15, 0.17, 0]} s={[0.42, 0.06, 0.32]} c="#F3E2C0" round={0.03} />
 </group>;
-const Gorro: React.FC = () => <group position={[0.05, 2.95, 0]} rotation={[0, 0, -0.2]} scale={0.72}>
+export const Gorro: React.FC = () => <group position={[0.05, 2.95, 0]} rotation={[0, 0, -0.2]} scale={0.72}>
   <mesh position={[0, 0.06, 0]}><cylinderGeometry args={[0.47, 0.47, 0.14, 24]} /><meshStandardMaterial color="#FFFFFF" roughness={0.9} /></mesh>
   <mesh position={[0, 0.42, 0]} castShadow><coneGeometry args={[0.4, 0.7, 24]} /><meshStandardMaterial color="#D62828" roughness={0.6} /></mesh>
   <mesh position={[0, 0.8, 0]}><sphereGeometry args={[0.1, 12, 10]} /><meshStandardMaterial color="#FFFFFF" roughness={0.9} /></mesh>
@@ -94,15 +94,15 @@ export const Tigela: React.FC<{c: string}> = ({c}) => <group>
   <mesh position={[0, 0.1, 0]}><cylinderGeometry args={[0.34, 0.24, 0.2, 22]} /><meshStandardMaterial color="#FFFFFF" roughness={0.4} /></mesh>
   <mesh position={[0, 0.2, 0]} scale={[1, 0.35, 1]}><sphereGeometry args={[0.3, 18, 10]} /><meshStandardMaterial color={c} roughness={0.95} /></mesh>
 </group>;
-const Rabanada: React.FC = () => <group>
+export const Rabanada: React.FC = () => <group>
   <B p={[0, 0.02, 0]} s={[0.7, 0.04, 0.5]} c="#FFFFFF" round={0.02} />
   {[[-0.15, 0], [0.15, 0.05], [0, -0.1]].map(([x, z], i) => <B key={i} p={[x, 0.09 + i * 0.05, z]} r={[0, i * 0.5, 0]} s={[0.3, 0.07, 0.22]} c="#D99A3A" round={0.04} />)}
 </group>;
-const Garfo: React.FC = () => <group position={[-0.45, 2.3, 1.15]}><B p={[0, 0, 0]} s={[0.05, 0.4, 0.03]} c="#C9CED6" round={0.01} metal={0.7} /><B p={[0, 0.25, 0]} s={[0.14, 0.12, 0.03]} c="#C9CED6" round={0.01} metal={0.7} /></group>;
+export const Garfo: React.FC = () => <group position={[-0.45, 2.3, 1.15]}><B p={[0, 0, 0]} s={[0.05, 0.4, 0.03]} c="#C9CED6" round={0.01} metal={0.7} /><B p={[0, 0.25, 0]} s={[0.14, 0.12, 0.03]} c="#C9CED6" round={0.01} metal={0.7} /></group>;
 export const Barriga: React.FC<{k: number}> = ({k}) => <mesh position={[0, 1.5, 0.35 + 0.18 * (k - 1)]} scale={[k * 1.05, k * 0.9, k * 0.75]}><sphereGeometry args={[0.6, 26, 20]} /><meshStandardMaterial color={MOLETOM} roughness={0.8} /></mesh>;
 
 /** ambiente interno genérico */
-const Sala: React.FC<{wall: string; floor: string; back?: number}> = ({wall, floor, back = -5.5}) => <group>
+export const Sala: React.FC<{wall: string; floor: string; back?: number}> = ({wall, floor, back = -5.5}) => <group>
   <B p={[0, -0.05, 0]} s={[16, 0.1, 18]} c={floor} round={0.02} rough={0.85} />
   <B p={[0, 3.5, back]} s={[16, 7, 0.2]} c={wall} round={0.02} rough={0.9} />
   {[-7, 7].map((x) => <B key={x} p={[x, 3.5, 0]} s={[0.2, 7, 18]} c={wall} round={0.02} rough={0.9} />)}
@@ -143,7 +143,7 @@ const Arvore: React.FC<{f: number}> = ({f}) => <group position={[-4.6, 0, -4.4]}
   {Array.from({length: 10}, (_, i) => <mesh key={i} position={[Math.cos(i * 2.2) * (0.9 - (i % 3) * 0.25), 0.9 + (i % 3) * 0.85, Math.sin(i * 2.2) * (0.9 - (i % 3) * 0.25)]}><sphereGeometry args={[0.09, 10, 8]} /><meshStandardMaterial color={['#E5484D', '#FFD23F', '#2EC4E6'][i % 3]} emissive={['#E5484D', '#FFD23F', '#2EC4E6'][i % 3]} emissiveIntensity={0.6 + 0.6 * Math.sin(f / 5 + i)} /></mesh>)}
   <mesh position={[0, 3.55, 0]}><octahedronGeometry args={[0.22]} /><meshStandardMaterial color="#FFD23F" emissive="#FFB000" emissiveIntensity={1.5} /></mesh>
 </group>;
-const Ceia: React.FC<{f: number; cheia: boolean}> = ({f, cheia}) => <group>
+export const Ceia: React.FC<{f: number; cheia: boolean}> = ({f, cheia}) => <group>
   <Sala wall="#F3E3D0" floor="#B98A5E" />
   <Placa p={[0.8, 5.1, -5.35]} w={4.4} h={1.0} text="FELIZ NATAL!" bg="#D62828" fg="#FFFFFF" frame="#2E8B57" />
   <Arvore f={f} />

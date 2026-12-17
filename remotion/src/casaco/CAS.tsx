@@ -51,11 +51,11 @@ export const C: Record<string, CharDef> = {
 };
 
 // ---------- props ----------
-const Casaco: React.FC = () => <group position={[-0.45, 2.0, 1.1]}>
+export const Casaco: React.FC = () => <group position={[-0.45, 2.0, 1.1]}>
   <B p={[0, 0, 0]} s={[0.7, 0.9, 0.25]} c="#7A3B2E" round={0.1} />
   <B p={[0, 0.38, 0.05]} s={[0.5, 0.18, 0.26]} c="#F2E6D0" round={0.06} />
 </group>;
-const Ovo: React.FC = () => <group position={[0, 2.86, 0]}>
+export const Ovo: React.FC = () => <group position={[0, 2.86, 0]}>
   <mesh scale={[1, 0.12, 1]}><sphereGeometry args={[0.32, 20, 10]} /><meshStandardMaterial color="#FFFFFF" roughness={0.4} /></mesh>
   <mesh position={[0.03, 0.05, 0.02]} scale={[1, 0.6, 1]}><sphereGeometry args={[0.12, 16, 10]} /><meshStandardMaterial color="#FFB000" roughness={0.3} /></mesh>
 </group>;
@@ -82,7 +82,7 @@ export const NuvemPessoal: React.FC<{p: V3; f: number; from: number; kind: 'neve
     })}
   </group>;
 };
-const Sol: React.FC<{p: V3; k: number; f: number}> = ({p, k, f}) => k <= 0 ? null : <group position={p} scale={k * (1 + Math.sin(f / 4) * 0.04)}>
+export const Sol: React.FC<{p: V3; k: number; f: number}> = ({p, k, f}) => k <= 0 ? null : <group position={p} scale={k * (1 + Math.sin(f / 4) * 0.04)}>
   <mesh><sphereGeometry args={[0.5, 24, 16]} /><meshStandardMaterial color="#FFD23F" emissive="#FFB000" emissiveIntensity={2.2} /></mesh>
   {Array.from({length: 10}, (_, i) => <B key={i} p={[Math.cos(i * 0.628) * 0.8, Math.sin(i * 0.628) * 0.8, 0]} r={[0, 0, i * 0.628]} s={[0.3, 0.08, 0.05]} c="#FFB000" emissive="#FF8A00" ei={1.5} round={0.02} shadow={false} />)}
   <pointLight intensity={14} distance={6} color="#FF9A3D" />
