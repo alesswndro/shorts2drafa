@@ -90,21 +90,29 @@ export const OnibusDentro: React.FC<{f: number}> = ({f}) => {
     <B p={[0, -0.05, 0]} s={[3.6, 0.1, 13]} c="#5A5F6A" round={0.02} />
     <B p={[0.0, 3.5, 0]} s={[3.6, 0.1, 13]} c="#E8E8EE" round={0.02} />
     <B p={[0, 3.3, 0]} s={[0.05, 0.05, 12]} c="#C9CED6" metal={0.6} round={0.01} />
-    {/* paredes com janelas */}
-    {[-1].map((sd) => <group key={sd}>
+    {/* paredes com janelas (dos dois lados) */}
+    {[-1, 1].map((sd) => <group key={sd}>
       <B p={[sd * 1.8, 0.75, 0]} s={[0.1, 1.5, 13]} c="#FFD23F" round={0.02} />
       <B p={[sd * 1.8, 3.2, 0]} s={[0.1, 0.6, 13]} c="#FFD23F" round={0.02} />
       {[-4.5, -2.25, 0, 2.25, 4.5].map((z) => <B key={z} p={[sd * 1.8, 2.2, z + 1.12]} s={[0.12, 1.5, 0.18]} c="#2B2733" round={0.02} />)}
     </group>)}
-    {/* paisagem lá fora (só do lado esquerdo) */}
-    <B p={[-6, 1.5, 0]} s={[0.1, 6, 40]} c="#9FD6FA" emissive="#9FD6FA" ei={0.6} round={0.01} shadow={false} />
-    {Array.from({length: 8}, (_, i) => {
-      const z = ((i * 5.5 - f * 0.35) % 44 + 44) % 44 - 22;
-      return <group key={i}>
-        <B p={[-4.2, 1.4, z]} s={[1.6, 2.8 + (i % 3) * 0.6, 3.6]} c={['#F7B7A3', '#A8D8EA', '#FFE29A', '#B8E0B0', '#D7C0F0'][i % 5]} round={0.05} shadow={false} />
-        <mesh position={[-3.2, 1.6, z + 2.6]}><sphereGeometry args={[0.8, 12, 10]} /><meshStandardMaterial color="#5FA35A" roughness={0.9} /></mesh>
-      </group>;
-    })}
+    {/* fundo do ônibus com vidro traseiro */}
+    <B p={[0, 0.75, -6.45]} s={[3.6, 1.5, 0.1]} c="#FFD23F" round={0.02} />
+    <B p={[0, 3.2, -6.45]} s={[3.6, 0.6, 0.1]} c="#FFD23F" round={0.02} />
+    {[-1.5, 1.5].map((x) => <B key={x} p={[x, 2.2, -6.45]} s={[0.6, 1.5, 0.1]} c="#FFD23F" round={0.02} />)}
+    <B p={[0, 2.2, -6.5]} s={[2.4, 1.5, 0.04]} c="#9FD6FA" emissive="#BFE6FF" ei={0.5} round={0.01} shadow={false} />
+    {/* paisagem lá fora, dos dois lados; reciclagem bem longe, atrás das paredes da frente/fundo */}
+    {[-1, 1].map((sd) => <group key={`p${sd}`}>
+      <B p={[sd * 7, 1.5, 0]} s={[0.1, 7, 90]} c="#9FD6FA" emissive="#9FD6FA" ei={0.6} round={0.01} shadow={false} />
+      <B p={[sd * 5.5, -0.06, 0]} s={[6, 0.05, 90]} c="#7CC06A" round={0.01} shadow={false} />
+      {Array.from({length: 14}, (_, i) => {
+        const z = ((i * 5.5 + (sd > 0 ? 2.7 : 0) - f * 0.35) % 77 + 77) % 77 - 38.5;
+        return <group key={i}>
+          <B p={[sd * 4.4, 1.4, z]} s={[1.6, 2.8 + ((i + (sd > 0 ? 1 : 0)) % 3) * 0.6, 3.6]} c={['#F7B7A3', '#A8D8EA', '#FFE29A', '#B8E0B0', '#D7C0F0'][(i + (sd > 0 ? 2 : 0)) % 5]} round={0.05} shadow={false} />
+          <mesh position={[sd * 3.2, 1.6, z + 2.6]}><sphereGeometry args={[0.8, 12, 10]} /><meshStandardMaterial color="#5FA35A" roughness={0.9} /></mesh>
+        </group>;
+      })}
+    </group>)}
     {rows.filter((z) => z !== 1.5).map((z) => seat(-0.95, z, `l${z}`))}
     {rows.map((z) => seat(0.95, z, `r${z}`))}
     {/* frente: motorista */}
