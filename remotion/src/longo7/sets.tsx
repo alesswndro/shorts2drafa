@@ -167,6 +167,19 @@ export const Tribunal: React.FC<{f: number; confete?: number}> = ({f, confete = 
   <B p={[0, 1.2, -6]} s={[18, 2.4, 0.2]} c="#6B4A2E" round={0.02} />
   <B p={[0, 4.8, -6]} s={[18, 4.8, 0.2]} c="#EFE6D2" round={0.02} rough={0.9} />
   {[-8.5, 8.5].map((x) => <B key={x} p={[x, 3.6, 0]} s={[0.2, 7.2, 20]} c="#EFE6D2" round={0.02} rough={0.9} />)}
+  {/* fundo da sala (atrás da plateia): rodapé de madeira, parede, porta dupla e janelas */}
+  <B p={[0, 1.2, 9.9]} s={[18, 2.4, 0.2]} c="#6B4A2E" round={0.02} />
+  <B p={[0, 4.8, 9.9]} s={[18, 4.8, 0.2]} c="#EFE6D2" round={0.02} rough={0.9} />
+  <B p={[0, 7.25, 0]} s={[18, 0.1, 20]} c="#F6F0E4" round={0.01} shadow={false} />
+  <B p={[0, 1.9, 9.78]} s={[2.6, 3.8, 0.08]} c="#FFFFFF" round={0.03} />
+  {[-0.62, 0.62].map((x) => <B key={x} p={[x, 1.85, 9.72]} s={[1.14, 3.6, 0.06]} c="#7A4E2C" round={0.02} />)}
+  {[-0.15, 0.15].map((x) => <B key={x} p={[x, 1.85, 9.68]} s={[0.08, 0.3, 0.06]} c="#FFD23F" metal={0.5} round={0.02} />)}
+  {[-5.2, 5.2].map((x) => <group key={x}>
+    <B p={[x, 4.4, 9.78]} s={[2.4, 2.6, 0.08]} c="#FFFFFF" round={0.03} />
+    <B p={[x, 4.4, 9.74]} s={[2.1, 2.3, 0.04]} c="#BFE6FF" emissive="#BFE6FF" ei={0.55} round={0.01} shadow={false} />
+    <B p={[x, 4.4, 9.71]} s={[0.08, 2.3, 0.04]} c="#FFFFFF" round={0.01} />
+  </group>)}
+  {[-6, -3.4, 3.4, 6].map((x) => <B key={`c${x}`} p={[x, 3.6, 9.5]} s={[0.7, 7.2, 0.6]} c="#FFFFFF" round={0.06} />)}
   {[-6, -3.4, 3.4, 6].map((x) => <B key={x} p={[x, 3.6, -5.6]} s={[0.7, 7.2, 0.6]} c="#FFFFFF" round={0.06} />)}
   <Placa p={[0, 5.9, -5.85]} w={5.2} h={1.0} text="PREFEITURA" bg="#2E6A8E" fg="#FFFFFF" frame="#FFD23F" />
   <mesh position={[0, 4.55, -5.85]} rotation={[Math.PI / 2, 0, 0]}><cylinderGeometry args={[0.6, 0.6, 0.1, 30]} /><meshStandardMaterial color="#FFD23F" metalness={0.5} roughness={0.3} /></mesh>
