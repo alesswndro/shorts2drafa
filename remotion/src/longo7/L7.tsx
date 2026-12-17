@@ -557,7 +557,7 @@ const Legenda: React.FC<{f: number}> = ({f}) => {
   return null;
 };
 
-export const L7: React.FC = () => {
+export const L7: React.FC<{clean?: boolean}> = ({clean}) => {
   const f = useCurrentFrame();
   const {width, height} = useVideoConfig();
   const base = useR6();
@@ -579,11 +579,12 @@ export const L7: React.FC = () => {
   const radarA = f >= RADAR && f < ts(221) ? 0.32 + Math.sin(f / 3) * 0.1 : 0;
   return (
     <AbsoluteFill style={{background: 'linear-gradient(180deg, #5DB8F5 0%, #9FD6FA 45%, #D6EEFF 70%)', fontFamily: F2}}>
-      <Audio src={staticFile('longo7/mix.wav')} />
+      {!clean && <Audio src={staticFile('longo7/mix.wav')} />}
       {base && SetR && f < END && <ThreeCanvas width={width} height={height} shadows gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.05}}>
         <SetR f={fr} base={base} mode={sh.mode} />
         <Cam f={fr} keys={keys} shake={shake} warm={['sala', 'festa', 'janta', 'cozinha'].includes(sh.set)} />
       </ThreeCanvas>}
+      {clean ? null : <>
       {escuro > 0 && <AbsoluteFill style={{background: `rgba(15,15,35,${escuro})`}} />}
       {radarA > 0 && <Vinheta c="#FF2A2A" a={radarA} />}
       <Rebobina f={f} />
@@ -622,6 +623,7 @@ export const L7: React.FC = () => {
       <Legenda f={f} />
       <Fim f={f} />
       <Grain halftone={0.03} grain={0.05} />
+      </>}
     </AbsoluteFill>
   );
 };
@@ -630,4 +632,29 @@ export const L7: React.FC = () => {
 export const L7Preview: React.FC<{step: number; off: number}> = ({step, off}) => {
   const f = useCurrentFrame();
   return <Freeze frame={Math.min(L7_DURATION - 1, off + f * step)}><L7 /></Freeze>;
+};
+
+/** capa 16:9: DIA 1 (feliz no ônibus) × DIA 7 (torrado) */
+export const CoverL7: React.FC<{l: number; r: number}> = ({l, r}) => {
+  const half = (fr: number, side: 0 | 1) => (
+    <div style={{position: 'absolute', top: 0, left: side * 960, width: 960, height: 1080, overflow: 'hidden'}}>
+      <div style={{position: 'absolute', left: -480, top: 0, width: 1920, height: 1080}}><Freeze frame={fr}><L7 clean /></Freeze></div>
+    </div>
+  );
+  const tag = (t: string, c: string, x: number, rot: number) => (
+    <div style={{position: 'absolute', top: 40, left: x, transform: `rotate(${rot}deg)`, background: c, color: '#fff', fontFamily: F2, fontSize: 92, padding: '4px 34px', borderRadius: 20, border: `8px solid ${P2.ink}`}}>{t}</div>
+  );
+  return (
+    <AbsoluteFill style={{background: '#222'}}>
+      {half(l, 0)}{half(r, 1)}
+      <div style={{position: 'absolute', left: 950, top: 0, width: 20, height: 1080, background: P2.ink}} />
+      {tag('DIA 1', '#2B9FE6', 60, -4)}
+      {tag('DIA 7', '#E5484D', 1600, 4)}
+      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-end', paddingBottom: 40}}>
+        <div style={{fontFamily: F2, fontSize: 250, lineHeight: 0.9, color: P2.yellow, WebkitTextStroke: `26px ${P2.ink}`, paintOrder: 'stroke fill', textShadow: `14px 18px 0 ${P2.magenta}`, transform: 'rotate(-3deg)'}}>7 DIAS</div>
+      </AbsoluteFill>
+      <div style={{position: 'absolute', right: 30, top: 640, transform: 'rotate(-6deg)', border: '12px solid #E5484D', borderRadius: 22, padding: '0 26px', fontSize: 78, fontFamily: F2, color: '#E5484D', background: 'rgba(255,255,255,0.94)', filter: stickerFx(5), whiteSpace: 'nowrap'}}>INFRAÇÕES: 6/7</div>
+      <Grain />
+    </AbsoluteFill>
+  );
 };
