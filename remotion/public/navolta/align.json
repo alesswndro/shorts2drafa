@@ -1,0 +1,316 @@
+{
+ "duration": 22.45,
+ "words": [
+  {
+   "w": "Nessa",
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "start": 0.4,
+   "end": 0.96,
+   "spk": "n"
+  },
+  {
+   "w": "quem",
+   "start": 1.04,
+   "end": 1.12,
+   "spk": "n"
+  },
+  {
+   "w": "fala",
+   "start": 1.28,
+   "end": 1.52,
+   "spk": "n"
+  },
+  {
+   "w": "\"na",
+   "start": 1.68,
+   "end": 1.84,
+   "spk": "n"
+  },
+  {
+   "w": "volta",
+   "start": 1.92,
+   "end": 2.12,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 2.16,
+   "end": 2.2,
+   "spk": "n"
+  },
+  {
+   "w": "gente",
+   "start": 2.24,
+   "end": 2.48,
+   "spk": "n"
+  },
+  {
+   "w": "compra\"...",
+   "start": 2.6,
+   "end": 3.28,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "start": 3.32,
+   "end": 3.76,
+   "spk": "n"
+  },
+  {
+   "w": "volta.",
+   "start": 3.92,
+   "end": 4.44,
+   "spk": "n"
+  },
+  {
+   "w": "O",
+   "start": 4.48,
+   "end": 4.56,
+   "spk": "n"
+  },
+  {
+   "w": "carro",
+   "start": 4.64,
+   "end": 4.88,
+   "spk": "n"
+  },
+  {
+   "w": "fica",
+   "start": 4.96,
+   "end": 5.12,
+   "spk": "n"
+  },
+  {
+   "w": "rodando",
+   "start": 5.28,
+   "end": 5.6,
+   "spk": "n"
+  },
+  {
+   "w": "na",
+   "start": 5.68,
+   "end": 5.76,
+   "spk": "n"
+  },
+  {
+   "w": "rotatória.",
+   "start": 5.84,
+   "end": 6.731,
+   "spk": "n"
+  },
+  {
+   "w": "A",
+   "start": 6.8,
+   "end": 6.88,
+   "spk": "n"
+  },
+  {
+   "w": "família",
+   "start": 6.92,
+   "end": 7.28,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 7.32,
+   "end": 7.36,
+   "spk": "n"
+  },
+  {
+   "w": "Jefferson",
+   "start": 7.44,
+   "end": 8.0,
+   "spk": "n"
+  },
+  {
+   "w": "foi",
+   "start": 8.08,
+   "end": 8.24,
+   "spk": "n"
+  },
+  {
+   "w": "pra",
+   "start": 8.32,
+   "end": 8.4,
+   "spk": "n"
+  },
+  {
+   "w": "praia",
+   "start": 8.48,
+   "end": 8.64,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 8.68,
+   "end": 8.72,
+   "spk": "n"
+  },
+  {
+   "w": "2019.",
+   "start": 8.76,
+   "end": 10.04,
+   "spk": "n"
+  },
+  {
+   "w": "Passa",
+   "start": 10.08,
+   "end": 10.32,
+   "spk": "n"
+  },
+  {
+   "w": "aqui",
+   "start": 10.4,
+   "end": 10.64,
+   "spk": "n"
+  },
+  {
+   "w": "toda",
+   "start": 10.68,
+   "end": 10.96,
+   "spk": "n"
+  },
+  {
+   "w": "tarde.",
+   "start": 11.08,
+   "end": 11.691,
+   "spk": "n"
+  },
+  {
+   "w": "Por",
+   "start": 11.76,
+   "end": 11.84,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 11.92,
+   "end": 12.08,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "start": 12.16,
+   "end": 12.32,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "start": 12.4,
+   "end": 12.72,
+   "spk": "n"
+  },
+  {
+   "w": "peço",
+   "start": 12.8,
+   "end": 13.04,
+   "spk": "n"
+  },
+  {
+   "w": "nada",
+   "start": 13.12,
+   "end": 13.36,
+   "spk": "n"
+  },
+  {
+   "w": "no",
+   "start": 13.4,
+   "end": 13.44,
+   "spk": "n"
+  },
+  {
+   "w": "caminho.",
+   "start": 13.48,
+   "end": 14.2,
+   "spk": "n"
+  },
+  {
+   "w": "Mãe...",
+   "start": 14.307,
+   "end": 14.933,
+   "spk": "n"
+  },
+  {
+   "w": "para",
+   "start": 14.987,
+   "end": 15.04,
+   "spk": "n"
+  },
+  {
+   "w": "no",
+   "start": 15.12,
+   "end": 15.2,
+   "spk": "n"
+  },
+  {
+   "w": "sorvete?",
+   "start": 15.24,
+   "end": 15.98,
+   "spk": "n"
+  },
+  {
+   "w": "Na",
+   "start": 16.39,
+   "end": 16.47,
+   "spk": "c"
+  },
+  {
+   "w": "volta",
+   "start": 16.55,
+   "end": 16.87,
+   "spk": "c"
+  },
+  {
+   "w": "a",
+   "start": 16.897,
+   "end": 16.923,
+   "spk": "c"
+  },
+  {
+   "w": "gente",
+   "start": 16.95,
+   "end": 17.19,
+   "spk": "c"
+  },
+  {
+   "w": "compra.",
+   "start": 17.31,
+   "end": 17.99,
+   "spk": "c"
+  },
+  {
+   "w": "...Eu",
+   "start": 21.277,
+   "end": 21.33,
+   "spk": "n"
+  },
+  {
+   "w": "explico.",
+   "start": 21.41,
+   "end": 22.45,
+   "spk": "n"
+  }
+ ],
+ "inserts": [
+  {
+   "after": 41,
+   "char": [
+    0.1,
+    1.76
+   ],
+   "pre": 0.25,
+   "post": 3.0,
+   "at": 16.33,
+   "dur": 1.66,
+   "silence": [
+    15.93,
+    16.11
+   ]
+  }
+ ]
+}

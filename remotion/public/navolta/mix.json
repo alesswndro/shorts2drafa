@@ -1,0 +1,4 @@
+{"narr": "public/navolta/eu.mp3", "narr_align": "public/navolta/al_eu.json", "char": "public/navolta/mae.mp3", "char_align": "public/navolta/al_mae.json",
+ "char_db": 1.0, "gap": 0.1,
+ "inserts": [{"after": 41, "char": [0.1, 1.76], "pre": 0.25, "post": 3.0}],
+ "out_wav": "public/navolta/voz.wav", "out_json": "public/navolta/align.json"}

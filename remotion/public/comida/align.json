@@ -1,0 +1,329 @@
+{
+ "duration": 20.7,
+ "words": [
+  {
+   "w": "Nessa",
+   "start": 0.08,
+   "end": 0.4,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "start": 0.68,
+   "end": 1.0,
+   "spk": "n"
+  },
+  {
+   "w": "quem",
+   "start": 1.04,
+   "end": 1.2,
+   "spk": "n"
+  },
+  {
+   "w": "fala",
+   "start": 1.28,
+   "end": 1.52,
+   "spk": "n"
+  },
+  {
+   "w": "\"tem",
+   "start": 1.76,
+   "end": 1.92,
+   "spk": "n"
+  },
+  {
+   "w": "comida",
+   "start": 2.0,
+   "end": 2.24,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 2.32,
+   "end": 2.4,
+   "spk": "n"
+  },
+  {
+   "w": "casa\"...",
+   "start": 2.533,
+   "end": 3.04,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 3.08,
+   "end": 3.12,
+   "spk": "n"
+  },
+  {
+   "w": "comida",
+   "start": 3.2,
+   "end": 3.52,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 3.6,
+   "end": 3.68,
+   "spk": "n"
+  },
+  {
+   "w": "casa",
+   "start": 3.76,
+   "end": 3.92,
+   "spk": "n"
+  },
+  {
+   "w": "aparece.",
+   "start": 4.0,
+   "end": 4.8,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 4.853,
+   "end": 4.907,
+   "spk": "n"
+  },
+  {
+   "w": "te",
+   "start": 4.96,
+   "end": 5.04,
+   "spk": "n"
+  },
+  {
+   "w": "segue.",
+   "start": 5.2,
+   "end": 5.6,
+   "spk": "n"
+  },
+  {
+   "w": "O",
+   "start": 6.067,
+   "end": 6.08,
+   "spk": "n"
+  },
+  {
+   "w": "Jefferson",
+   "start": 6.16,
+   "end": 6.64,
+   "spk": "n"
+  },
+  {
+   "w": "pediu",
+   "start": 6.72,
+   "end": 6.88,
+   "spk": "n"
+  },
+  {
+   "w": "um",
+   "start": 6.92,
+   "end": 6.96,
+   "spk": "n"
+  },
+  {
+   "w": "lanche",
+   "start": 7.04,
+   "end": 7.28,
+   "spk": "n"
+  },
+  {
+   "w": "no",
+   "start": 7.36,
+   "end": 7.44,
+   "spk": "n"
+  },
+  {
+   "w": "shopping.",
+   "start": 7.52,
+   "end": 8.24,
+   "spk": "n"
+  },
+  {
+   "w": "O",
+   "start": 8.28,
+   "end": 8.32,
+   "spk": "n"
+  },
+  {
+   "w": "feijão",
+   "start": 8.4,
+   "end": 8.8,
+   "spk": "n"
+  },
+  {
+   "w": "foi",
+   "start": 8.84,
+   "end": 8.92,
+   "spk": "n"
+  },
+  {
+   "w": "atrás",
+   "start": 8.96,
+   "end": 9.28,
+   "spk": "n"
+  },
+  {
+   "w": "dele.",
+   "start": 9.36,
+   "end": 9.92,
+   "spk": "n"
+  },
+  {
+   "w": "Tão",
+   "start": 9.973,
+   "end": 10.08,
+   "spk": "n"
+  },
+  {
+   "w": "juntos",
+   "start": 10.16,
+   "end": 10.48,
+   "spk": "n"
+  },
+  {
+   "w": "até",
+   "start": 10.64,
+   "end": 10.88,
+   "spk": "n"
+  },
+  {
+   "w": "hoje.",
+   "start": 10.96,
+   "end": 11.6,
+   "spk": "n"
+  },
+  {
+   "w": "Por",
+   "start": 11.737,
+   "end": 11.76,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 11.84,
+   "end": 12.0,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "start": 12.12,
+   "end": 12.24,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "start": 12.28,
+   "end": 12.56,
+   "spk": "n"
+  },
+  {
+   "w": "falo",
+   "start": 12.64,
+   "end": 12.8,
+   "spk": "n"
+  },
+  {
+   "w": "isso.",
+   "start": 12.88,
+   "end": 13.44,
+   "spk": "n"
+  },
+  {
+   "w": "Aí",
+   "start": 13.577,
+   "end": 13.68,
+   "spk": "n"
+  },
+  {
+   "w": "meu",
+   "start": 13.76,
+   "end": 13.893,
+   "spk": "n"
+  },
+  {
+   "w": "irmão",
+   "start": 13.947,
+   "end": 14.08,
+   "spk": "n"
+  },
+  {
+   "w": "pediu",
+   "start": 14.16,
+   "end": 14.32,
+   "spk": "n"
+  },
+  {
+   "w": "um",
+   "start": 14.4,
+   "end": 14.48,
+   "spk": "n"
+  },
+  {
+   "w": "lanche...",
+   "start": 14.6,
+   "end": 15.253,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 15.307,
+   "end": 15.36,
+   "spk": "n"
+  },
+  {
+   "w": "eu,",
+   "start": 15.48,
+   "end": 15.68,
+   "spk": "n"
+  },
+  {
+   "w": "sem",
+   "start": 15.76,
+   "end": 15.84,
+   "spk": "n"
+  },
+  {
+   "w": "pensar:",
+   "start": 15.92,
+   "end": 16.64,
+   "spk": "n"
+  },
+  {
+   "w": "Tem",
+   "start": 16.773,
+   "end": 16.8,
+   "spk": "n"
+  },
+  {
+   "w": "comida",
+   "start": 16.88,
+   "end": 17.04,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 17.12,
+   "end": 17.2,
+   "spk": "n"
+  },
+  {
+   "w": "ca—",
+   "start": 17.28,
+   "end": 17.62,
+   "spk": "n"
+  },
+  {
+   "w": "...Eu",
+   "start": 19.807,
+   "end": 19.9,
+   "spk": "n"
+  },
+  {
+   "w": "explico.",
+   "start": 19.98,
+   "end": 20.78,
+   "spk": "n"
+  }
+ ]
+}
