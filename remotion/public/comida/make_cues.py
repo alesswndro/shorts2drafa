@@ -11,5 +11,5 @@ sfx = [[0.0, 'whoosh'], [28 / 30, 'whoosh'], [32 / 30, 'pop'], [2.0, 'poof'], [2
        [cut(32), 'whoosh'], [t(35), 'thump'], [cut(38), 'whoosh'], [t(40), 'pop'], [cut(48), 'scratch'],
        [POOF, 'poof'], [POOF + 0.05, 'boom'], [POOF + 0.33, 'siren'], [POOF + 0.9, 'fail'], [t(52) - 0.07, 'whoosh']]
 music = [[0, fr(W[51]['end']), 'groove'], [POOF + 0.5, D, 'groove']]
-json.dump({"duration": D, "music": music, "sfx": sorted(sfx), "limit_db": -2.4}, open(f'{base}/cues.json', 'w'), indent=1)
+json.dump({"duration": D, "music": music, "sfx": sorted(sfx), "limit_db": -2.4, "music_file": "../musica/tema-canal.mp3"}, open(f'{base}/cues.json', 'w'), indent=1)
 print(D)

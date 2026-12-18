@@ -68,6 +68,16 @@ for t0, t1, mode in cues["music"]:
         m[max(i0, i1 - ramp_n):i1] *= np.linspace(1, 0, i1 - max(i0, i1 - ramp_n))
         music = keep + music * m
 
+# trilha gravada (arquivo) no lugar da sintetizada: "music_file" (relativo ao cues.json), "music_offset" (s)
+if cues.get("music_file"):
+    import os as _os
+    mf = cues["music_file"]; mf = mf if _os.path.isabs(mf) else _os.path.join(_os.path.dirname(cues_path), mf)
+    trk = load(mf)[int(cues.get("music_offset", 0) * SR):]
+    trk = np.tile(trk, N // len(trk) + 1)[:N]
+    fi, fo = int(.25 * SR), int(.6 * SR)
+    trk[:fi] *= np.linspace(0, 1, fi); trk[-fo:] *= np.linspace(1, 0, fo)
+    music = trk
+
 # ---------- SFX ----------
 sfx = np.zeros(N)
 def noise(d): return rng.standard_normal(int(d * SR))
