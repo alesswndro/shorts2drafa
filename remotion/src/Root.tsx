@@ -9,6 +9,10 @@ import {CoverCAS} from './casaco/Cover';
 import {Achar, ACH_DURATION} from './achar/ACH';
 import {Casaco_, CAS_DURATION} from './casaco/CAS';
 import {Fome, FOME_DURATION} from './fome/FOME';
+import {Engole, ENG_DURATION} from './engole/ENG';
+import {VouAli, ALI_DURATION} from './vouali/ALI';
+import {CoverALI} from './vouali/Cover';
+import {CoverENG} from './engole/Cover';
 import {CoverFOME} from './fome/Cover';
 import {CoverLW} from './lajewifi/Cover';
 import {CoverTC} from './tochegando/Cover';
@@ -91,6 +95,12 @@ export const Root: React.FC = () => (
     <Composition id="L7-capa" component={CoverL7} defaultProps={{l: 630, r: 3480}} durationInFrames={L7_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="L7P" component={L7Preview} defaultProps={{step: 60, off: 30}} durationInFrames={L7_DURATION} fps={30} width={1920} height={1080} />
     <Composition id="FOME" component={Fome} durationInFrames={FOME_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="ENG-capa-9x16" component={CoverENG} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="ENG-capa-3x4" component={CoverENG} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="ALI-capa-9x16" component={CoverALI} defaultProps={{h: 1920}} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="ALI-capa-3x4" component={CoverALI} defaultProps={{h: 1440}} durationInFrames={60} fps={30} width={1080} height={1440} />
+    <Composition id="VOUALI" component={VouAli} durationInFrames={ALI_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="ENGOLE" component={Engole} durationInFrames={ENG_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CASACO" component={Casaco_} durationInFrames={CAS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="ACHAR" component={Achar} durationInFrames={ACH_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="AOS18" component={Aos18} durationInFrames={A18_DURATION} fps={30} width={1080} height={1920} />

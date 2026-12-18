@@ -1,0 +1,4 @@
+{"narr": "public/engole/eu.mp3", "narr_align": "public/engole/al_eu.json", "char": "public/engole/mae.mp3", "char_align": "public/engole/al_mae.json",
+ "char_db": 1.0, "gap": 0.1,
+ "inserts": [{"after": 36, "char": [0.2, 1.95], "pre": 0.15, "post": 1.9}],
+ "out_wav": "public/engole/voz.wav", "out_json": "public/engole/align.json"}
