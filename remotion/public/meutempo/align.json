@@ -1,0 +1,365 @@
+{
+ "duration": 23.88,
+ "words": [
+  {
+   "w": "Nessa",
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "start": 0.4,
+   "end": 0.96,
+   "spk": "n"
+  },
+  {
+   "w": "quem",
+   "start": 1.0,
+   "end": 1.2,
+   "spk": "n"
+  },
+  {
+   "w": "fala",
+   "start": 1.24,
+   "end": 1.52,
+   "spk": "n"
+  },
+  {
+   "w": "\"no",
+   "start": 1.76,
+   "end": 1.84,
+   "spk": "n"
+  },
+  {
+   "w": "meu",
+   "start": 1.92,
+   "end": 2.16,
+   "spk": "n"
+  },
+  {
+   "w": "tempo",
+   "start": 2.28,
+   "end": 2.44,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 2.48,
+   "end": 2.56,
+   "spk": "n"
+  },
+  {
+   "w": "era",
+   "start": 2.64,
+   "end": 2.72,
+   "spk": "n"
+  },
+  {
+   "w": "assim\"...",
+   "start": 2.88,
+   "end": 3.52,
+   "spk": "n"
+  },
+  {
+   "w": "volta",
+   "start": 3.64,
+   "end": 3.92,
+   "spk": "n"
+  },
+  {
+   "w": "pro",
+   "start": 4.0,
+   "end": 4.08,
+   "spk": "n"
+  },
+  {
+   "w": "tempo",
+   "start": 4.16,
+   "end": 4.32,
+   "spk": "n"
+  },
+  {
+   "w": "dele.",
+   "start": 4.4,
+   "end": 4.88,
+   "spk": "n"
+  },
+  {
+   "w": "Em",
+   "start": 5.0,
+   "end": 5.12,
+   "spk": "n"
+  },
+  {
+   "w": "preto",
+   "start": 5.2,
+   "end": 5.36,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 5.413,
+   "end": 5.467,
+   "spk": "n"
+  },
+  {
+   "w": "branco.",
+   "start": 5.52,
+   "end": 6.12,
+   "spk": "n"
+  },
+  {
+   "w": "Meu",
+   "start": 6.453,
+   "end": 6.56,
+   "spk": "n"
+  },
+  {
+   "w": "vô",
+   "start": 6.64,
+   "end": 6.8,
+   "spk": "n"
+  },
+  {
+   "w": "reclamou",
+   "start": 6.88,
+   "end": 7.28,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 7.32,
+   "end": 7.36,
+   "spk": "n"
+  },
+  {
+   "w": "celular",
+   "start": 7.44,
+   "end": 7.84,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 7.88,
+   "end": 7.92,
+   "spk": "n"
+  },
+  {
+   "w": "2010.",
+   "start": 7.96,
+   "end": 9.2,
+   "spk": "n"
+  },
+  {
+   "w": "Hoje",
+   "start": 9.28,
+   "end": 9.44,
+   "spk": "n"
+  },
+  {
+   "w": "ele",
+   "start": 9.52,
+   "end": 9.68,
+   "spk": "n"
+  },
+  {
+   "w": "mora",
+   "start": 9.733,
+   "end": 9.84,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 9.92,
+   "end": 10.0,
+   "spk": "n"
+  },
+  {
+   "w": "1974.",
+   "start": 10.04,
+   "end": 11.86,
+   "spk": "n"
+  },
+  {
+   "w": "Manda",
+   "start": 12.08,
+   "end": 12.24,
+   "spk": "n"
+  },
+  {
+   "w": "carta",
+   "start": 12.32,
+   "end": 12.64,
+   "spk": "n"
+  },
+  {
+   "w": "toda",
+   "start": 12.72,
+   "end": 12.88,
+   "spk": "n"
+  },
+  {
+   "w": "semana.",
+   "start": 12.96,
+   "end": 13.39,
+   "spk": "n"
+  },
+  {
+   "w": "Por",
+   "start": 13.7,
+   "end": 13.84,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 13.92,
+   "end": 14.08,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "start": 14.2,
+   "end": 14.32,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "start": 14.4,
+   "end": 14.72,
+   "spk": "n"
+  },
+  {
+   "w": "falo",
+   "start": 14.76,
+   "end": 14.96,
+   "spk": "n"
+  },
+  {
+   "w": "isso.",
+   "start": 15.04,
+   "end": 15.36,
+   "spk": "n"
+  },
+  {
+   "w": "Aí",
+   "start": 15.68,
+   "end": 15.84,
+   "spk": "n"
+  },
+  {
+   "w": "meu",
+   "start": 15.88,
+   "end": 16.0,
+   "spk": "n"
+  },
+  {
+   "w": "irmão",
+   "start": 16.08,
+   "end": 16.24,
+   "spk": "n"
+  },
+  {
+   "w": "me",
+   "start": 16.32,
+   "end": 16.4,
+   "spk": "n"
+  },
+  {
+   "w": "mostrou",
+   "start": 16.44,
+   "end": 16.72,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 16.76,
+   "end": 16.8,
+   "spk": "n"
+  },
+  {
+   "w": "dancinha",
+   "start": 16.88,
+   "end": 17.2,
+   "spk": "n"
+  },
+  {
+   "w": "nova...",
+   "start": 17.28,
+   "end": 17.92,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 17.96,
+   "end": 18.0,
+   "spk": "n"
+  },
+  {
+   "w": "eu,",
+   "start": 18.08,
+   "end": 18.4,
+   "spk": "n"
+  },
+  {
+   "w": "sem",
+   "start": 18.52,
+   "end": 18.64,
+   "spk": "n"
+  },
+  {
+   "w": "pensar:",
+   "start": 18.72,
+   "end": 19.44,
+   "spk": "n"
+  },
+  {
+   "w": "No",
+   "start": 19.5,
+   "end": 19.6,
+   "spk": "n"
+  },
+  {
+   "w": "meu",
+   "start": 19.64,
+   "end": 19.84,
+   "spk": "n"
+  },
+  {
+   "w": "tempo",
+   "start": 19.96,
+   "end": 20.16,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 20.213,
+   "end": 20.32,
+   "spk": "n"
+  },
+  {
+   "w": "era",
+   "start": 20.4,
+   "end": 20.56,
+   "spk": "n"
+  },
+  {
+   "w": "a—",
+   "start": 20.6,
+   "end": 20.77,
+   "spk": "n"
+  },
+  {
+   "w": "...Eu",
+   "start": 22.87,
+   "end": 23.04,
+   "spk": "n"
+  },
+  {
+   "w": "explico.",
+   "start": 23.2,
+   "end": 23.61,
+   "spk": "n"
+  }
+ ]
+}
