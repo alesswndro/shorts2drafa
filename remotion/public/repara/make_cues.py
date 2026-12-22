@@ -13,5 +13,5 @@ sfx = [[0.0, 'whoosh'], [28 / 30, 'whoosh'], [32 / 30, 'pop'], [2.0, 'poof'], [2
        [cut(69), 'whoosh'], [t(72), 'thump'], [cut(75), 'whoosh'], [t(83), 'ding'], [cut(84), 'whoosh'], [t(86), 'beep'], [cut(95), 'scratch'],
        [POOF, 'poof'], [POOF + 0.05, 'boom'], [POOF + 0.2, 'crack'], [POOF + 0.9, 'fail'], [t(102) - 0.07, 'whoosh']]
 music = [[0, fr(W[101]['end']), 'groove'], [POOF + 0.5, D, 'groove']]
-json.dump({"duration": D, "music": [], "music_file": "../musica/repara-trilha.mp3", "music_mute": [[fr(W[101]['end']), POOF + 0.3]], "sfx_db": -18, "sfx": sorted(sfx, key=lambda x: x[0]), "limit_db": -1.5, "target_mean_db": -17}, open(f'{base}/cues.json', 'w'), indent=1)
+json.dump({"duration": D, "music": [], "music_file": "../musica/tema-canal.mp3", "music_mute": [[fr(W[101]['end']), POOF + 0.3]], "sfx_db": -18, "sfx": sorted(sfx, key=lambda x: x[0]), "limit_db": -1.5, "target_mean_db": -17}, open(f'{base}/cues.json', 'w'), indent=1)
 print(D)

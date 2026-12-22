@@ -69,9 +69,11 @@ for t0, t1, mode in cues["music"]:
         music = keep + music * m
 
 # trilha gravada (arquivo) no lugar da sintetizada: "music_file" (relativo ao cues.json), "music_offset" (s)
-if cues.get("music_file"):
-    import os as _os
-    mf = cues["music_file"]; mf = mf if _os.path.isabs(mf) else _os.path.join(_os.path.dirname(cues_path), mf)
+# PADRÃO: sempre o tema do canal (public/musica/tema-canal.mp3). A trilha sintetizada acima NÃO é usada (pedido do dono do canal).
+import os as _os
+_TEMA = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'public', 'musica', 'tema-canal.mp3')
+if cues.get("music_file") or _os.path.exists(_TEMA):
+    mf = cues.get("music_file") or _TEMA; mf = mf if _os.path.isabs(mf) else _os.path.join(_os.path.dirname(cues_path), mf)
     trk = load(mf)[int(cues.get("music_offset", 0) * SR):]
     trk = np.tile(trk, N // len(trk) + 1)[:N]
     fi, fo = int(.25 * SR), int(.6 * SR)
@@ -143,7 +145,7 @@ def grms(x):  # RMS com gate (só trechos ativos)
     a = r[r > thr]
     return float(np.sqrt((a ** 2).mean())) if a.size else 0.0
 vr = grms(voice)
-MUSIC_DB, SFX_DB = cues.get("music_db", -9), cues.get("sfx_db", -8)
+MUSIC_DB, SFX_DB = cues.get("music_db", -9), cues.get("sfx_db", -18)  # sfx baixo por padrão (−8 era alto demais)
 music *= vr * 10 ** (MUSIC_DB / 20) / max(grms(music), 1e-9)
 sfx *= vr * 10 ** (SFX_DB / 20) / max(grms(sfx), 1e-9)
 cap = 0.7 * np.abs(voice).max()
