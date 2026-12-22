@@ -65,7 +65,7 @@ export const C: Record<string, CharDef> = {
   menina: {o: {skin: '#B97A50', top: {kind: 'camiseta', c: '#FFFFFF', logo: 'E', c3: '#2E6A8E'}, bottom: {kind: 'calca', c: '#2E6A8E', shoes: '#F2F2F2'}}, h: {style: 'longo', c: '#2A1810'}},
 };
 type QP = {base: THREE.Group | null; ch: CharDef; p: V3; r?: number; expr?: Expr; face?: Partial<FaceP>; blink?: boolean; pose?: Pose; talk?: boolean; oculos?: boolean; children?: React.ReactNode};
-const Q: React.FC<QP> = ({face, ...r}) => <P {...r} face={{anime: 1, ...face}} />;
+export const Q: React.FC<QP> = ({face, ...r}) => <P {...r} face={{anime: 1, ...face}} />;
 
 // ---------- objetos ----------
 const PALETA = ['#E5484D', '#2B9FE6', '#FFD23F', '#3DBF6B', '#FF8A3D', '#8E6CC9', '#F4F4F4', '#1E1E24'];
@@ -87,7 +87,7 @@ export const Bagunca: React.FC<{f: number; s?: number; n?: number; seed?: number
   </group>
 );
 /** cueca (o troféu do seu Jorge) */
-const Cueca: React.FC<{c?: string}> = ({c = '#FFFFFF'}) => <group>
+export const Cueca: React.FC<{c?: string}> = ({c = '#FFFFFF'}) => <group>
   <B p={[0, 0, 0]} s={[0.78, 0.3, 0.78]} c={c} round={0.08} />
   <B p={[0, 0.16, 0]} s={[0.82, 0.08, 0.82]} c="#2B9FE6" round={0.03} />
 </group>;

@@ -18,6 +18,7 @@ import {CoverNAV} from './navolta/Cover';
 import {MeuTempo, MT_DURATION} from './meutempo/MT';
 import {CoverMT} from './meutempo/Cover';
 import {Repara, REP_DURATION} from './repara/REP';
+import {CoverREP} from './repara/Cover';
 import {CardR6, BannerR6, CardRafa, BannerRafa, ELENCO_R6, ELENCO_RAFA} from './curso/Personagens';
 import {CoverALI} from './vouali/Cover';
 import {CoverENG} from './engole/Cover';
@@ -115,6 +116,8 @@ export const Root: React.FC = () => (
     <Composition id="MT-capa-9x16" component={CoverMT} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="MT-capa-3x4" component={CoverMT} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="REPARA" component={Repara} durationInFrames={REP_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="REP-capa-9x16" component={CoverREP} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="REP-capa-3x4" component={CoverREP} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="CURSO-banner-r6" component={BannerR6} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="CURSO-banner-rafa" component={BannerRafa} durationInFrames={1} fps={30} width={1920} height={1080} />
     {ELENCO_R6.map((_, i) => <Composition key={'r6' + i} id={`CURSO-r6-${i}`} component={CardR6} defaultProps={{i}} durationInFrames={1} fps={30} width={1080} height={1350} />)}
