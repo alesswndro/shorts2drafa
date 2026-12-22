@@ -1,0 +1,629 @@
+{
+ "duration": 35.88,
+ "words": [
+  {
+   "w": "Nessa",
+   "start": 0.08,
+   "end": 0.32,
+   "spk": "n"
+  },
+  {
+   "w": "cidade,",
+   "start": 0.4,
+   "end": 0.92,
+   "spk": "n"
+  },
+  {
+   "w": "quem",
+   "start": 0.96,
+   "end": 1.12,
+   "spk": "n"
+  },
+  {
+   "w": "fala",
+   "start": 1.2,
+   "end": 1.44,
+   "spk": "n"
+  },
+  {
+   "w": "\"repara",
+   "start": 1.6,
+   "end": 2.08,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 2.16,
+   "end": 2.24,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 2.28,
+   "end": 2.32,
+   "spk": "n"
+  },
+  {
+   "w": "bagunça\"...",
+   "start": 2.4,
+   "end": 3.28,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 3.32,
+   "end": 3.36,
+   "spk": "n"
+  },
+  {
+   "w": "casa",
+   "start": 3.44,
+   "end": 3.68,
+   "spk": "n"
+  },
+  {
+   "w": "fica",
+   "start": 3.76,
+   "end": 3.92,
+   "spk": "n"
+  },
+  {
+   "w": "um",
+   "start": 4.04,
+   "end": 4.16,
+   "spk": "n"
+  },
+  {
+   "w": "brinco.",
+   "start": 4.2,
+   "end": 4.88,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 4.907,
+   "end": 4.933,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 4.96,
+   "end": 5.0,
+   "spk": "n"
+  },
+  {
+   "w": "bagunça",
+   "start": 5.04,
+   "end": 5.44,
+   "spk": "n"
+  },
+  {
+   "w": "vai",
+   "start": 5.48,
+   "end": 5.6,
+   "spk": "n"
+  },
+  {
+   "w": "pro",
+   "start": 5.68,
+   "end": 5.76,
+   "spk": "n"
+  },
+  {
+   "w": "vizinho.",
+   "start": 5.84,
+   "end": 6.24,
+   "spk": "n"
+  },
+  {
+   "w": "A",
+   "start": 6.707,
+   "end": 6.72,
+   "spk": "n"
+  },
+  {
+   "w": "Dona",
+   "start": 6.8,
+   "end": 6.96,
+   "spk": "n"
+  },
+  {
+   "w": "Neide",
+   "start": 7.12,
+   "end": 7.44,
+   "spk": "n"
+  },
+  {
+   "w": "falou",
+   "start": 7.52,
+   "end": 7.68,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 7.76,
+   "end": 7.88,
+   "spk": "n"
+  },
+  {
+   "w": "pra",
+   "start": 7.92,
+   "end": 8.0,
+   "spk": "n"
+  },
+  {
+   "w": "visita.",
+   "start": 8.08,
+   "end": 8.96,
+   "spk": "n"
+  },
+  {
+   "w": "A",
+   "start": 9.0,
+   "end": 9.04,
+   "spk": "n"
+  },
+  {
+   "w": "roupa",
+   "start": 9.12,
+   "end": 9.36,
+   "spk": "n"
+  },
+  {
+   "w": "suja",
+   "start": 9.44,
+   "end": 9.76,
+   "spk": "n"
+  },
+  {
+   "w": "dela",
+   "start": 9.867,
+   "end": 10.08,
+   "spk": "n"
+  },
+  {
+   "w": "foi",
+   "start": 10.12,
+   "end": 10.24,
+   "spk": "n"
+  },
+  {
+   "w": "parar",
+   "start": 10.32,
+   "end": 10.44,
+   "spk": "n"
+  },
+  {
+   "w": "na",
+   "start": 10.48,
+   "end": 10.64,
+   "spk": "n"
+  },
+  {
+   "w": "casa",
+   "start": 10.72,
+   "end": 10.88,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 10.96,
+   "end": 11.04,
+   "spk": "n"
+  },
+  {
+   "w": "seu",
+   "start": 11.08,
+   "end": 11.28,
+   "spk": "n"
+  },
+  {
+   "w": "Jorge.",
+   "start": 11.413,
+   "end": 12.0,
+   "spk": "n"
+  },
+  {
+   "w": "Aí",
+   "start": 12.133,
+   "end": 12.24,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 12.28,
+   "end": 12.32,
+   "spk": "n"
+  },
+  {
+   "w": "seu",
+   "start": 12.4,
+   "end": 12.56,
+   "spk": "n"
+  },
+  {
+   "w": "Jorge",
+   "start": 12.64,
+   "end": 12.88,
+   "spk": "n"
+  },
+  {
+   "w": "falou",
+   "start": 12.96,
+   "end": 13.2,
+   "spk": "n"
+  },
+  {
+   "w": "também.",
+   "start": 13.28,
+   "end": 13.867,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 13.893,
+   "end": 13.92,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 14.0,
+   "end": 14.04,
+   "spk": "n"
+  },
+  {
+   "w": "vizinho",
+   "start": 14.08,
+   "end": 14.48,
+   "spk": "n"
+  },
+  {
+   "w": "dele.",
+   "start": 14.56,
+   "end": 15.067,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 15.093,
+   "end": 15.12,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 15.16,
+   "end": 15.2,
+   "spk": "n"
+  },
+  {
+   "w": "vizinho",
+   "start": 15.28,
+   "end": 15.6,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 15.68,
+   "end": 15.76,
+   "spk": "n"
+  },
+  {
+   "w": "vizinho.",
+   "start": 15.92,
+   "end": 16.64,
+   "spk": "n"
+  },
+  {
+   "w": "Hoje",
+   "start": 16.72,
+   "end": 16.88,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 16.92,
+   "end": 16.96,
+   "spk": "n"
+  },
+  {
+   "w": "bagunça",
+   "start": 17.04,
+   "end": 17.44,
+   "spk": "n"
+  },
+  {
+   "w": "da",
+   "start": 17.48,
+   "end": 17.52,
+   "spk": "n"
+  },
+  {
+   "w": "rua",
+   "start": 17.68,
+   "end": 17.8,
+   "spk": "n"
+  },
+  {
+   "w": "inteira",
+   "start": 17.84,
+   "end": 18.4,
+   "spk": "n"
+  },
+  {
+   "w": "roda",
+   "start": 18.48,
+   "end": 18.72,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 18.84,
+   "end": 18.96,
+   "spk": "n"
+  },
+  {
+   "w": "casa",
+   "start": 19.04,
+   "end": 19.2,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 19.28,
+   "end": 19.44,
+   "spk": "n"
+  },
+  {
+   "w": "casa...",
+   "start": 19.573,
+   "end": 20.08,
+   "spk": "n"
+  },
+  {
+   "w": "toda",
+   "start": 20.12,
+   "end": 20.4,
+   "spk": "n"
+  },
+  {
+   "w": "vez",
+   "start": 20.48,
+   "end": 20.64,
+   "spk": "n"
+  },
+  {
+   "w": "que",
+   "start": 20.72,
+   "end": 20.76,
+   "spk": "n"
+  },
+  {
+   "w": "alguém",
+   "start": 20.8,
+   "end": 20.96,
+   "spk": "n"
+  },
+  {
+   "w": "recebe",
+   "start": 21.12,
+   "end": 21.36,
+   "spk": "n"
+  },
+  {
+   "w": "visita.",
+   "start": 21.44,
+   "end": 22.16,
+   "spk": "n"
+  },
+  {
+   "w": "Por",
+   "start": 22.297,
+   "end": 22.32,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 22.4,
+   "end": 22.52,
+   "spk": "n"
+  },
+  {
+   "w": "eu",
+   "start": 22.56,
+   "end": 22.8,
+   "spk": "n"
+  },
+  {
+   "w": "nunca",
+   "start": 22.84,
+   "end": 23.2,
+   "spk": "n"
+  },
+  {
+   "w": "falo",
+   "start": 23.28,
+   "end": 23.44,
+   "spk": "n"
+  },
+  {
+   "w": "isso.",
+   "start": 23.52,
+   "end": 24.0,
+   "spk": "n"
+  },
+  {
+   "w": "Minha",
+   "start": 24.04,
+   "end": 24.16,
+   "spk": "n"
+  },
+  {
+   "w": "casa",
+   "start": 24.24,
+   "end": 24.4,
+   "spk": "n"
+  },
+  {
+   "w": "é",
+   "start": 24.44,
+   "end": 24.48,
+   "spk": "n"
+  },
+  {
+   "w": "bagunçada,",
+   "start": 24.56,
+   "end": 25.28,
+   "spk": "n"
+  },
+  {
+   "w": "mas",
+   "start": 25.36,
+   "end": 25.44,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 25.48,
+   "end": 25.52,
+   "spk": "n"
+  },
+  {
+   "w": "bagunça",
+   "start": 25.64,
+   "end": 26.0,
+   "spk": "n"
+  },
+  {
+   "w": "é",
+   "start": 26.08,
+   "end": 26.16,
+   "spk": "n"
+  },
+  {
+   "w": "minha.",
+   "start": 26.24,
+   "end": 26.5,
+   "spk": "n"
+  },
+  {
+   "w": "Aí",
+   "start": 26.937,
+   "end": 27.0,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 27.04,
+   "end": 27.08,
+   "spk": "n"
+  },
+  {
+   "w": "menina",
+   "start": 27.12,
+   "end": 27.36,
+   "spk": "n"
+  },
+  {
+   "w": "da",
+   "start": 27.44,
+   "end": 27.52,
+   "spk": "n"
+  },
+  {
+   "w": "escola",
+   "start": 27.6,
+   "end": 27.92,
+   "spk": "n"
+  },
+  {
+   "w": "veio",
+   "start": 27.96,
+   "end": 28.08,
+   "spk": "n"
+  },
+  {
+   "w": "fazer",
+   "start": 28.16,
+   "end": 28.4,
+   "spk": "n"
+  },
+  {
+   "w": "trabalho",
+   "start": 28.44,
+   "end": 28.88,
+   "spk": "n"
+  },
+  {
+   "w": "lá",
+   "start": 28.92,
+   "end": 28.96,
+   "spk": "n"
+  },
+  {
+   "w": "em",
+   "start": 29.04,
+   "end": 29.12,
+   "spk": "n"
+  },
+  {
+   "w": "casa...",
+   "start": 29.253,
+   "end": 29.76,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 29.8,
+   "end": 29.84,
+   "spk": "n"
+  },
+  {
+   "w": "eu,",
+   "start": 29.92,
+   "end": 30.32,
+   "spk": "n"
+  },
+  {
+   "w": "nervoso:",
+   "start": 30.427,
+   "end": 31.04,
+   "spk": "n"
+  },
+  {
+   "w": "Repara",
+   "start": 31.52,
+   "end": 31.84,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 31.92,
+   "end": 32.0,
+   "spk": "n"
+  },
+  {
+   "w": "a",
+   "start": 32.08,
+   "end": 32.12,
+   "spk": "n"
+  },
+  {
+   "w": "bagun—",
+   "start": 32.16,
+   "end": 32.65,
+   "spk": "n"
+  },
+  {
+   "w": "...Eu",
+   "start": 34.77,
+   "end": 35.0,
+   "spk": "n"
+  },
+  {
+   "w": "explico.",
+   "start": 35.1,
+   "end": 35.58,
+   "spk": "n"
+  }
+ ]
+}
