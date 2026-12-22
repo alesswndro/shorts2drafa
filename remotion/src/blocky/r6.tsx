@@ -50,7 +50,7 @@ export type FaceP = {
   pupil: number; lookX: number; lookY: number; ring: number; // ring 0..1 = olho branco com anel (susto)
   browY: number; browTilt: number; browCurve: number; // tilt + = bravo (ponta de dentro desce), − = preocupado
   mouth: Mouth; mouthW: number; mouthOpen: number;
-  blush: number; sweat: number; tear: number;
+  blush: number; sweat: number; tear: number; anime?: number; glow?: string;
 };
 const F0: FaceP = {eyeOpen: 1, pupil: 1, lookX: 0, lookY: 0, ring: 0, browY: 0, browTilt: 0, browCurve: 0.2, mouth: 'smile', mouthW: 1, mouthOpen: 0, blush: 0, sweat: 0, tear: 0};
 export const FACES: Record<Expr, Partial<FaceP>> = {
@@ -90,6 +90,25 @@ const drawFace = (ctx: CanvasRenderingContext2D, skin: string, F: FaceP, oculos 
   if (F.blush > 0) { ctx.fillStyle = `rgba(255,110,120,${0.35 * F.blush})`; [-38, 38].forEach((x) => { ctx.beginPath(); ctx.ellipse(x, 10, 12, 7, 0, 0, 7); ctx.fill(); }); }
   const eye = (x: number) => {
     const ey = -12;
+    if (F.anime && open >= 0.18) {
+      // olho grande estilo anime: branco, íris, pupila, 2 brilhos, cílio de cima grosso
+      const rx = 13.5, ry = 16 * Math.min(1.25, open);
+      const lx = x + F.lookX * 0.7, ly = ey - F.lookY * 0.7;
+      ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, 7); ctx.fill();
+      ctx.save(); ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, 7); ctx.clip();
+      const ir = (F.ring > 0.05 ? 7.5 : 10.5) * F.pupil;
+      if (F.glow) { ctx.shadowColor = F.glow; ctx.shadowBlur = 14; }
+      ctx.fillStyle = F.glow ?? '#5A3420'; ctx.beginPath(); ctx.arc(lx, ly + 1, ir, 0, 7); ctx.fill();
+      ctx.shadowBlur = 0;
+      ctx.fillStyle = F.glow ? '#FFE0D8' : INK; ctx.beginPath(); ctx.arc(lx, ly + 1, ir * 0.5, 0, 7); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(lx - ir * 0.38, ly - ir * 0.42, ir * 0.36, 0, 7); ctx.fill();
+      ctx.beginPath(); ctx.arc(lx + ir * 0.4, ly + ir * 0.45, ir * 0.17, 0, 7); ctx.fill();
+      ctx.restore();
+      ctx.strokeStyle = INK; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, 7); ctx.stroke();
+      ctx.lineWidth = 5.5; ctx.beginPath(); ctx.ellipse(x, ey, rx + 0.5, ry + 0.5, 0, Math.PI * 1.08, Math.PI * 1.92); ctx.stroke();
+      if (open < 0.95) { const cover = 2 * ry * (1 - open) * 0.85; ctx.fillStyle = skin; ctx.fillRect(x - rx - 3, ey - ry - 4, 2 * rx + 6, cover + 4); ctx.strokeStyle = INK; ctx.lineWidth = 4.5; ctx.beginPath(); ctx.moveTo(x - rx - 1, ey - ry + cover); ctx.lineTo(x + rx + 1, ey - ry + cover); ctx.stroke(); }
+      return;
+    }
     if (open < 0.18) { // fechado: arco suave
       ctx.lineWidth = 4.5; ctx.beginPath(); ctx.arc(x, ey - 6, 11, 0.2 * Math.PI, 0.8 * Math.PI); ctx.stroke(); return;
     }
