@@ -134,7 +134,8 @@ for c in cues.get("ticks", []):
 def grms(x):  # RMS com gate (só trechos ativos)
     b = int(.05 * SR); n = len(x) // b
     r = np.sqrt((x[: n * b].reshape(n, b) ** 2).mean(1)); thr = r.max() * 0.1
-    return np.sqrt((r[r > thr] ** 2).mean())
+    a = r[r > thr]
+    return float(np.sqrt((a ** 2).mean())) if a.size else 0.0
 vr = grms(voice)
 MUSIC_DB, SFX_DB = cues.get("music_db", -9), cues.get("sfx_db", -8)
 music *= vr * 10 ** (MUSIC_DB / 20) / max(grms(music), 1e-9)
