@@ -72,7 +72,7 @@ const PALETA = ['#E5484D', '#2B9FE6', '#FFD23F', '#3DBF6B', '#FF8A3D', '#8E6CC9'
 /** bolo de bagunça: roupa, caixa de pizza, saco de lixo, meia, prato */
 export const Bagunca: React.FC<{f: number; s?: number; n?: number; seed?: number; spin?: boolean}> = ({f, s = 1, n = 16, seed = 1, spin = true}) => (
   <group scale={s} rotation={[0, spin ? f * 0.08 : 0, spin ? Math.sin(f * 0.2) * 0.15 : 0]}>
-    <mesh position={[0, 0.55, 0]} castShadow><sphereGeometry args={[0.6, 14, 10]} /><meshStandardMaterial color="#1E1E24" roughness={0.35} /></mesh>
+    <mesh position={[0, 0.55, 0]} castShadow><sphereGeometry args={[0.55, 14, 10]} /><meshStandardMaterial color="#B98A5E" roughness={0.9} /></mesh>
     {Array.from({length: n}, (_, i) => {
       const a = i * 2.39996 + seed, y = 0.25 + ((i * 0.37 + seed) % 1) * 1.0, rr = 0.55 + ((i * 0.61) % 1) * 0.35;
       const kind = i % 4;
@@ -137,14 +137,14 @@ export const Repara: React.FC = () => {
       const bp = arc([0.6, 2.6, -6.5], [-8.6, 1.0, -5.6], fly, 4.5);
       const keys: CK[] = f < OP_CUT ? [cc(0, [-3.2, 3.15, -3.5], 22, 9, 10.2), cc(OP_CUT, [-3.2, 3.18, -3.5], 18, 9, 9.4)]
         : f < t(12) - 4 ? [cc(OP_CUT, [0.45, 1.75, -4.6], 6, 4, 2.4, 34), cc(OP_POP, [0.45, 1.75, -4.6], 4, 4, 2.1, 34), cc(OP_POP + 8, [0.2, 1.9, -5.4], 10, 10, 5.4, 38), cc(t(12) - 4, [0.2, 1.9, -5.6], 12, 10, 6.4, 38)]
-        : f < t(15) - 6 ? [cc(t(12) - 4, [0.3, 2.2, -7.0], 4, 8, 7.6, 38), cc(t(15) - 6, [0.0, 2.2, -7.0], -2, 8, 7.0, 38)]
-        : [cc(t(15) - 6, [-4.0, 2.4, -6.0], 0, 10, 9.0, 38), cc(S.op[1], [-7.6, 1.8, -5.8], -6, 9, 6.6, 38)];
+        : f < OP_POP + 4 + 2 ? [cc(t(12) - 4, [0.45, 1.75, -4.6], 10, 6, 3.4, 36), cc(OP_POP + 6, [0.45, 1.75, -4.6], 6, 6, 3.0, 36)]
+        : (() => { const tg: V3 = [bp[0], Math.max(1.4, bp[1] * 0.8), bp[2] + 0.6]; return [cc(f - 1, tg, 8, 10, 8.5, 38), cc(f + 1, tg, 8, 10, 8.5, 38)]; })();
       scene = <>
         <Luz /><Rim />
         <group scale={K}>
           <Cidade placa={PLACA_REP} />
           <Hum p={nP} r={0.1}><Q base={base} ch={C.neide} p={[0, 0, 0]} expr={f >= OP_POP ? 'sorrisao' : 'nervoso'} blink={blinkAt(f, 3)}
-            talk={f >= OP_BUB && f < OP_POP && flap} pose={f >= OP_POP ? {armL: [-2.6, 0, -0.4], armR: [-2.6, 0, 0.4]} : {armR: [-1.3, 0, 0.4]}} /></Hum>
+            talk={f >= OP_BUB && f < OP_POP && flap} pose={f >= OP_POP ? {armL: [-0.3, 0, 2.3], armR: [-0.3, 0, -2.3]} : {armR: [-1.3, 0, 0.4]}} /></Hum>
           <Hum p={[1.6, 0.24, -3.9]} r={-2.6}><Q base={base} ch={C.fiel1} p={[0, 0, 0]} expr={f >= OP_POP ? 'choque' : 'normal'} blink={blinkAt(f, 6)} /></Hum>
           {f >= OP_POP && fly < 1 && <Hum p={bp}><Bagunca f={f} s={1.1} /></Hum>}
           {f >= t(18) - 2 && <Hum p={[-8.6, 0.24, -5.0]}><Bagunca f={0} s={1.3} spin={false} /></Hum>}
@@ -155,7 +155,7 @@ export const Repara: React.FC = () => {
       </>;
     } else if (sc === 'neide') {
       // sala da Neide brilhando, visita boquiaberta
-      const keys: CK[] = [ck(S.neide[0], [0.2, 2.2, -2.2], 14, 6, 4.6, 36), ck(S.neide[1], [0.2, 2.25, -2.2], 6, 6, 3.9, 36)];
+      const keys: CK[] = [ck(S.neide[0], [0.4, 2.0, -2.6], -14, 6, 5.6, 38), ck(S.neide[1], [0.5, 2.1, -2.4], -8, 6, 4.4, 38)];
       scene = <>
         <Luz inside sun={[4, 12, 10]} warm="#FFF1D6" /><Rim />
         <Sala wall="#F6D7E4" floor="#EDE4DA" />
@@ -168,18 +168,18 @@ export const Repara: React.FC = () => {
     } else if (sc === 'jorge') {
       // casa do seu Jorge: a roupa suja chove do teto; cueca na cabeça em "Jorge."
       const chuva = interpolate(f, [t(27), t(33)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-      const cy = interpolate(f, [t(36) - 10, t(36)], [6, 3.0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)});
+      const cy = interpolate(f, [t(36) - 10, t(36)], [6, 3.42], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)});
       const keys: CK[] = f < t(36) - 8 ? [ck(S.jorge[0], [0, 1.6, -2.6], 10, 8, 6.0, 38), ck(t(36) - 8, [0, 1.7, -2.6], 4, 8, 5.2, 38)]
-        : [ck(t(36) - 8, [0, 2.6, -2.6], 2, 3, 2.6, 34), ck(S.jorge[1], [0, 2.62, -2.6], 0, 3, 2.2, 34)];
+        : [ck(t(36) - 8, [0, 3.05, -2.6], 2, 3, 2.8, 34), ck(S.jorge[1], [0, 3.07, -2.6], 0, 3, 2.4, 34)];
       scene = <>
         <Luz inside sun={[4, 12, 10]} warm="#FFF1D6" /><Rim />
         <Sala wall="#CFE3D4" floor="#B9A58C" />
         <Sofa c="#3A7D44" p={[0, 0, -3.6]} />
         <Q base={base} ch={C.jorge} p={[0, 0.55, -2.6]} expr={f >= t(36) ? 'choque' : f >= t(27) ? 'susto' : 'feliz'} blink={blinkAt(f, 2)}
-          pose={{legL: [-1.45, 0, 0.2], legR: [-1.45, 0, -0.2], ...(f >= t(36) ? {armL: [-2.6, 0, -0.4], armR: [-2.6, 0, 0.4]} : {})}} />
+          pose={{legL: [-1.45, 0, 0.2], legR: [-1.45, 0, -0.2], ...(f >= t(36) ? {armL: [-0.3, 0, 2.3], armR: [-0.3, 0, -2.3]} : {})}} />
         {Array.from({length: 9}, (_, k) => {
           const y = 7 - chuva * 7 * (1.2 - (k % 3) * 0.1) - (k % 3) * 0.3; const ty = Math.max(0.1 + (k % 2) * 0.1, y);
-          return <group key={k} position={[-2.6 + (k % 5) * 1.3, ty, -1.4 - Math.floor(k / 5) * 1.6]} rotation={[k, k * 2, 0]} scale={0.55}><Bagunca f={0} n={5} seed={k} spin={false} /></group>;
+          return <group key={k} position={[(k % 2 ? 1 : -1) * (1.5 + (k % 4) * 0.45), ty, -1.6 - Math.floor(k / 3) * 0.9]} rotation={[k, k * 2, 0]} scale={0.55}><Bagunca f={0} n={5} seed={k} spin={false} /></group>;
         })}
         {f >= t(36) - 10 && <group position={[0, cy, -2.55]}><Cueca /></group>}
         <Cam warm f={f} keys={keys} />
@@ -194,7 +194,7 @@ export const Repara: React.FC = () => {
       }
       const aer: CK[] = [cc(S.aereo[0], [-4, 0.5, 0], 20, 52, 30, 40), cc(S.aereo[1], [4, 0.5, 0], -10, 52, 32, 40)];
       const keys: CK[] = sc === 'jorge2' ? [cc(S.jorge2[0], [-8.4, 1.85, -4.4], 8, 4, 2.4, 34), cc(S.jorge2[1], [-8.4, 1.85, -4.4], 2, 4, 2.0, 34)]
-        : sc === 'viz1' ? [cc(S.viz1[0], [-14, 1.6, -4.6], 16, 10, 8.0, 38), cc(S.viz1[1], [-16, 1.6, -4.6], 10, 10, 7.0, 38)]
+        : sc === 'viz1' ? [cc(S.viz1[0], [-13, 2.2, -5.0], 0, 12, 11.0, 40), cc(S.viz1[1], [-16.5, 1.8, -5.0], 0, 12, 9.0, 40)]
         : sc === 'viz2' ? [cc(S.viz2[0], [-13.5, 1.8, 3.6], 180 - 20, 12, 8.0, 38), cc(S.viz2[1], [-12.6, 1.6, 4.0], 180 - 10, 10, 6.6, 38)]
         : sc === 'aereo' ? aer
         : [cc(S.visita[0], [18.0, 1.7, -4.2], -10, 6, 3.6, 36), cc(S.visita[1], [18.2, 1.8, -4.4], -4, 6, 3.0, 36)];
@@ -224,8 +224,8 @@ export const Repara: React.FC = () => {
         : sc === 'nervoso' ? [ck(S.nervoso[0], [0.6, 2.5, -1.4], 0, 2, 2.0, 30), ck(S.nervoso[1], [0.6, 2.5, -1.4], 0, 2, 1.6, 30)]
         : sc === 'fala' ? [ck(S.fala[0], [0.6, 2.5, -1.4], 0, 2, 1.5, 30), ck(POOF, [0.6, 2.5, -1.4], 0, 2, 1.2, 30)]
         : sc === 'fim' ? [ck(POOF, [-0.4, 1.4, -1.0], 10, 14, 6.6, 38), ck(S.fim[1], [-0.4, 1.4, -1.0], 4, 14, 6.0, 38)]
-        : [ck(S.explico[0], [0.6, 1.85, -1.4], -4, 6, 2.6, 34), ck(REP_DURATION, [0.6, 1.85, -1.4], 0, 6, 2.2, 34)];
-      const euY = virou ? -1.2 * pile : 0;
+        : [ck(S.explico[0], [0.6, 1.7, -1.4], -4, 22, 4.2, 36), ck(REP_DURATION, [0.6, 1.7, -1.4], 0, 22, 3.6, 36)];
+      const euY = virou ? -0.9 * pile : 0;
       scene = <>
         <Luz inside sun={[4, 12, 10]} warm="#FFF1D6" /><Rim />
         <Quarto poster="GOL!" />
@@ -233,13 +233,13 @@ export const Repara: React.FC = () => {
         {[[-1.8, 0.05, 0.2], [2.4, 0.05, -0.4], [-0.6, 0.05, 1.0]].map((p, k) => <group key={k} position={p as V3} scale={0.45}><Bagunca f={0} n={5} seed={k + 3} spin={false} /></group>)}
         <Q base={base} ch={C.euR} p={[0.6, euY, -1.4]} r={sc === 'menina' && f < t(95) - 30 ? -0.9 : 0} expr={euExpr} oculos={sc === 'nunca'}
           face={sc === 'nervoso' || sc === 'fala' ? {sweat: 1, lookX: Math.sin(f * 0.9) * 3} : {}} talk={talking(69, 83) || talking(98, 101) || talking(102, 103)} blink={blinkAt(f, 9)}
-          pose={sc === 'nunca' ? {armL: [-1.2, 0, -0.9], armR: [-1.2, 0, 0.9]} : sc === 'minha' ? {armL: [-2.6, 0, -0.5], armR: [-2.6, 0, 0.5]} : sc === 'fim' ? {armL: [-2.8, 0, -0.3], armR: [-2.8, 0, 0.3]} : {}}>
+          pose={sc === 'nunca' ? {armL: [-1.2, 0, -0.9], armR: [-1.2, 0, 0.9]} : sc === 'minha' ? {armL: [-0.3, 0, 2.3], armR: [-0.3, 0, -2.3]} : sc === 'fim' ? {armL: [-0.2, 0, 2.6], armR: [-0.2, 0, -2.6]} : {}}>
           {virou && <group position={[0, 3.05, 0]}><Cueca /></group>}
         </Q>
         {(sc === 'menina' || virou) && <Q base={base} ch={C.menina} p={[-2.4, virou ? -1.9 * pile : 0, -0.2]} r={virou ? 0.5 : 0.9} expr={virou ? 'choque' : 'feliz'} blink={blinkAt(f, 5)}
           pose={{armR: [-1.6, 0, 0.1]}}>{!virou && <B p={[-0.45, 2.05, 1.0]} s={[0.6, 0.8, 0.08]} c="#E5484D" round={0.03} />}</Q>}
         {virou && <group position={[0, 0, -0.6]} scale={[1, pile, 1]}>
-          {Array.from({length: 22}, (_, k) => <group key={k} position={[-3.6 + (k % 6) * 1.4, 0.2 + Math.floor(k / 6) * 0.45, -2.4 + Math.floor(k / 6) * 1.2]} scale={1.1}><Bagunca f={0} n={6} seed={k} spin={false} /></group>)}
+          {Array.from({length: 22}, (_, k) => [-3.6 + (k % 6) * 1.4, 0.2 + Math.floor(k / 6) * 0.45, -2.6 + Math.floor(k / 6) * 0.9, k] as const).filter(([x, , z]) => !(z > -1.9 && Math.abs(x - 1.2) < 1.3)).map(([x, y, z, k]) => <group key={k} position={[x, y, z]} scale={1.1}><Bagunca f={0} n={6} seed={k} spin={false} /></group>)}
         </group>}
         <Poof at={POOF} p={[-0.6, 1.2, -0.4]} s={1.6} />
         <Cam warm f={f} keys={keys} />

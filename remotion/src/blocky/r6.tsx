@@ -92,11 +92,11 @@ const drawFace = (ctx: CanvasRenderingContext2D, skin: string, F: FaceP, oculos 
     const ey = -12;
     if (F.anime && open >= 0.18) {
       // olho grande estilo anime: branco, íris, pupila, 2 brilhos, cílio de cima grosso
-      const rx = 13.5, ry = 16 * Math.min(1.25, open);
+      const rx = 15.5, ry = 18.5 * Math.min(1.25, open);
       const lx = x + F.lookX * 0.7, ly = ey - F.lookY * 0.7;
       ctx.fillStyle = '#FFFFFF'; ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, 7); ctx.fill();
       ctx.save(); ctx.beginPath(); ctx.ellipse(x, ey, rx, ry, 0, 0, 7); ctx.clip();
-      const ir = (F.ring > 0.05 ? 7.5 : 10.5) * F.pupil;
+      const ir = (F.ring > 0.05 ? 8.5 : 12) * F.pupil;
       if (F.glow) { ctx.shadowColor = F.glow; ctx.shadowBlur = 14; }
       ctx.fillStyle = F.glow ?? '#5A3420'; ctx.beginPath(); ctx.arc(lx, ly + 1, ir, 0, 7); ctx.fill();
       ctx.shadowBlur = 0;
