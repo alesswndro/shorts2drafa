@@ -1,6 +1,13 @@
 {
  "duration": 35.7,
  "music": [],
+ "music_file": "../musica/repara-trilha.mp3",
+ "music_mute": [
+  [
+   32.666666666666664,
+   33.0
+  ]
+ ],
  "sfx_db": -18,
  "sfx": [
   [

@@ -77,6 +77,12 @@ if cues.get("music_file"):
     fi, fo = int(.25 * SR), int(.6 * SR)
     trk[:fi] *= np.linspace(0, 1, fi); trk[-fo:] *= np.linspace(1, 0, fo)
     music = trk
+# silencia a trilha em trechos (ex.: a pausa dramática depois do corte): "music_mute": [[t0, t1], ...]
+for m0, m1 in cues.get("music_mute", []):
+    a, b, r = int(m0 * SR), int(m1 * SR), int(.08 * SR)
+    menv = np.ones(N); menv[a:b] = 0
+    menv[max(0, a - r):a] = np.linspace(1, 0, a - max(0, a - r)); menv[b:min(N, b + r)] = np.linspace(0, 1, min(N, b + r) - b)
+    music = music * menv
 
 # ---------- SFX ----------
 sfx = np.zeros(N)
