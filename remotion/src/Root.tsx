@@ -1,3 +1,4 @@
+import {Rx7Teste, RX7_TESTE_DURATION} from './rx7/Teste';
 import {LajeWifi, LW_DURATION} from './lajewifi/LW';
 import {MaeSabe, MS_DURATION} from './maesabe/MS';
 import {Juro, JR_DURATION} from './juro/JR';
@@ -146,6 +147,7 @@ export const Root: React.FC = () => (
     <Composition id="BlockTest" component={BlockTest} durationInFrames={90} fps={30} width={1080} height={1920} />
     <Composition id="JetaoTest" component={JetaoTest} durationInFrames={30} fps={30} width={1080} height={1920} />
     <Composition id="BikeTest" component={BikeTest} durationInFrames={60} fps={30} width={1080} height={1920} />
+    <Composition id="RX7-teste" component={Rx7Teste} defaultProps={{som: true}} durationInFrames={RX7_TESTE_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="CastTest" component={CastTest} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );
