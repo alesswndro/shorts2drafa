@@ -1,0 +1,750 @@
+{
+ "duration": 46.106,
+ "voice": "Mateus - Brazilian Young Narrator (JWL4Gsr1uBONNeQF3VsB), eleven_v4",
+ "words": [
+  {
+   "w": "Mano,",
+   "start": 0.08,
+   "end": 0.64,
+   "spk": "n"
+  },
+  {
+   "w": "esse",
+   "start": 0.76,
+   "end": 0.88,
+   "spk": "n"
+  },
+  {
+   "w": "motor",
+   "start": 1.04,
+   "end": 1.2,
+   "spk": "n"
+  },
+  {
+   "w": "não",
+   "start": 1.28,
+   "end": 1.44,
+   "spk": "n"
+  },
+  {
+   "w": "tem",
+   "start": 1.52,
+   "end": 1.6,
+   "spk": "n"
+  },
+  {
+   "w": "pistão.",
+   "start": 1.64,
+   "end": 2.48,
+   "spk": "n"
+  },
+  {
+   "w": "Nenhum.",
+   "start": 2.56,
+   "end": 3.28,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 3.36,
+   "end": 3.44,
+   "spk": "n"
+  },
+  {
+   "w": "mesmo",
+   "start": 3.56,
+   "end": 3.76,
+   "spk": "n"
+  },
+  {
+   "w": "assim",
+   "start": 3.84,
+   "end": 4.08,
+   "spk": "n"
+  },
+  {
+   "w": "passa",
+   "start": 4.16,
+   "end": 4.32,
+   "spk": "n"
+  },
+  {
+   "w": "dos",
+   "start": 4.48,
+   "end": 4.64,
+   "spk": "n"
+  },
+  {
+   "w": "oito",
+   "start": 4.68,
+   "end": 4.88,
+   "spk": "n"
+  },
+  {
+   "w": "mil",
+   "start": 4.96,
+   "end": 5.12,
+   "spk": "n"
+  },
+  {
+   "w": "giros.",
+   "start": 5.2,
+   "end": 5.92,
+   "spk": "n"
+  },
+  {
+   "w": "É",
+   "start": 6.0,
+   "end": 6.027,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 6.053,
+   "end": 6.08,
+   "spk": "n"
+  },
+  {
+   "w": "motor",
+   "start": 6.2,
+   "end": 6.32,
+   "spk": "n"
+  },
+  {
+   "w": "rotativo",
+   "start": 6.4,
+   "end": 6.88,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 6.96,
+   "end": 7.04,
+   "spk": "n"
+  },
+  {
+   "w": "Mazda",
+   "start": 7.08,
+   "end": 7.36,
+   "spk": "n"
+  },
+  {
+   "w": "RX-7.",
+   "start": 7.44,
+   "end": 8.48,
+   "spk": "n"
+  },
+  {
+   "w": "No",
+   "start": 8.52,
+   "end": 8.56,
+   "spk": "n"
+  },
+  {
+   "w": "lugar",
+   "start": 8.64,
+   "end": 8.8,
+   "spk": "n"
+  },
+  {
+   "w": "dos",
+   "start": 8.88,
+   "end": 8.96,
+   "spk": "n"
+  },
+  {
+   "w": "pistões,",
+   "start": 9.04,
+   "end": 9.52,
+   "spk": "n"
+  },
+  {
+   "w": "tem",
+   "start": 9.6,
+   "end": 9.68,
+   "spk": "n"
+  },
+  {
+   "w": "esse",
+   "start": 9.76,
+   "end": 9.84,
+   "spk": "n"
+  },
+  {
+   "w": "triângulo",
+   "start": 9.92,
+   "end": 10.32,
+   "spk": "n"
+  },
+  {
+   "w": "aqui",
+   "start": 10.4,
+   "end": 10.56,
+   "spk": "n"
+  },
+  {
+   "w": "girando",
+   "start": 10.64,
+   "end": 11.04,
+   "spk": "n"
+  },
+  {
+   "w": "dentro",
+   "start": 11.12,
+   "end": 11.36,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 11.4,
+   "end": 11.44,
+   "spk": "n"
+  },
+  {
+   "w": "uma",
+   "start": 11.48,
+   "end": 11.52,
+   "spk": "n"
+  },
+  {
+   "w": "carcaça",
+   "start": 11.6,
+   "end": 12.0,
+   "spk": "n"
+  },
+  {
+   "w": "oval.",
+   "start": 12.2,
+   "end": 12.72,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 12.78,
+   "end": 12.79,
+   "spk": "n"
+  },
+  {
+   "w": "olha",
+   "start": 12.8,
+   "end": 12.92,
+   "spk": "n"
+  },
+  {
+   "w": "que",
+   "start": 12.96,
+   "end": 13.04,
+   "spk": "n"
+  },
+  {
+   "w": "esperto:",
+   "start": 13.16,
+   "end": 13.84,
+   "spk": "n"
+  },
+  {
+   "w": "cada",
+   "start": 13.88,
+   "end": 14.16,
+   "spk": "n"
+  },
+  {
+   "w": "lado",
+   "start": 14.2,
+   "end": 14.4,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 14.44,
+   "end": 14.48,
+   "spk": "n"
+  },
+  {
+   "w": "triângulo",
+   "start": 14.56,
+   "end": 14.96,
+   "spk": "n"
+  },
+  {
+   "w": "faz",
+   "start": 15.04,
+   "end": 15.2,
+   "spk": "n"
+  },
+  {
+   "w": "as",
+   "start": 15.32,
+   "end": 15.44,
+   "spk": "n"
+  },
+  {
+   "w": "quatro",
+   "start": 15.48,
+   "end": 15.76,
+   "spk": "n"
+  },
+  {
+   "w": "fases",
+   "start": 15.84,
+   "end": 16.16,
+   "spk": "n"
+  },
+  {
+   "w": "sozinho.",
+   "start": 16.24,
+   "end": 17.12,
+   "spk": "n"
+  },
+  {
+   "w": "Admissão,",
+   "start": 17.24,
+   "end": 17.92,
+   "spk": "n"
+  },
+  {
+   "w": "compressão,",
+   "start": 18.16,
+   "end": 18.72,
+   "spk": "n"
+  },
+  {
+   "w": "explosão",
+   "start": 18.84,
+   "end": 19.36,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 19.52,
+   "end": 19.6,
+   "spk": "n"
+  },
+  {
+   "w": "escape.",
+   "start": 19.84,
+   "end": 20.48,
+   "spk": "n"
+  },
+  {
+   "w": "Uma",
+   "start": 20.52,
+   "end": 20.72,
+   "spk": "n"
+  },
+  {
+   "w": "volta",
+   "start": 20.8,
+   "end": 20.96,
+   "spk": "n"
+  },
+  {
+   "w": "do",
+   "start": 21.04,
+   "end": 21.08,
+   "spk": "n"
+  },
+  {
+   "w": "rotor,",
+   "start": 21.12,
+   "end": 21.76,
+   "spk": "n"
+  },
+  {
+   "w": "três",
+   "start": 21.84,
+   "end": 22.0,
+   "spk": "n"
+  },
+  {
+   "w": "explosões.",
+   "start": 22.08,
+   "end": 22.96,
+   "spk": "n"
+  },
+  {
+   "w": "Esse",
+   "start": 23.097,
+   "end": 23.16,
+   "spk": "n"
+  },
+  {
+   "w": "aqui",
+   "start": 23.2,
+   "end": 23.36,
+   "spk": "n"
+  },
+  {
+   "w": "tem",
+   "start": 23.44,
+   "end": 23.6,
+   "spk": "n"
+  },
+  {
+   "w": "dois",
+   "start": 23.68,
+   "end": 23.84,
+   "spk": "n"
+  },
+  {
+   "w": "rotores,",
+   "start": 23.92,
+   "end": 24.56,
+   "spk": "n"
+  },
+  {
+   "w": "só",
+   "start": 24.64,
+   "end": 24.72,
+   "spk": "n"
+  },
+  {
+   "w": "um",
+   "start": 24.8,
+   "end": 24.84,
+   "spk": "n"
+  },
+  {
+   "w": "ponto",
+   "start": 24.88,
+   "end": 25.04,
+   "spk": "n"
+  },
+  {
+   "w": "três",
+   "start": 25.12,
+   "end": 25.28,
+   "spk": "n"
+  },
+  {
+   "w": "litros...",
+   "start": 25.36,
+   "end": 26.08,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 26.16,
+   "end": 26.24,
+   "spk": "n"
+  },
+  {
+   "w": "dois",
+   "start": 26.32,
+   "end": 26.56,
+   "spk": "n"
+  },
+  {
+   "w": "turbos.",
+   "start": 26.72,
+   "end": 27.44,
+   "spk": "n"
+  },
+  {
+   "w": "Resultado?",
+   "start": 27.72,
+   "end": 28.32,
+   "spk": "n"
+  },
+  {
+   "w": "Duzentos",
+   "start": 28.4,
+   "end": 28.88,
+   "spk": "n"
+  },
+  {
+   "w": "e",
+   "start": 28.907,
+   "end": 28.933,
+   "spk": "n"
+  },
+  {
+   "w": "oitenta",
+   "start": 28.96,
+   "end": 29.28,
+   "spk": "n"
+  },
+  {
+   "w": "cavalos.",
+   "start": 29.36,
+   "end": 30.24,
+   "spk": "n"
+  },
+  {
+   "w": "Só",
+   "start": 30.307,
+   "end": 30.4,
+   "spk": "n"
+  },
+  {
+   "w": "que",
+   "start": 30.48,
+   "end": 30.56,
+   "spk": "n"
+  },
+  {
+   "w": "nem",
+   "start": 30.72,
+   "end": 30.8,
+   "spk": "n"
+  },
+  {
+   "w": "tudo",
+   "start": 30.96,
+   "end": 31.2,
+   "spk": "n"
+  },
+  {
+   "w": "são",
+   "start": 31.32,
+   "end": 31.44,
+   "spk": "n"
+  },
+  {
+   "w": "flores.",
+   "start": 31.52,
+   "end": 32.24,
+   "spk": "n"
+  },
+  {
+   "w": "Essas",
+   "start": 32.32,
+   "end": 32.56,
+   "spk": "n"
+  },
+  {
+   "w": "pontinhas",
+   "start": 32.64,
+   "end": 33.04,
+   "spk": "n"
+  },
+  {
+   "w": "aqui,",
+   "start": 33.12,
+   "end": 33.6,
+   "spk": "n"
+  },
+  {
+   "w": "as",
+   "start": 33.68,
+   "end": 33.76,
+   "spk": "n"
+  },
+  {
+   "w": "vedações",
+   "start": 33.84,
+   "end": 34.24,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 34.32,
+   "end": 34.4,
+   "spk": "n"
+  },
+  {
+   "w": "ápice,",
+   "start": 34.48,
+   "end": 34.96,
+   "spk": "n"
+  },
+  {
+   "w": "gastam.",
+   "start": 35.0,
+   "end": 35.84,
+   "spk": "n"
+  },
+  {
+   "w": "E",
+   "start": 35.88,
+   "end": 35.92,
+   "spk": "n"
+  },
+  {
+   "w": "o",
+   "start": 35.947,
+   "end": 35.973,
+   "spk": "n"
+  },
+  {
+   "w": "motor",
+   "start": 36.0,
+   "end": 36.24,
+   "spk": "n"
+  },
+  {
+   "w": "queima",
+   "start": 36.4,
+   "end": 36.64,
+   "spk": "n"
+  },
+  {
+   "w": "óleo",
+   "start": 36.72,
+   "end": 36.96,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 37.0,
+   "end": 37.04,
+   "spk": "n"
+  },
+  {
+   "w": "propósito",
+   "start": 37.12,
+   "end": 37.68,
+   "spk": "n"
+  },
+  {
+   "w": "pra",
+   "start": 37.76,
+   "end": 37.84,
+   "spk": "n"
+  },
+  {
+   "w": "lubrificar",
+   "start": 37.893,
+   "end": 38.32,
+   "spk": "n"
+  },
+  {
+   "w": "elas.",
+   "start": 38.4,
+   "end": 38.96,
+   "spk": "n"
+  },
+  {
+   "w": "Por",
+   "start": 39.04,
+   "end": 39.12,
+   "spk": "n"
+  },
+  {
+   "w": "isso",
+   "start": 39.2,
+   "end": 39.36,
+   "spk": "n"
+  },
+  {
+   "w": "todo",
+   "start": 39.52,
+   "end": 39.76,
+   "spk": "n"
+  },
+  {
+   "w": "dono",
+   "start": 39.84,
+   "end": 40.0,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 40.08,
+   "end": 40.12,
+   "spk": "n"
+  },
+  {
+   "w": "RX-7",
+   "start": 40.16,
+   "end": 40.68,
+   "spk": "n"
+  },
+  {
+   "w": "que",
+   "start": 40.72,
+   "end": 40.8,
+   "spk": "n"
+  },
+  {
+   "w": "se",
+   "start": 40.88,
+   "end": 41.04,
+   "spk": "n"
+  },
+  {
+   "w": "preze",
+   "start": 41.16,
+   "end": 41.44,
+   "spk": "n"
+  },
+  {
+   "w": "anda",
+   "start": 41.56,
+   "end": 41.68,
+   "spk": "n"
+  },
+  {
+   "w": "com",
+   "start": 41.76,
+   "end": 41.84,
+   "spk": "n"
+  },
+  {
+   "w": "um",
+   "start": 41.88,
+   "end": 41.92,
+   "spk": "n"
+  },
+  {
+   "w": "litro",
+   "start": 42.0,
+   "end": 42.24,
+   "spk": "n"
+  },
+  {
+   "w": "de",
+   "start": 42.32,
+   "end": 42.4,
+   "spk": "n"
+  },
+  {
+   "w": "óleo",
+   "start": 42.44,
+   "end": 42.56,
+   "spk": "n"
+  },
+  {
+   "w": "no",
+   "start": 42.64,
+   "end": 42.72,
+   "spk": "n"
+  },
+  {
+   "w": "porta-malas.",
+   "start": 42.8,
+   "end": 43.76,
+   "spk": "n"
+  },
+  {
+   "w": "Agora",
+   "start": 43.829,
+   "end": 44.04,
+   "spk": "n"
+  },
+  {
+   "w": "escuta",
+   "start": 44.08,
+   "end": 44.48,
+   "spk": "n"
+  },
+  {
+   "w": "isso...",
+   "start": 44.56,
+   "end": 45.36,
+   "spk": "n"
+  },
+  {
+   "w": "é",
+   "start": 45.44,
+   "end": 45.52,
+   "spk": "n"
+  },
+  {
+   "w": "ele.",
+   "start": 45.6,
+   "end": 46.16,
+   "spk": "n"
+  }
+ ]
+}
