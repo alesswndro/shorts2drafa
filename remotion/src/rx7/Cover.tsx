@@ -43,7 +43,12 @@ export const useRX7 = () => {
         const ms = Array.isArray(o.material) ? o.material : [o.material];
         ms.forEach((m: any) => {
           // vidro com transmission estoura no render por software: troca por vidro transparente simples
-          if (m.name === 'Car_body') { m.color = new THREE.Color('#123A8C'); m.metalness = 0.55; m.roughness = 0.28; m.clearcoat = 1; m.clearcoatRoughness = 0.06; }
+          // prata, igual ao vídeo (Teste.tsx)
+          if (m.name === 'Car_body') { m.color = new THREE.Color('#a9afb6'); m.metalness = 0.88; m.roughness = 0.3; m.clearcoat = 1; m.clearcoatRoughness = 0.04; }
+          // pneu sem o letreiro laranja (mesmo truque do vídeo: cor saturada da textura vira preto)
+          if (m.name === 'wheel') m.onBeforeCompile = (sh: any) => { sh.fragmentShader = sh.fragmentShader.replace('#include <map_fragment>', `#include <map_fragment>
+            float sat=max(diffuseColor.r,max(diffuseColor.g,diffuseColor.b))-min(diffuseColor.r,min(diffuseColor.g,diffuseColor.b));
+            diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.018),smoothstep(.04,.16,sat));`); };
           if (m.transmission > 0) { m.transmission = 0; m.transparent = true; m.opacity = 0.35; m.roughness = 0.05; m.metalness = 0.1; m.depthWrite = false; }
         });
       });
@@ -79,8 +84,8 @@ export const Estudio: React.FC = () => <>
   </mesh>
 </>;
 
-/** capa alternativa: RX-7 azul inteiro no estúdio (a principal, com raio-x, está em RX7.tsx) */
-export const CoverRX7Azul: React.FC<{h: number}> = ({h}) => {
+/** capa alternativa: RX-7 prata inteiro no estúdio (a principal, com raio-x, está em RX7.tsx) */
+export const CoverRX7Estudio: React.FC<{h: number}> = ({h}) => {
   const tall = h >= 1920;
   useSF();
   const car = useRX7();
