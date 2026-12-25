@@ -15,7 +15,7 @@ const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 const sobe = (t: number, a: number, d = 0.5) => interpolate(t, [a, a + d], [0, 1], {...lim, easing: Easing.out(Easing.cubic)});
 const vai = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], {...lim, easing: Easing.inOut(Easing.cubic)});
-const F = 'Figtree RX7';
+const F = 'SF Pro RX7';
 
 // cortes
 export const C = {farol: 2.52, capo: 4.12, raiox: T0, corte: 12.76, fases: 17.2, dois: 23.0, apice: 30.27, mala: 39.0, fim: 43.95};
@@ -280,9 +280,9 @@ const ContaGiros: React.FC<{t: number}> = ({t}) => {
 export const RX7: React.FC<{som?: boolean}> = ({som = true}) => {
   const t = useCurrentFrame() / FPS, {width, height} = useVideoConfig(), carro = useCarro();
   const [fonte, setFonte] = useState(false);
-  const [h] = useState(() => delayRender('Figtree'));
+  const [h] = useState(() => delayRender('SF Pro'));
   useEffect(() => {
-    new FontFace(F, `url(${staticFile('rx7/Figtree-Bold.ttf')})`, {weight: '700'}).load().then((f) => {document.fonts.add(f); setFonte(true); continueRender(h);});
+    new FontFace(F, `url(${staticFile('rx7/SFProDisplay-Bold.otf')})`, {weight: '700'}).load().then((f) => {document.fonts.add(f); setFonte(true); continueRender(h);});
   }, [h]);
   const ap = pontaApice(Math.max(t, C.apice));
   return (
@@ -318,8 +318,8 @@ const CapaCena: React.FC<{c: Carro; h: number}> = ({c, h}) => {
   );
 };
 export const CoverRX7: React.FC<{h: number}> = ({h}) => {
-  const c = useCarro(), [ok, setOk] = useState(false), [d] = useState(() => delayRender('Figtree capa'));
-  useEffect(() => {new FontFace(F, `url(${staticFile('rx7/Figtree-Bold.ttf')})`, {weight: '700'}).load().then((f) => {document.fonts.add(f); setOk(true); continueRender(d);});}, [d]);
+  const c = useCarro(), [ok, setOk] = useState(false), [d] = useState(() => delayRender('SF Pro capa'));
+  useEffect(() => {new FontFace(F, `url(${staticFile('rx7/SFProDisplay-Bold.otf')})`, {weight: '700'}).load().then((f) => {document.fonts.add(f); setOk(true); continueRender(d);});}, [d]);
   return (
     <AbsoluteFill style={{background: '#050608'}}>
       {c && ok && <ThreeCanvas width={1080} height={h} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.15}}>

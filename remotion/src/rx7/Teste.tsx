@@ -171,7 +171,7 @@ const Legenda: React.FC<{t: number}> = ({t}) => {
   const [a, b] = LEG[i];
   return (
     <div style={{position: 'absolute', top: '68%', width: '100%', display: 'flex', justifyContent: 'center', opacity: interpolate(t - seg(ws[a].start) + 0.03, [0, 0.12], [0, 1], lim)}}>
-      <div style={{fontFamily: 'Figtree RX7', fontWeight: 700, fontSize: 62, lineHeight: 1.15, color: '#fff', background: 'rgba(0,0,0,0.6)', borderRadius: 20, padding: '14px 32px 18px'}}>{ws.slice(a, b + 1).map((x) => x.w).join(' ')}</div>
+      <div style={{fontFamily: 'SF Pro RX7', fontWeight: 700, fontSize: 62, lineHeight: 1.15, color: '#fff', background: 'rgba(0,0,0,0.6)', borderRadius: 20, padding: '14px 32px 18px'}}>{ws.slice(a, b + 1).map((x) => x.w).join(' ')}</div>
     </div>
   );
 };
@@ -184,7 +184,7 @@ const Indicacao: React.FC<{t: number}> = ({t}) => {
   return (
     <AbsoluteFill>
       <svg width={width} height={height}><circle cx={x} cy={y} r={7 * a} fill="#fff" /><path d={`M${x} ${y} L${x + (X - x) * a} ${y + (Y - y) * a}`} stroke="#fff" strokeWidth={2.5} /></svg>
-      <div style={{position: 'absolute', left: X - 20, top: Y - 74, opacity: interpolate(a, [0.6, 1], [0, 1], lim), fontFamily: 'Figtree RX7', fontWeight: 700, fontSize: 50, color: '#fff'}}>Rotor</div>
+      <div style={{position: 'absolute', left: X - 20, top: Y - 74, opacity: interpolate(a, [0.6, 1], [0, 1], lim), fontFamily: 'SF Pro RX7', fontWeight: 700, fontSize: 50, color: '#fff'}}>Rotor</div>
     </AbsoluteFill>
   );
 };
@@ -193,9 +193,9 @@ export const Rx7Teste: React.FC<{som?: boolean}> = ({som = true}) => {
   const t = useCurrentFrame() / FPS;
   const {width, height} = useVideoConfig();
   const carro = useCarro();
-  const [h] = useState(() => delayRender('Figtree'));
+  const [h] = useState(() => delayRender('SF Pro'));
   useEffect(() => {
-    new FontFace('Figtree RX7', `url(${staticFile('rx7/Figtree-Bold.ttf')})`, {weight: '700'}).load().then((f) => {document.fonts.add(f); continueRender(h);});
+    new FontFace('SF Pro RX7', `url(${staticFile('rx7/SFProDisplay-Bold.otf')})`, {weight: '700'}).load().then((f) => {document.fonts.add(f); continueRender(h);});
   }, [h]);
   return (
     <AbsoluteFill style={{background: '#050608'}}>
