@@ -44,10 +44,11 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 Aceleração e marcha lenta: ver "Sons recebidos" (são os que valem). A válvula veio da prévia em MP3 do Freesound; o WAV original exige login.
 Crédito para a descrição do vídeo: modelo 3D "Mazda RX-7" por wallon (Sketchfab, CC BY 4.0, modificado).
 
-## Falta
-1. Motor modelado em código (nenhum dos modelos baixados tem o cofre).
-2. Opcional: Soleil Bold (.otf/.ttf), se o dono tiver a licença.
-3. Antes do vídeo inteiro: teste de 5 s (carro + efeito raio-x) pra aprovar o visual.
+## Produção
+- Vídeo: composição `RX7` (`remotion/src/rx7/RX7.tsx`), 47,4 s. A narração acaba em 46,1 s e o ronco segue sozinho até o corte.
+- Motor em código: `remotion/src/rx7/motor.tsx`. Teste aprovado: composição `RX7-teste`.
+- Som: `node tools/som_rx7.mjs` (dentro de `remotion/`) gera `public/rx7/mix.wav`, que não vai pro Git. Rodar antes de renderizar.
+- Render: `npx remotion render RX7 out/rx7.mp4 --gl=angle --crf=17`. Capas: `RX7-capa-9x16` e `RX7-capa-3x4`.
 
 ## Sons recebidos
 Gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Risco de Content ID por ser áudio de vídeo de terceiro.

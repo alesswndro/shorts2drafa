@@ -14,19 +14,19 @@ export const T0 = 5.98; // segundo da narração onde o teste começa
 export const RX7_TESTE_DURATION = 152;
 const seg = (s: number) => s - T0;
 const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const PM: [number, number, number] = [0, 0.45, 1.1]; // centro do motor
+export const PM: [number, number, number] = [0, 0.45, 1.1]; // centro do motor
 
 // ───────── câmera ─────────
-const suave = Easing.bezier(0.6, 0, 0.2, 1);
-const cam = (t: number) => {
+export const suave = Easing.bezier(0.6, 0, 0.2, 1);
+export const cam = (t: number) => {
   const a = interpolate(t, [0, 2.6], [0, 1], lim);
   const b = interpolate(t, [2.1, 4.1], [0, 1], {...lim, easing: suave});
-  const c = interpolate(t, [4.1, 5.1], [0, 1], lim);
+  const c = interpolate(t, [4.1, 6.8], [0, 1.6], lim);
   const ang = 0.5 - 0.1 * a - 0.12 * b - 0.05 * c, d = 12.2 - 1.3 * a;
   const longe = new THREE.Vector3(Math.sin(ang) * d, 1.35 - 0.1 * a, Math.cos(ang) * d);
   const dp = 1.95 - 0.12 * c;
   const perto = new THREE.Vector3(PM[0] + Math.sin(ang) * dp, PM[1] + 0.2, PM[2] + Math.cos(ang) * dp);
-  const alvo = new THREE.Vector3(0.05, 0.3, 0.2).lerp(new THREE.Vector3(PM[0] + 0.04, PM[1] - 0.03, PM[2]), b);
+  const alvo = new THREE.Vector3(0.05, 0.3, 0.2).lerp(new THREE.Vector3(PM[0] - 0.055, PM[1] - 0.03, PM[2]), b);
   return {pos: longe.lerp(perto, b), alvo, fov: 30};
 };
 const Camera: React.FC<{t: number}> = ({t}) => {
@@ -43,7 +43,7 @@ const naTela = (p: THREE.Vector3, t: number, w: number, h: number) => {
 };
 
 // ───────── estúdio: softboxes compridos que desenham a lataria ─────────
-const Estudio: React.FC = () => {
+export const Estudio: React.FC = () => {
   const {gl, scene} = useThree();
   useMemo(() => {
     gl.localClippingEnabled = true;
@@ -78,7 +78,7 @@ const matVidro = (u: U, forca: number) => new THREE.ShaderMaterial({
       gl_FragColor=vec4(c,1.); }`,
 });
 
-const useCarro = () => {
+export const useCarro = () => {
   const [cena, setCena] = useState<THREE.Group | null>(null);
   const [h] = useState(() => delayRender('rx7-fd.glb', {timeoutInMilliseconds: 120000}));
   useEffect(() => {
@@ -124,10 +124,10 @@ const useCarro = () => {
   }, [cena]);
 };
 
-const S = 0.39; // unidades do GLB → metros
-const Posto: React.FC<{obj: THREE.Object3D}> = ({obj}) => <group scale={S} position={[0, -1.77 * S, -3.14 * S]}><primitive object={obj} /></group>;
+export const S = 0.39; // unidades do GLB → metros
+export const Posto: React.FC<{obj: THREE.Object3D}> = ({obj}) => <group scale={S} position={[0, -1.77 * S, -3.14 * S]}><primitive object={obj} /></group>;
 
-const Farois: React.FC<{a: number}> = ({a}) => (
+export const Farois: React.FC<{a: number}> = ({a}) => (
   <>{[-1, 1].map((x) => (
     <group key={x} position={[x * 0.62, 0.515, 1.965]}>
       <mesh scale={[1.5, 0.75, 0.6]}><sphereGeometry args={[0.03, 20, 14]} /><meshBasicMaterial color={new THREE.Color('#fff2dc').multiplyScalar(4 * a)} toneMapped={false} /></mesh>
@@ -136,7 +136,7 @@ const Farois: React.FC<{a: number}> = ({a}) => (
   ))}</>
 );
 
-type Carro = NonNullable<ReturnType<typeof useCarro>>;
+export type Carro = NonNullable<ReturnType<typeof useCarro>>;
 const Cena: React.FC<{t: number; c: Carro}> = ({t, c}) => {
   const {scene} = useThree();
   const nevoa = scene.fog as THREE.Fog | null;
@@ -179,12 +179,12 @@ const Indicacao: React.FC<{t: number}> = ({t}) => {
   const {width, height} = useVideoConfig();
   const a = interpolate(t, [seg(9.92), seg(9.92) + 0.35], [0, 1], {...lim, easing: Easing.out(Easing.cubic)});
   if (a <= 0) return null;
-  const [x, y] = naTela(new THREE.Vector3(PM[0] - 0.045, PM[1] + 0.055, PM[2] + Z_ROTOR[0] + 0.05), t, width, height);
-  const X = 250, Y = 480;
+  const [x, y] = naTela(new THREE.Vector3(PM[0] + 0.05, PM[1] + 0.062, PM[2] + Z_ROTOR[0] + 0.05), t, width, height);
+  const X = 850, Y = 480;
   return (
     <AbsoluteFill>
       <svg width={width} height={height}><circle cx={x} cy={y} r={7 * a} fill="#fff" /><path d={`M${x} ${y} L${x + (X - x) * a} ${y + (Y - y) * a}`} stroke="#fff" strokeWidth={2.5} /></svg>
-      <div style={{position: 'absolute', left: X - 130, top: Y - 74, opacity: interpolate(a, [0.6, 1], [0, 1], lim), fontFamily: 'Figtree RX7', fontWeight: 700, fontSize: 50, color: '#fff'}}>Rotor</div>
+      <div style={{position: 'absolute', left: X - 20, top: Y - 74, opacity: interpolate(a, [0.6, 1], [0, 1], lim), fontFamily: 'Figtree RX7', fontWeight: 700, fontSize: 50, color: '#fff'}}>Rotor</div>
     </AbsoluteFill>
   );
 };
