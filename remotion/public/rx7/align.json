@@ -1,5 +1,5 @@
 {
- "duration": 46.106,
+ "duration": 46.22,
  "voice": "Mateus - Brazilian Young Narrator (JWL4Gsr1uBONNeQF3VsB), eleven_v4",
  "words": [
   {
@@ -718,32 +718,32 @@
   },
   {
    "w": "Agora",
-   "start": 43.829,
-   "end": 44.04,
+   "start": 44.037,
+   "end": 44.18,
    "spk": "n"
   },
   {
    "w": "escuta",
-   "start": 44.08,
-   "end": 44.48,
+   "start": 44.22,
+   "end": 44.62,
    "spk": "n"
   },
   {
    "w": "isso...",
-   "start": 44.56,
-   "end": 45.36,
+   "start": 44.74,
+   "end": 45.42,
    "spk": "n"
   },
   {
    "w": "é",
-   "start": 45.44,
-   "end": 45.52,
+   "start": 45.5,
+   "end": 45.58,
    "spk": "n"
   },
   {
-   "w": "ele.",
-   "start": 45.6,
-   "end": 46.16,
+   "w": "ele!",
+   "start": 45.66,
+   "end": 46.3,
    "spk": "n"
   }
  ]

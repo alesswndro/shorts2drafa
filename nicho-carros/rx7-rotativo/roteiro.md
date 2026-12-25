@@ -4,7 +4,7 @@ Nicho novo: explicar o funcionamento de modelos específicos de carro, com o mod
 **Nada** do visual cartoon dos shorts "Nessa cidade" (sem adesivo, carimbo, balão, granulado, pulos). Estúdio escuro, luz de cinema, reflexos,
 câmera lenta e suave, indicações técnicas com linhas finas.
 
-- Narração pronta: `remotion/public/rx7/voz.mp3` (46,1 s), voz Mateus (ElevenLabs `JWL4Gsr1uBONNeQF3VsB`, eleven_v4).
+- Narração pronta: `remotion/public/rx7/voz.mp3` (46,2 s), voz Mateus (ElevenLabs `JWL4Gsr1uBONNeQF3VsB`, eleven_v4).
 - Tempo de cada palavra: `remotion/public/rx7/align.json`.
 - Música: tema do canal (`remotion/public/musica/tema-canal.mp3`), baixa. Ronco real do carro no fim, emendando no loop.
 
@@ -20,7 +20,7 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 > Esse aqui tem dois rotores, só um ponto três litros… e dois turbos. Resultado? Duzentos e oitenta cavalos.
 > Só que nem tudo são flores. Essas pontinhas aqui, as vedações de ápice, gastam. E o motor queima óleo de propósito pra lubrificar elas.
 > Por isso todo dono de RX-7 que se preze anda com um litro de óleo no porta-malas.
-> Agora escuta isso… é ele.
+> Agora escuta isso… é ele! (regravada com tom confiante, nada de sussurro)
 
 ## Cenas (tempos da narração real)
 | Tempo | Imagem | Som |
