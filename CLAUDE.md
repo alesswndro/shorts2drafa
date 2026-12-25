@@ -1,10 +1,55 @@
-# Regras do canal (shorts)
+# Canal de carros: regras e identidade
 
-- Música de fundo: SEMPRE `remotion/public/musica/tema-canal.mp3`. Nunca usar a trilha sintetizada do `sound.py` (o `sound.py` já usa o tema por padrão).
-- SFX baixos: −18 dB em relação à voz (padrão do `sound.py`).
-- Volume final: −17 dB de média.
-- Duração: no máximo ~40 s.
-- Capas: `<video>-9x16.png` e `<video>-3x4.png`.
-- Descrição vai no chat, separada em: título do Shorts, descrição do Shorts e descrição do TikTok.
-- A pergunta de comentário não é falada no vídeo (o dono fixa o comentário).
-- Usar o modelo R6 próprio; nunca o logo do Roblox.
+O canal agora é **só carros**: vídeos curtos mostrando como funciona um modelo específico, com o modelo 3D do próprio carro,
+sons reais e visual realista. Os nichos antigos (série do Rafa 2D e "Nessa cidade" com boneco R6) **acabaram**: não fazer mais
+vídeo nesses estilos nem usar as regras deles. O código antigo continua no repositório só como histórico.
+
+**Referência de tudo:** o vídeo do RX-7 (`nicho-carros/rx7-rotativo/roteiro.md`, código em `remotion/src/rx7/`).
+Todo vídeo novo copia esse jeito de fazer, a menos que o dono peça diferente.
+
+## Nome do canal
+Ainda não escolhido. Opções sugeridas: **Cofre Aberto** (preferida), Raio-X do Carro, Debaixo do Capô, 8 Mil Giros, Como Roda.
+Evitar marca de carro no nome e palavras saturadas ("Explica", "Curiosidades"). Conferir arroba livre no YouTube, TikTok e Instagram.
+
+## Fluxo de trabalho
+1. Propor o modelo de carro e o tema; o dono escolhe.
+2. Mandar **roteiro + decorrer do vídeo (tabela de cenas) ANTES de gerar a fala**. O dono revisa os fatos técnicos.
+3. Narração no ElevenLabs só depois de aprovado.
+4. Pedir/buscar materiais: modelo 3D (GLB, de preferência < ~300 mil triângulos), sons reais, referências.
+5. Teste de 5 s do visual antes do vídeo inteiro.
+6. Vídeo, capas (9x16 e 3x4) e descrição.
+
+## Roteiro e voz
+- Tom de conversa com amigo, próximo de quem assiste: "mano", "olha que esperto", "resultado?" em 2–3 pontos, sem exagero. Sem palavrão.
+- Gancho forte na 1ª frase (fato absurdo do carro). Final chamando o ronco ("Agora escuta isso… é ele!"), que emenda no loop.
+- Números técnicos sempre certos. Duração ~45 s (explicação pode passar um pouco dos 40 s).
+- Voz: **Mateus - Brazilian Young Narrator** (ElevenLabs `JWL4Gsr1uBONNeQF3VsB`, eleven_v4). **Nunca sussurrado**: nada de `[softly]`/`[whispering]`; no fim usar tom confiante.
+
+## Visual (nada de cara de animação feita por IA)
+- Estúdio escuro (fundo `#07080B`), luz de cinema, reflexos, câmera lenta e suave. Sem adesivo, carimbo, balão, granulado, pulos ou personagem cartoon.
+- **Assinatura:** a carroceria vira vidro (raio-x) e revela a peça explicada; mecanismo modelado em código com geometria real.
+- Indicações técnicas com linha fina e texto pequeno (SF Pro Medium). Números entram limpos.
+- Carro do RX-7: prata (`#a9afb6`, metálico, verniz) e pneu sem letreiro colorido.
+- Chão fosco (chão brilhante reflete a luz de trás como um clarão).
+
+## Legenda
+- **SF Pro Display Bold** (`remotion/public/rx7/SFProDisplay-Bold.otf`), branca, numa caixa preta translúcida (~60%) com cantos arredondados.
+- 2–4 palavras por vez, a ~68% da altura. Entra com fade curto, sem pulo e sem cor de destaque.
+
+## Identidade visual
+- Fonte: SF Pro Display (Bold nos títulos e legenda, Medium nos rótulos).
+- Cores: fundo quase preto `#07080B`; texto branco; destaque laranja de explosão `#FF5A36` (uma palavra por título);
+  linhas técnicas e contorno do raio-x azul frio `#7FB2FF`; rótulos pequenos cinza `#9AA3B2`.
+- Capa padrão: rótulo cinza pequeno em cima ("MAZDA RX-7 · MOTOR 13B"), título de 2 linhas com uma palavra em laranja,
+  carro em raio-x mostrando a peça do vídeo. Nome dos arquivos: `<video>-9x16.png` e `<video>-3x4.png`.
+- Logo (quando houver nome): nome em SF Pro Bold branco + símbolo de linha fina (ex.: capô aberto de lado). Foto de perfil: só o símbolo em laranja no preto.
+
+## Som
+- Música: tema do canal (`remotion/public/musica/tema-canal.mp3`), baixa. Nunca a trilha sintetizada.
+- Sons reais do carro (marcha lenta na abertura/raio-x, aceleração no fim). O ronco final é conteúdo: sobe quando a voz acaba.
+- SFX −18 dB em relação à voz; média final −17 dB. Mixagem do RX-7: `remotion/tools/som_rx7.mjs`.
+
+## Entrega
+- Descrição no chat, separada em: título do Shorts, descrição do Shorts, descrição do TikTok. Pergunta de comentário não é falada.
+- Dar crédito do modelo 3D na descrição quando a licença pedir (CC BY).
+- Commit e push no branch de trabalho; `*.mp4` não vai pro Git.
