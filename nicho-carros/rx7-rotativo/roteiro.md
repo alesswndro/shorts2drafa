@@ -9,7 +9,7 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 - Música: tema do canal (`remotion/public/musica/tema-canal.mp3`), baixa. Ronco real do carro no fim, emendando no loop.
 
 ## Legenda
-- Fonte **Soleil Bold** (o dono manda o .otf; sem o arquivo, usar Figtree Bold ou Outfit SemiBold).
+- Fonte **Soleil Bold** (o dono manda o .otf; por enquanto, **Figtree Bold**: `Figtree-Bold.ttf`).
 - Texto branco, caixa preta translúcida (~60%) com cantos arredondados, 2–4 palavras por vez, ~68% da altura.
 - Entra com fade curto. Sem pulo e sem cor de destaque.
 
@@ -34,11 +34,20 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 | 39–43,8 s | Porta-malas abre: o litro de óleo. | Porta-malas |
 | 43,8–46,2 s | Carro inteiro, conta-giros subindo a 8 mil, câmera girando. Corte seco no pico → loop. | Ronco subindo |
 
-## Falta (o dono manda / baixar com licença conferida)
-1. Fonte Soleil Bold (.otf/.ttf).
-2. Modelo 3D do RX-7 FD (1992–2002) em GLB, licença comercial, < ~300 mil triângulos. O motor é modelado em código.
-3. Sons limpos: marcha lenta, aceleração até giro alto, opcional válvula de alívio do turbo. Licença livre ou gravação própria.
-4. Antes do vídeo inteiro: teste de 5 s (carro + efeito raio-x) pra aprovar o visual.
+## Materiais (em `remotion/public/rx7/`)
+| Arquivo | O que é | Origem |
+|---|---|---|
+| `rx7-fd.glb` | RX-7 FD preto, 292.692 triângulos, 10 MB. Original com 361.450; só as rodas foram reduzidas, lataria intacta. Sem motor nem cofre. Vidro, faróis, rodas e lataria em peças separadas (materiais `Car_body`, `Glasswindow` etc.). | "Mazda RX-7", de wallon (realwallon), CC BY 4.0: https://sketchfab.com/3d-models/mazda-rx-7-45cb02e634ed477a9a04bb19813443f2 (baixado pelo espelho Objaverse, no Hugging Face) |
+| `valvula-alivio.mp3` | Turbo e válvula de alívio de um carro passando (não é RX-7), 1,6 s, com ganho de 26 dB. | "Turbo Spooling and Blow Off.WAV", de EwanPenman11, CC0: https://freesound.org/s/659544/ |
+| `Figtree-Bold.ttf` | Fonte da legenda (a Soleil é paga). | Figtree, de Erik Kennedy, OFL: https://github.com/erikdkennedy/figtree |
+
+Aceleração e marcha lenta: ver "Sons recebidos" (são os que valem). A válvula veio da prévia em MP3 do Freesound; o WAV original exige login.
+Crédito para a descrição do vídeo: modelo 3D "Mazda RX-7" por wallon (Sketchfab, CC BY 4.0, modificado).
+
+## Falta
+1. Motor modelado em código (nenhum dos modelos baixados tem o cofre).
+2. Opcional: Soleil Bold (.otf/.ttf), se o dono tiver a licença.
+3. Antes do vídeo inteiro: teste de 5 s (carro + efeito raio-x) pra aprovar o visual.
 
 ## Sons recebidos
 Gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Risco de Content ID por ser áudio de vídeo de terceiro.
