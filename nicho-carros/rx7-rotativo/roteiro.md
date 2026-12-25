@@ -9,7 +9,7 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 - Música: tema do canal (`remotion/public/musica/tema-canal.mp3`), baixa. Ronco real do carro no fim, emendando no loop.
 
 ## Legenda
-- Fonte **Soleil Bold** (o dono manda o .otf; por enquanto, **Figtree Bold**: `Figtree-Bold.ttf`).
+- Fonte **SF Pro Display Bold** (`remotion/public/rx7/SFProDisplay-Bold.otf`; Medium também disponível). Substitui a ideia da Soleil Bold. Antes: fonte **Soleil Bold** (o dono manda o .otf; por enquanto, **Figtree Bold**: `Figtree-Bold.ttf`).
 - Texto branco, caixa preta translúcida (~60%) com cantos arredondados, 2–4 palavras por vez, ~68% da altura.
 - Entra com fade curto. Sem pulo e sem cor de destaque.
 
