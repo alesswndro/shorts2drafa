@@ -22,7 +22,7 @@ import {CoverMT} from './meutempo/Cover';
 import {Repara, REP_DURATION} from './repara/REP';
 import {CoverREP} from './repara/Cover';
 import {CoverRX7Estudio} from './rx7/Cover';
-import {LogoPerfil, LogoPerfilBranco, LogoHorizontal, BannerYT, MarcaDagua} from './marca/Logo';
+import {LogoPerfil, LogoPerfilBranco, LogoHorizontal, BannerYT, MarcaDagua, MarcaDaguaQuadrada} from './marca/Logo';
 import {CardR6, BannerR6, CardRafa, BannerRafa, ELENCO_R6, ELENCO_RAFA} from './curso/Personagens';
 import {CoverALI} from './vouali/Cover';
 import {CoverENG} from './engole/Cover';
@@ -124,6 +124,7 @@ export const Root: React.FC = () => (
     <Composition id="Logo-perfil-branco" component={LogoPerfilBranco} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Logo-horizontal" component={LogoHorizontal} durationInFrames={1} fps={30} width={2000} height={700} />
     <Composition id="Logo-banner" component={BannerYT} durationInFrames={1} fps={30} width={2560} height={1440} />
+    <Composition id="Logo-marca-dagua-quadrada" component={MarcaDaguaQuadrada} durationInFrames={1} fps={30} width={600} height={600} />
     <Composition id="Logo-marca-dagua" component={MarcaDagua} durationInFrames={1} fps={30} width={600} height={160} />
     <Composition id="RX7-capa-estudio-9x16" component={CoverRX7Estudio} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="RX7-capa-estudio-3x4" component={CoverRX7Estudio} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />

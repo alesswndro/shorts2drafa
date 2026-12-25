@@ -98,3 +98,10 @@ export const MarcaDagua: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/** marca d'água quadrada pro YouTube (só o símbolo, fundo transparente) */
+export const MarcaDaguaQuadrada: React.FC = () => (
+  <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center'}}>
+    <Simbolo size={560} />
+  </AbsoluteFill>
+);
