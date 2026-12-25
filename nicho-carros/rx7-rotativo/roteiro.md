@@ -39,15 +39,16 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 |---|---|---|
 | `rx7-fd.glb` | RX-7 FD preto, 292.692 triângulos, 10 MB. Original com 361.450; só as rodas foram reduzidas, lataria intacta. Sem motor nem cofre. Vidro, faróis, rodas e lataria em peças separadas (materiais `Car_body`, `Glasswindow` etc.). | "Mazda RX-7", de wallon (realwallon), CC BY 4.0: https://sketchfab.com/3d-models/mazda-rx-7-45cb02e634ed477a9a04bb19813443f2 (baixado pelo espelho Objaverse, no Hugging Face) |
 | `valvula-alivio.mp3` | Turbo e válvula de alívio de um carro passando (não é RX-7), 1,6 s, com ganho de 26 dB. | "Turbo Spooling and Blow Off.WAV", de EwanPenman11, CC0: https://freesound.org/s/659544/ |
-| `Figtree-Bold.ttf` | Fonte da legenda (a Soleil é paga). | Figtree, de Erik Kennedy, OFL: https://github.com/erikdkennedy/figtree |
+| `SFProDisplay-Bold.otf`, `SFProDisplay-Medium.otf` | Fonte da legenda, dos rótulos e das capas (Bold). | Enviada pelo dono do canal. |
 
 Aceleração e marcha lenta: ver "Sons recebidos" (são os que valem). A válvula veio da prévia em MP3 do Freesound; o WAV original exige login.
 Crédito para a descrição do vídeo: modelo 3D "Mazda RX-7" por wallon (Sketchfab, CC BY 4.0, modificado).
 
-## Falta
-1. Motor modelado em código (nenhum dos modelos baixados tem o cofre).
-2. Opcional: Soleil Bold (.otf/.ttf), se o dono tiver a licença.
-3. Antes do vídeo inteiro: teste de 5 s (carro + efeito raio-x) pra aprovar o visual.
+## Produção
+- Vídeo: composição `RX7` (`remotion/src/rx7/RX7.tsx`), 47,4 s. A narração acaba em 46,2 s e o ronco segue sozinho até o corte.
+- Motor em código: `remotion/src/rx7/motor.tsx`. Teste aprovado: composição `RX7-teste`.
+- Som: `node tools/som_rx7.mjs` (dentro de `remotion/`) gera `public/rx7/mix.wav`, que não vai pro Git. Rodar antes de renderizar.
+- Render: `npx remotion render RX7 out/rx7.mp4 --gl=angle --crf=17`. Capas: `RX7-capa-9x16` e `RX7-capa-3x4`.
 
 ## Sons recebidos
 Gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Risco de Content ID por ser áudio de vídeo de terceiro.
