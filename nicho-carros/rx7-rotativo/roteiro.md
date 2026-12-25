@@ -41,4 +41,7 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 4. Antes do vídeo inteiro: teste de 5 s (carro + efeito raio-x) pra aprovar o visual.
 
 ## Sons recebidos
-- `remotion/public/rx7/sons/rx7-azul-vermelho.wav` (18 s) e `rx7-adesivado.wav` (10 s): gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Acelerações e passagens. `rx7-vermelho.wav` (2,85 s) é só o trecho do RX-7 vermelho (15,0–17,85 s do vídeo 1). `rx7-som3.wav` (10 s): terceiro vídeo, imagem gravou toda preta, só áudio. Risco de Content ID por ser áudio de vídeo de terceiro.
+Gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Risco de Content ID por ser áudio de vídeo de terceiro.
+- `remotion/public/rx7/sons/rx7-azul.wav` (13,9 s): RX-7 azul, acelerações e passagens. O trecho do carro vermelho foi tirado (o dono não quer usar).
+- `remotion/public/rx7/sons/rx7-adesivado.wav` (9,5 s): RX-7 adesivado.
+- `remotion/public/rx7/sons/rx7-som3.wav` (10 s): terceiro vídeo (a imagem gravou toda preta, só tem áudio).
