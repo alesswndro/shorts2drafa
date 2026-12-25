@@ -21,7 +21,10 @@ Evitar marca de carro no nome e palavras saturadas ("Explica", "Curiosidades"). 
 
 ## Roteiro e voz
 - Tom de conversa com amigo, próximo de quem assiste: "mano", "olha que esperto", "resultado?" em 2–3 pontos, sem exagero. Sem palavrão.
-- Gancho forte na 1ª frase (fato absurdo do carro). Final chamando o ronco ("Agora escuta isso… é ele!"), que emenda no loop.
+- Gancho forte na 1ª frase (fato absurdo do carro).
+- **CTA falado (a partir do 2º vídeo):** "Comenta aí qual carro você quer ver por aqui." Vai **antes** do ronco final, não depois,
+  pra não quebrar o loop. Ordem do fim: última informação → CTA → "Agora escuta isso… é ele!" → ronco → corte seco (loop).
+  Durante o ronco, o CTA fica escrito na tela (SF Pro Bold, discreto, em cima), já que nessa hora não tem legenda.
 - Números técnicos sempre certos. Duração ~45 s (explicação pode passar um pouco dos 40 s).
 - Voz: **Mateus - Brazilian Young Narrator** (ElevenLabs `JWL4Gsr1uBONNeQF3VsB`, eleven_v4). **Nunca sussurrado**: nada de `[softly]`/`[whispering]`; no fim usar tom confiante.
 
@@ -50,6 +53,6 @@ Evitar marca de carro no nome e palavras saturadas ("Explica", "Curiosidades"). 
 - SFX −18 dB em relação à voz; média final −17 dB. Mixagem do RX-7: `remotion/tools/som_rx7.mjs`.
 
 ## Entrega
-- Descrição no chat, separada em: título do Shorts, descrição do Shorts, descrição do TikTok. Pergunta de comentário não é falada.
+- Descrição no chat, separada em: título do Shorts, descrição do Shorts, descrição do TikTok. O comentário fixado repete o CTA ("Qual carro você quer ver por aqui?").
 - Dar crédito do modelo 3D na descrição quando a licença pedir (CC BY).
 - Commit e push no branch de trabalho; `*.mp4` não vai pro Git.
