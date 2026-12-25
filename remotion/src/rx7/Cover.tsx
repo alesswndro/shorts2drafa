@@ -79,7 +79,8 @@ export const Estudio: React.FC = () => <>
   </mesh>
 </>;
 
-export const CoverRX7: React.FC<{h: number}> = ({h}) => {
+/** capa alternativa: RX-7 azul inteiro no estúdio (a principal, com raio-x, está em RX7.tsx) */
+export const CoverRX7Azul: React.FC<{h: number}> = ({h}) => {
   const tall = h >= 1920;
   useSF();
   const car = useRX7();
