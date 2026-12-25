@@ -39,3 +39,6 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 2. Modelo 3D do RX-7 FD (1992–2002) em GLB, licença comercial, < ~300 mil triângulos. O motor é modelado em código.
 3. Sons limpos: marcha lenta, aceleração até giro alto, opcional válvula de alívio do turbo. Licença livre ou gravação própria.
 4. Antes do vídeo inteiro: teste de 5 s (carro + efeito raio-x) pra aprovar o visual.
+
+## Sons recebidos
+- `remotion/public/rx7/sons/rx7-azul-vermelho.wav` (18 s) e `rx7-adesivado.wav` (10 s): gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Acelerações e passagens. Risco de Content ID por ser áudio de vídeo de terceiro.
