@@ -20,14 +20,14 @@ const banda = (freq, q = 4) => {let l = 0, b = 0; return (t) => {const f = 2 * M
 const rms = (s, a = 0, z = DUR) => {const q = SR / 10 * 2, v = []; for (let i = Math.round(a * SR) * 2; i + q < z * SR * 2 && i + q < s.length; i += q) {let e = 0; for (let j = 0; j < q; j++) e += s[i + j] ** 2; v.push(e / q);} const m = Math.max(...v) * 1e-3, u = v.filter((x) => x > m); return Math.sqrt(u.reduce((x, y) => x + y, 0) / u.length);};
 
 const voz = bus(), mus = bus(), sfx = bus(), ronco = bus();
-poe(voz, le(P + 'voz.mp3'), 0, 0, 46.2, () => 1);
+poe(voz, le(P + 'voz.mp3'), 0, 0, 46.25, () => 1);
 poe(mus, le('public/musica/tema-canal.mp3'), 0, 0, DUR, curva([[0, 1], [44.6, 1], [45.6, 0.25], [46.4, 0]]));
 const lenta = le(P + 'sons/rx7-marcha-lenta.wav'), abafada = grave(lenta, 420), laco = 9.3; // 10 s de som, emendado
 for (let k = 0; k * laco < 24; k++) {
   poe(sfx, lenta, k * laco, 0.2, laco, curva([[0, 0], [0.15, 1], [6.7, 1], [8, 0]]));
   poe(sfx, abafada, k * laco, 0.2, laco, curva([[6.7, 0], [8, 1.7], [12.6, 1.7], [13.4, 0.7], [22, 0.6], [23.4, 0]]));
 }
-poe(sfx, lenta, 43.8, 1, 1.6, curva([[43.8, 0], [43.95, 1], [45, 1], [45.4, 0]]));
+poe(sfx, lenta, 43.95, 1, 1.5, curva([[43.95, 0], [44.1, 1], [45, 1], [45.4, 0]]));
 const v1 = banda((t) => 300 + 2600 * t, 2); gera(sfx, 6.73, 1.4, (t) => v1(t) * 0.5 * Math.sin(Math.PI * t / 1.4)); // varredura do raio-x
 for (const [t0, g] of [[18.86, 0.9], [20.905, 1], [21.716, 1], [22.527, 1.15]]) {const n = banda(() => 260, 1); gera(sfx, t0, 0.55, (t) => g * (Math.sin(2 * Math.PI * (52 * t + 60 * (1 - Math.exp(-t * 18)) / 18)) * Math.exp(-t * 7) + n(t) * 0.8 * Math.exp(-t * 14)));}
 const v2 = banda((t) => 900 + 700 * t, 9); gera(sfx, 26.2, 3.5, (t) => (v2(t) * 0.35 + 0.06 * Math.sin(2 * Math.PI * (1500 * t + 520 * t * t))) * Math.min(1, t / 2.2)); // turbo enchendo
@@ -36,10 +36,10 @@ const v3 = banda((t) => 2300 + 500 * Math.sin(t * 23), 22); gera(sfx, 34.95, 0.9
 gera(sfx, 36.95, 0.22, (t) => 0.4 * Math.sin(2 * Math.PI * (520 * t + 1500 * t * t)) * Math.exp(-t * 18)); // gota
 const v4 = banda(() => 900, 2); gera(sfx, 39.22, 0.25, (t) => (v4(t) * 1.1 + 0.7 * Math.sin(2 * Math.PI * 85 * t)) * Math.exp(-t * 26)); // trinco
 const v5 = banda((t) => 350 + 250 * t, 1.5); gera(sfx, 39.35, 1.6, (t) => v5(t) * 0.22 * Math.sin(Math.PI * t / 1.6)); // tampa subindo
-poe(ronco, le(P + 'sons/rx7-azul.wav'), 45.0, 8.7, 2.4, curva([[45, 0], [45.15, 0.16], [45.95, 0.2], [46.25, 0.85], [47.4, 1]]));
+poe(ronco, le(P + 'sons/rx7-azul.wav'), 45.0, 8.7, 2.4, curva([[45, 0], [45.15, 0.16], [46.05, 0.2], [46.35, 0.85], [47.4, 1]]));
 
 const vr = rms(voz), aj = (s, alvo, a, z) => {const g = vr * db(alvo) / rms(s, a, z); for (let i = 0; i < s.length; i++) s[i] *= g;};
-aj(mus, -9); aj(sfx, -18); aj(ronco, 0, 46.3, DUR);
+aj(mus, -9); aj(sfx, -18); aj(ronco, 0, 46.4, DUR);
 const mix = bus(); for (let i = 0; i < mix.length; i++) mix[i] = voz[i] + mus[i] + sfx[i] + ronco[i];
 const media = (s) => 20 * Math.log10(Math.sqrt(s.reduce((a, x) => a + x * x, 0) / s.length));
 const teto = db(-1.5); let g = db(-17 - media(mix)), out;

@@ -10,7 +10,7 @@ import {cam as camTeste, Carro, Estudio, Farois, PM, Posto, S, T0, useCarro} fro
 import {E, faseDe, FASES, Motor, posLado, R, W, Z_ROTOR} from './motor';
 
 const FPS = 30;
-export const RX7_DURATION = Math.round(47.4 * FPS); // a narração acaba em 46,1; o ronco grita sozinho até o corte
+export const RX7_DURATION = Math.round(47.4 * FPS); // a narração acaba em 46,2; o ronco grita sozinho até o corte
 const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 const sobe = (t: number, a: number, d = 0.5) => interpolate(t, [a, a + d], [0, 1], {...lim, easing: Easing.out(Easing.cubic)});
@@ -18,7 +18,7 @@ const vai = (t: number, a: number, b: number) => interpolate(t, [a, b], [0, 1], 
 const F = 'Figtree RX7';
 
 // cortes
-export const C = {farol: 2.52, capo: 4.12, raiox: T0, corte: 12.76, fases: 17.2, dois: 23.0, apice: 30.27, mala: 39.0, fim: 43.8};
+export const C = {farol: 2.52, capo: 4.12, raiox: T0, corte: 12.76, fases: 17.2, dois: 23.0, apice: 30.27, mala: 39.0, fim: 43.95};
 
 // ───────── giro: φ é a posição do lado 0 do rotor; o eixo gira 3x mais rápido ─────────
 const phi = (t: number) => {
@@ -208,7 +208,7 @@ const INI = [0, 3, 6, 7, 10, 12, 15, 19, 22, 26, 29, 31, 33, 36, 40, 44, 46, 49,
 const Legenda: React.FC<{t: number}> = ({t}) => {
   const ws = align.words;
   let i = -1; while (i + 1 < INI.length && t >= ws[INI[i + 1]].start - 0.03) i++;
-  if (i < 0 || t > 46.35) return null;
+  if (i < 0 || t > 46.5) return null;
   const a = INI[i], b = INI[i + 1] ?? ws.length;
   return (
     <div style={{position: 'absolute', top: '68%', width: '100%', display: 'flex', justifyContent: 'center', opacity: interpolate(t - ws[a].start + 0.03, [0, 0.12], [0, 1], lim)}}>
@@ -260,7 +260,7 @@ const Numeros: React.FC<{t: number}> = ({t}) => {
     </div>
   );
 };
-const giros = (t: number) => interpolate(t, [43.8, 44.95, 45.2, 47.2], [1, 1.1, 2.2, 8.3], lim);
+const giros = (t: number) => interpolate(t, [43.95, 44.95, 45.2, 47.2], [1, 1.1, 2.2, 8.3], lim);
 const ContaGiros: React.FC<{t: number}> = ({t}) => {
   if (t < C.fim) return null;
   const v = giros(t), a = sobe(t, C.fim + 0.1, 0.5), A = (k: number) => ((-210 + (k / 9) * 240) * Math.PI) / 180, P = (k: number, r: number) => [Math.cos(A(k)) * r, Math.sin(A(k)) * r];
