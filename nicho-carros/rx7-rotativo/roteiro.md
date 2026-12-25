@@ -44,4 +44,4 @@ câmera lenta e suave, indicações técnicas com linhas finas.
 Gravados da tela do vídeo "Mazda RX7 Compilation | Accelerations, Flames, Turbo Sounds" (canal 97robin97, YouTube). Risco de Content ID por ser áudio de vídeo de terceiro.
 - `remotion/public/rx7/sons/rx7-azul.wav` (13,9 s): RX-7 azul, acelerações e passagens. O trecho do carro vermelho foi tirado (o dono não quer usar).
 - `remotion/public/rx7/sons/rx7-adesivado.wav` (9,5 s): RX-7 adesivado.
-- `remotion/public/rx7/sons/rx7-som3.wav` (10 s): terceiro vídeo (a imagem gravou toda preta, só tem áudio).
+- `remotion/public/rx7/sons/rx7-marcha-lenta.wav` (10 s): marcha lenta, carro parado (abertura e raio-x).
