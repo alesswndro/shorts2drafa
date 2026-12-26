@@ -8,8 +8,14 @@ vídeo nesses estilos nem usar as regras deles. O código antigo continua no rep
 Todo vídeo novo copia esse jeito de fazer, a menos que o dono peça diferente.
 
 ## Nome do canal
-Ainda não escolhido. Opções sugeridas: **Cofre Aberto** (preferida), Raio-X do Carro, Debaixo do Capô, 8 Mil Giros, Como Roda.
-Evitar marca de carro no nome e palavras saturadas ("Explica", "Curiosidades"). Conferir arroba livre no YouTube, TikTok e Instagram.
+**8 Mil Giros**: arroba `@oitomilgiros` (YouTube e TikTok já garantidos; Instagram pegar se estiver livre).
+Kit do logo em `marca/8-mil-giros/` (código em `remotion/src/marca/Logo.tsx`, composições `Logo8-*`):
+- Símbolo: conta-giros de linha fina, branco, com a faixa vermelha e o ponteiro em laranja `#FF5A36`.
+- Foto de perfil: `logo-perfil-branco.png` (símbolo branco + laranja no preto).
+- Marca d'água do YouTube: `logo-marca-dagua-quadrada.png` (só o símbolo, transparente).
+- Logo horizontal, banner do YouTube (2560×1440) e marca d'água comprida.
+- Nome escrito: "8 Mil" em SF Pro Bold branco, "GIROS" em SF Pro Medium cinza espaçado.
+O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só como histórico.
 
 ## Fluxo de trabalho
 1. Propor o modelo de carro e o tema; o dono escolhe.
@@ -45,7 +51,6 @@ Evitar marca de carro no nome e palavras saturadas ("Explica", "Curiosidades"). 
   linhas técnicas e contorno do raio-x azul frio `#7FB2FF`; rótulos pequenos cinza `#9AA3B2`.
 - Capa padrão: rótulo cinza pequeno em cima ("MAZDA RX-7 · MOTOR 13B"), título de 2 linhas com uma palavra em laranja,
   carro em raio-x mostrando a peça do vídeo. Nome dos arquivos: `<video>-9x16.png` e `<video>-3x4.png`.
-- Logo (quando houver nome): nome em SF Pro Bold branco + símbolo de linha fina (ex.: capô aberto de lado). Foto de perfil: só o símbolo em laranja no preto.
 
 ## Som
 - Música: tema do canal (`remotion/public/musica/tema-canal.mp3`), baixa. Nunca a trilha sintetizada.
