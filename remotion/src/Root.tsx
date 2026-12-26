@@ -122,10 +122,13 @@ export const Root: React.FC = () => (
     <Composition id="REPARA" component={Repara} durationInFrames={REP_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Logo-perfil" component={LogoPerfil} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Logo-perfil-branco" component={LogoPerfilBranco} durationInFrames={1} fps={30} width={1080} height={1080} />
-    <Composition id="Logo-horizontal" component={LogoHorizontal} durationInFrames={1} fps={30} width={2000} height={700} />
-    <Composition id="Logo-banner" component={BannerYT} durationInFrames={1} fps={30} width={2560} height={1440} />
+    <Composition id="Logo-horizontal" component={LogoHorizontal} defaultProps={{n: 'redline' as const}} durationInFrames={1} fps={30} width={2000} height={700} />
+    <Composition id="Logo-banner" component={BannerYT} defaultProps={{n: 'redline' as const}} durationInFrames={1} fps={30} width={2560} height={1440} />
+    <Composition id="Logo8-horizontal" component={LogoHorizontal} defaultProps={{n: '8mil' as const}} durationInFrames={1} fps={30} width={2000} height={700} />
+    <Composition id="Logo8-banner" component={BannerYT} defaultProps={{n: '8mil' as const}} durationInFrames={1} fps={30} width={2560} height={1440} />
+    <Composition id="Logo8-marca-dagua" component={MarcaDagua} defaultProps={{n: '8mil' as const}} durationInFrames={1} fps={30} width={600} height={160} />
     <Composition id="Logo-marca-dagua-quadrada" component={MarcaDaguaQuadrada} durationInFrames={1} fps={30} width={600} height={600} />
-    <Composition id="Logo-marca-dagua" component={MarcaDagua} durationInFrames={1} fps={30} width={600} height={160} />
+    <Composition id="Logo-marca-dagua" component={MarcaDagua} defaultProps={{n: 'redline' as const}} durationInFrames={1} fps={30} width={600} height={160} />
     <Composition id="RX7-capa-estudio-9x16" component={CoverRX7Estudio} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="RX7-capa-estudio-3x4" component={CoverRX7Estudio} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="REP-capa-9x16" component={CoverREP} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
