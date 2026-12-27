@@ -70,3 +70,16 @@ Cortes em `remotion/public/p911/sons/` (frequência medida: 6 cilindros, 3 explo
 - `992-marcha-lenta-2.wav` (6,1 s): marcha lenta ~1600 rpm (gravação 3).
 - `992-acelerada.wav` (7,2 s): uma acelerada parado até ~4800 rpm e volta (gravação 3).
 - `992-aceleradas-seguidas.wav` (15,1 s): várias aceleradas seguidas (gravação 2).
+
+## Decisões e estado (para continuar no terminal do PC)
+- Cor: **amarelo original do modelo** (Racing Yellow, material `car_vpnt_911992Carrera4S`), com verniz; pinças amarelas originais.
+- Orientação do GLB: frente em +Z, traseira em −Z (o material de motor fica em −Z). O GLB vem minúsculo (~0,045 de comprimento): normalizar pra 4,52 m.
+- Vidro (`car_vgla…`) usa transmission: no render por software trocar por transparente (opacity ~0,35), como no RX-7.
+- Motor boxer em código: `remotion/src/p911/boxer.tsx` (componente `Boxer`, em metros, virabrequim em Z, curso 76,4 mm, pistões opostos
+  indo e voltando juntos, 2 turbos atrás). Ainda não testado em cena. Posição sugerida: centro ~0,32 m atrás do eixo traseiro, y ≈ 0,42.
+- Prévia do modelo em 4 vistas: composição `P911-previa` (`remotion/src/p911/Previa.tsx`).
+- **Teste de 5 s (próximo passo):** trecho 0–5,2 s da fala ("Mano, esse carro tem o motor no lugar errado: atrás do eixo traseiro.
+  E foi isso que fez dele uma lenda."). Escuro, só detalhes da traseira de perto (roda traseira, grade do motor) com uma luz varrendo;
+  em "atrás do eixo traseiro" (2,9–4,3 s) a traseira vira vidro (raio-x só de −Z até perto da cabine; rodas continuam sólidas),
+  aparece o boxer atrás do eixo, linha fina azul no eixo com o rótulo "EIXO TRASEIRO". O carro inteiro não aparece.
+  Copiar estúdio, shader de vidro, legenda e piso refletido de `remotion/src/rx7/Teste.tsx`. Som: `voz.mp3` + `992-marcha-lenta.wav` baixo + tema do canal.
