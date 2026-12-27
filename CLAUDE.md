@@ -28,9 +28,10 @@ O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só com
 ## Roteiro e voz
 - Tom de conversa com amigo, próximo de quem assiste: "mano", "olha que esperto", "resultado?" em 2–3 pontos, sem exagero. Sem palavrão.
 - Gancho forte na 1ª frase (fato absurdo do carro).
-- **CTA falado (a partir do 2º vídeo):** "Comenta aí qual carro você quer ver por aqui." Vai **antes** do ronco final, não depois,
-  pra não quebrar o loop. Ordem do fim: última informação → CTA → "Agora escuta isso… é ele!" → ronco → corte seco (loop).
-  Durante o ronco, o CTA fica escrito na tela (SF Pro Bold, discreto, em cima), já que nessa hora não tem legenda.
+- **CTA (a partir do 2º vídeo): formato "adivinha o carro".** O carro não é citado nem mostrado inteiro até a revelação
+  (só mecanismo, detalhes de perto e sombra). Logo antes de revelar: "Mas antes de eu falar qual é: comenta aí qual carro você acha que é."
+  (~3 s, com "Qual carro é esse?" escrito no alto). Um pedido só na fala. Ordem do fim: pistas → CTA → revelação → "Agora escuta isso… é ele!"
+  → ronco → corte seco (loop). Durante o ronco fica escrito em cima, discreto: "Comenta qual carro você quer ver".
 - Números técnicos sempre certos. Duração ~45 s (explicação pode passar um pouco dos 40 s).
 - Voz: **Mateus - Brazilian Young Narrator** (ElevenLabs `JWL4Gsr1uBONNeQF3VsB`, eleven_v4). **Nunca sussurrado**: nada de `[softly]`/`[whispering]`; no fim usar tom confiante.
 
