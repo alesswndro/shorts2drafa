@@ -43,7 +43,21 @@ foguete 25,2–28,5 · pêndulo 28,8–35,7 · porta-malas/Fusca 36,0–42,2 · 
 | 43–46 s | Revelação: a luz acende, carro inteiro girando no estúdio, rótulo "PORSCHE 911 · 992". | Ronco começando |
 | 46–49 s | "Agora escuta isso… é ele!" → ronco sobe, corte seco no pico (loop). Escrito em cima: "Comenta qual carro você quer ver". | Ronco |
 
+## Materiais (em `remotion/public/p911/`)
+| Arquivo | O que é | Origem e licença |
+|---|---|---|
+| `911-992.glb` | 911 Carrera 4S (992) 2020 com aerokit, preto, 294.668 triângulos, 10,7 MB, em escala real (metros), frente em +Z. | "Porsche 911 C4S 2020 Aerokit", de JK3Dstudios (JK3Dstudio), **CC BY 4.0**: https://sketchfab.com/3d-models/porsche-911-c4s-2020-aerokit-ee69c474a1cc4085944cde4cb7ae87db (baixado pelo espelho Objaverse, no Hugging Face) |
+
+- Modificado: original com 323.216 triângulos; só o interior foi reduzido, lataria intacta. Rodas separadas e materiais renomeados.
+- Materiais: `Carroceria`, `Vidros`, `Farois_lanternas_vidro`, `Pneus`, `Rodas`, `Metais`, `Plasticos`, `Interior`, `Assoalho`, `Espelhos`, `Detalhes`.
+- Rodas: nós `Roda_DE`, `Roda_DD`, `Roda_TE`, `Roda_TD` (dianteira/traseira, esquerda/direita), com o centro no eixo: girar em X. As pinças ficam paradas.
+- Atenção: tem aerofólio fixo do aerokit, placas e o emblema "911 Carrera 4S" atrás (esconder antes da revelação). Não tem motor.
+- O capô dianteiro faz parte da lataria: para a cena do porta-malas precisa ser recortado em código. O aerofólio é uma malha solta dentro de `Carroceria`; dá para separar se quiser o 911 sem ele.
+- Crédito para a descrição do vídeo: modelo 3D "Porsche 911 C4S 2020 Aerokit" por JK3Dstudios (Sketchfab, CC BY 4.0, modificado).
+
 ## Materiais que faltam
-- **Modelo 3D do 911 (992)** em GLB, de preferência < 300 mil triângulos, com carroceria, vidro e rodas em peças separadas.
-- **Sons reais de um 992 Carrera/Carrera S** (biturbo, não GT3, que é aspirado e soa diferente): marcha lenta parada e uma aceleração forte.
+- **Sons reais de um 992 Carrera/Carrera S** (biturbo, não GT3, que é aspirado e soa diferente): marcha lenta parada e uma aceleração forte. Busca de 26/12/2026: nenhum gratuito confirmado como 992. Opções:
+  - Pago, 992 Carrera S 2020 de verdade: "A Modest Porsche", da Steamboat Sound: https://www.asoundeffect.com/sound-library/a-modest-porsche-2020-911-992-carrera-s/ (royalty-free; conferir preço e licença na página).
+  - Grátis, geração não informada: "vehicle car porsche 911 revving engine motor boxer", de jerry.berumen, CC BY 4.0, 52,6 s: https://freesound.org/s/772802/ (o WAV exige login).
+  - Descartado: "porsche 911 carrera s autobahn", de mrpeet: é de 2011 e a licença proíbe uso comercial (CC BY-NC).
 - Motor boxer: modelado em código (como o rotativo do RX-7).
