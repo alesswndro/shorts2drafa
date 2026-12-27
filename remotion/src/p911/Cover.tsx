@@ -21,11 +21,13 @@ const Cena: React.FC<{c: Carro; h: number; misterio: boolean}> = ({c, h, misteri
   scene.environmentIntensity = 0.9; scene.environmentRotation.set(0, 0.25, 0);
   if (scene.fog) {(scene.fog as THREE.Fog).near = 24; (scene.fog as THREE.Fog).far = 46;}
   c.corte.constant = -w; c.u.uW.value = w; c.u.uF.value = misterio ? 0.62 : 0.5; c.u.uB.value = misterio ? 0 : 0.8; c.u.uE.value = 0; c.u.uS.value = 0; c.pinca.color.copy(c.pincaCor).multiplyScalar(0.5);
+  // no vidro, as pinças do lado de lá parecem peças amarelas soltas atrás do motor e na cabine
+  [c.solido, c.solidoR].forEach((r) => r.traverse((o) => {if (/Calipers00_(Rear|Front)Right/.test(o.name)) o.visible = !misterio;}));
   const m = <><group position={[PM.x, PM.y + 0.03, PM.z - 0.05]} scale={1.18}><Boxer ang={-2.2} /></group><group position={EIXO}><EixoTraseiro giro={0} /></group></>;
   return (
     <>
       <primitive object={c.solido} /><primitive object={c.vidro} />{m}
-      <group scale={[1, -1, 1]}><primitive object={c.solidoR} />{m}</group>
+      <group scale={[1, -1, 1]}><primitive object={c.solidoR} />{!misterio && m}</group>
       <mesh rotation={[-Math.PI / 2, 0, 0]} renderOrder={2} position={[0, 0.001, 0]}><planeGeometry args={[140, 140]} /><meshLambertMaterial color="#07080a" transparent opacity={0.97} /></mesh>
       <pointLight position={[0.7, 1.25, -2.6]} intensity={5} color="#ffe2c0" distance={4} />
       <pointLight position={[-0.9, 0.9, -1.9]} intensity={2.4} color="#a8ccff" distance={3} />
