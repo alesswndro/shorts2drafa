@@ -83,3 +83,8 @@ Cortes em `remotion/public/p911/sons/` (frequência medida: 6 cilindros, 3 explo
   em "atrás do eixo traseiro" (2,9–4,3 s) a traseira vira vidro (raio-x só de −Z até perto da cabine; rodas continuam sólidas),
   aparece o boxer atrás do eixo, linha fina azul no eixo com o rótulo "EIXO TRASEIRO". O carro inteiro não aparece.
   Copiar estúdio, shader de vidro, legenda e piso refletido de `remotion/src/rx7/Teste.tsx`. Som: `voz.mp3` + `992-marcha-lenta.wav` baixo + tema do canal.
+- **Teste de 5 s: feito, esperando o dono aprovar.** Composição `P911-teste` (`remotion/src/p911/Teste.tsx`), 5,33 s (vai até "E foi isso").
+  Render: `npx remotion render P911-teste out/911-teste.mp4 --gl=angle --crf=16`. Som: `node tools/som_911_teste.mjs` → `mix-teste.wav`.
+- `boxer.tsx` refeito: a fase dos pistões estava invertida em relação ao virabrequim; agora as manivelas opostas ficam a 180°. Turbo reaproveitado do RX-7.
+  Posição usada: centro do motor em (0; 0,36; −1,63), eixo traseiro em (0; 0,354; −1,203). `EixoTraseiro` = câmbio em vidro, diferencial e semi-árvores.
+- Escondidos em código até a revelação: brasão do cubo das rodas de trás (tampa lisa) e letreiro traseiro (`semLetreiro`).

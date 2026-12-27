@@ -23,6 +23,7 @@ import {Repara, REP_DURATION} from './repara/REP';
 import {CoverREP} from './repara/Cover';
 import {CoverRX7Estudio} from './rx7/Cover';
 import {Previa911} from './p911/Previa';
+import {P911Teste, P911_TESTE_DURATION} from './p911/Teste';
 import {LogoPerfil, LogoPerfilBranco, LogoHorizontal, BannerYT, MarcaDagua, MarcaDaguaQuadrada} from './marca/Logo';
 import {CardR6, BannerR6, CardRafa, BannerRafa, ELENCO_R6, ELENCO_RAFA} from './curso/Personagens';
 import {CoverALI} from './vouali/Cover';
@@ -122,6 +123,7 @@ export const Root: React.FC = () => (
     <Composition id="MT-capa-3x4" component={CoverMT} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="REPARA" component={Repara} durationInFrames={REP_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="P911-previa" component={Previa911} durationInFrames={1} fps={30} width={2000} height={1120} />
+    <Composition id="P911-teste" component={P911Teste} defaultProps={{som: true}} durationInFrames={P911_TESTE_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Logo-perfil" component={LogoPerfil} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Logo-perfil-branco" component={LogoPerfilBranco} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Logo-horizontal" component={LogoHorizontal} defaultProps={{n: 'redline' as const}} durationInFrames={1} fps={30} width={2000} height={700} />

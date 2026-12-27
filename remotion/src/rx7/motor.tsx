@@ -138,7 +138,7 @@ const caracol = (saida: number, sentido: 1 | -1) => {
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setIndex(idx); g.rotateZ(saida); g.computeVertexNormals();
   return g;
 };
-const Turbo: React.FC<{p: [number, number, number]; giro: number}> = ({p, giro}) => {
+export const Turbo: React.FC<{p: [number, number, number]; giro: number}> = ({p, giro}) => {
   const g = useMemo(() => ({
     frio: caracol(0.9, 1), quente: caracol(-2.2, -1),
     boca: new THREE.LatheGeometry([[0.0255, -0.012], [0.0255, 0.018], [0.029, 0.03], [0.0315, 0.031], [0.0315, 0.026], [0.029, 0.012], [0.029, -0.012]].map(([x, y]) => new THREE.Vector2(x, y)), 48).rotateX(Math.PI / 2),
