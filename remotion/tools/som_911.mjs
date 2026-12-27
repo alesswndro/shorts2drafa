@@ -26,7 +26,8 @@ const lenta = le(P + 'sons/992-marcha-lenta.wav'), abafada = grave(lenta, 420), 
 const laca = (s, de, ate, g, d = sfx) => {for (let k = 0; de + k * laco < ate; k++) poe(d, s, de + k * laco, 0.3, Math.min(laco, ate - de - k * laco), g);};
 // marcha lenta: aberta nos detalhes do começo; depois vira a cama, abafada e bem baixa, por baixo de toda a explicação
 laca(lenta, 0, 6.9, curva([[0, 0], [0.12, 1], [2.62, 1], [3.6, 0.3], [6.9, 0.3]]));
-laca(abafada, 2.6, 46.7, curva([[2.6, 0], [3.6, 1], [46.3, 1], [46.7, 0]]), cama);
+// o motor aparece de 2,6 a 25,2 s (raio-x, boxer, números): ali a cama sobe ~5 dB
+laca(abafada, 2.6, 46.7, curva([[2.6, 0], [3.6, 1.8], [24.8, 1.8], [25.8, 1], [46.3, 1], [46.7, 0]]), cama);
 // clique de encaixe: quando cada rótulo ou número entra na tela
 const clique = (em) => {const b = banda(() => 3200, 3); gera(sfx, em, 0.06, (t) => (b(t) * 0.9 + 0.35 * Math.sin(2 * Math.PI * 2400 * t)) * Math.exp(-t * 90));
   const b2 = banda(() => 1400, 3); gera(sfx, em + 0.035, 0.05, (t) => b2(t) * 0.5 * Math.exp(-t * 110));};
@@ -48,13 +49,12 @@ const v7 = banda(() => 1800, 1.5); gera(sfx, 46.46, 0.2, (t) => (v7(t) * 0.8 + 0
 // partida: o arranque começa com a luz e o motor pega junto de "911"; depois fica na marcha lenta até o ronco
 poe(partida, le(P + 'sons/992-partida.wav'), 46.36, 0, 3.15, curva([[46.36, 1.6], [47.25, 1.6], [47.4, 1], [48.0, 0.7], [49.1, 0.55], [49.5, 0]]));
 poe(partida, lenta, 49.05, 0.3, 2.75, curva([[49.05, 0], [49.5, 0.6], [51.3, 0.6], [51.8, 0]]));
-// ronco: subida até o pico de giro (4,5 s da gravação), nivelado pra crescer até o corte
-poe(ronco, le(P + 'sons/992-acelerada.wav'), 51.4, 1.55, 3.0, () => 1);
-{const e = new Float32Array(N), k = 1 - Math.exp(-1 / (0.12 * SR)); let a = 0; for (let i = 0; i < N; i++) {a += k * ((ronco[i * 2] ** 2 + ronco[i * 2 + 1] ** 2) / 2 - a); e[i] = Math.sqrt(a);}
-  const g = curva([[51.4, 0], [51.6, 0.16], [52.15, 0.22], [52.5, 0.7], [54.4, 1.1]]); for (let i = Math.round(51.4 * SR); i < N; i++) {const w = g(i / SR) * 0.2 / Math.max(0.03, e[Math.min(N - 1, i + 2400)]); ronco[i * 2] *= w; ronco[i * 2 + 1] *= w;}}
-
+// ronco: as aceleradas seguidas. Uma no respiro entre "escuta isso" e "é ele!", e duas depois, cortando seco no pico da última (loop)
+const acel = le(P + 'sons/992-aceleradas-seguidas.wav');
+poe(ronco, acel, 51.13, 2.85, 1.25, curva([[51.13, 0.75], [52.0, 0.75], [52.38, 0.3]]));
+poe(ronco, acel, 52.23, 9.3, 2.17, curva([[52.23, 0.8], [53.0, 0.85], [53.95, 1.0], [54.2, 2.0], [54.4, 2.2]]));
 const vr = rms(voz), aj = (s, alvo, a, z) => {const g = vr * db(alvo) / rms(s, a, z); for (let i = 0; i < s.length; i++) s[i] *= g;};
-aj(cama, -24, 3.6, 46.3); aj(sfx, -18); aj(partida, -9, 47.3, 49); aj(ronco, 0, 52.5, DUR);
+aj(cama, -24, 26, 46.3); aj(sfx, -18); aj(partida, -9, 47.3, 49); aj(ronco, 0, 52.5, DUR);
 const mix = bus(); for (let i = 0; i < mix.length; i++) mix[i] = voz[i] + cama[i] + sfx[i] + partida[i] + ronco[i];
 const media = (s) => 20 * Math.log10(Math.sqrt(s.reduce((a, x) => a + x * x, 0) / s.length));
 const teto = db(-1.5); let g = db(-17 - media(mix)), out;
@@ -67,4 +67,4 @@ for (let k = 0; k < 6; k++) { // limitador com antecipação de 2 ms
 const b = Buffer.alloc(44 + out.length * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + out.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(2, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 4, 28); b.writeUInt16LE(4, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(out.length * 2, 40);
 out.forEach((x, i) => b.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(x * 32767))), 44 + i * 2)); fs.writeFileSync(P + 'mix.wav', b); fs.rmSync(tmp, {recursive: true});
 const d = (x) => (20 * Math.log10(x)).toFixed(1);
-console.log(`voz ${d(vr)} dB | cama ${d(rms(cama, 3.6, 46.3) / vr)} | sfx ${d(rms(sfx) / vr)} | média ${media(out).toFixed(1)} dB | pico ${d(out.reduce((a, x) => Math.max(a, Math.abs(x)), 0))} dB`);
+console.log(`voz ${d(vr)} dB | cama ${d(rms(cama, 26, 46.3) / vr)} (motor ${d(rms(cama, 4, 24.5) / vr)}) | sfx ${d(rms(sfx) / vr)} | média ${media(out).toFixed(1)} dB | pico ${d(out.reduce((a, x) => Math.max(a, Math.abs(x)), 0))} dB`);
