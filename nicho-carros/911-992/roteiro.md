@@ -47,3 +47,11 @@ foguete 25,2–28,5 · pêndulo 28,8–35,7 · porta-malas/Fusca 36,0–42,2 · 
 - **Modelo 3D do 911 (992)** em GLB, de preferência < 300 mil triângulos, com carroceria, vidro e rodas em peças separadas.
 - **Sons reais de um 992 Carrera/Carrera S** (biturbo, não GT3, que é aspirado e soa diferente): marcha lenta parada e uma aceleração forte.
 - Motor boxer: modelado em código (como o rotativo do RX-7).
+
+## Sons recebidos (do dono, 3 gravações de tela sem imagem)
+Cortes em `remotion/public/p911/sons/` (frequência medida: 6 cilindros, 3 explosões por volta → Hz × 20 = rpm):
+- `992-partida.wav` (3,2 s): partida a frio (gravação 1).
+- `992-marcha-lenta.wav` (8,4 s): marcha lenta acelerada de motor frio, ~1500 rpm, estável (gravação 1). Abertura e raio-x.
+- `992-marcha-lenta-2.wav` (6,1 s): marcha lenta ~1600 rpm (gravação 3).
+- `992-acelerada.wav` (7,2 s): uma acelerada parado até ~4800 rpm e volta (gravação 3).
+- `992-aceleradas-seguidas.wav` (15,1 s): várias aceleradas seguidas (gravação 2).
