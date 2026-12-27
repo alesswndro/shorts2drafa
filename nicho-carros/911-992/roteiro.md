@@ -94,6 +94,7 @@ Cortes em `remotion/public/p911/sons/` (frequência medida: 6 cilindros, 3 explo
 - Som: `node tools/som_911.mjs` (dentro de `remotion/`) gera `public/p911/mix.wav`, que não vai pro Git. Rodar antes de renderizar.
   Pneu, turbo, capô e cliques de luz são sintetizados; motor, partida e ronco são as gravações do dono.
 - Render: `npx remotion render P911 out/911-992.mp4 --gl=angle --crf=17`. Capas: `P911-capa-9x16` e `P911-capa-3x4` → `911-992-9x16.png` e `911-992-3x4.png`.
+- Capas de mistério (sem o nome, carro todo em raio-x): `P911-capa-misterio-9x16` e `P911-capa-misterio-3x4` → `911-992-misterio-*.png`.
 - Cena a mais, fora da tabela: raio-x com "MOTOR" atrás e "PORTA-MALAS" na frente, na fala do carro popular (38,5–42,5 s).
 - Cuidado: não usar `<primitive>` direto pra modelo que aparece em mais de uma cena; o R3F esvazia o objeto ao desmontar. Usar o `Obj` de `P911.tsx`.
 - Pendente antes de publicar: a licença do modelo 3D (CC BY-NC-SA) não permite uso comercial.

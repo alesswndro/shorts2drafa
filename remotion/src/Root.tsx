@@ -128,6 +128,8 @@ export const Root: React.FC = () => (
     <Composition id="P911" component={P911} defaultProps={{som: true}} durationInFrames={P911_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="P911-capa-9x16" component={Cover911} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="P911-capa-3x4" component={Cover911} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
+    <Composition id="P911-capa-misterio-9x16" component={Cover911} defaultProps={{h: 1920, misterio: true}} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="P911-capa-misterio-3x4" component={Cover911} defaultProps={{h: 1440, misterio: true}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="P911-teste" component={P911Teste} defaultProps={{som: true}} durationInFrames={P911_TESTE_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Logo-perfil" component={LogoPerfil} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Logo-perfil-branco" component={LogoPerfilBranco} durationInFrames={1} fps={30} width={1080} height={1080} />
