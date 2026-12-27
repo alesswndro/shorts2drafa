@@ -45,7 +45,7 @@ export const Cover911: React.FC<{h: number}> = ({h}) => {
       </ThreeCanvas>}
       <svg width={1080} height={h} style={{position: 'absolute'}}><path d={`M${P(1.25)} L${P(-1.25)}`} stroke="#7FB2FF" strokeWidth={4} strokeDasharray="24 10 5 10" /></svg>
       <AbsoluteFill style={{alignItems: 'center', paddingTop: alto ? 270 : 90}}>
-        <div style={{fontWeight: 500, fontSize: 40, letterSpacing: 10, color: '#9AA3B2'}}>PORSCHE 911 · 992</div>
+        <div style={{fontWeight: 500, fontSize: 40, letterSpacing: 10, color: '#9AA3B2'}}>MOTOR BOXER · 6 CILINDROS</div>
         <div style={{marginTop: 24, fontWeight: 700, fontSize: alto ? 146 : 136, lineHeight: 0.98, letterSpacing: -4, color: '#fff', textAlign: 'center'}}>Motor no lugar<br /><span style={{color: '#FF5A36'}}>errado.</span></div>
       </AbsoluteFill>
     </AbsoluteFill>
