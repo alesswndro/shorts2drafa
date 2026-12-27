@@ -3,7 +3,7 @@
 Formato novo: **adivinha o carro**. O nome não é falado nem mostrado até a revelação; o CTA pede o chute logo antes de revelar.
 Visual, legenda, voz e som seguem o vídeo do RX-7 (ver `CLAUDE.md`).
 
-## Narração (RASCUNHO, aguardando aprovação)
+## Narração (aprovada)
 > Mano, esse carro tem o motor no lugar errado: atrás do eixo traseiro. E foi isso que fez dele uma lenda.
 > É um boxer: seis cilindros deitados, três de cada lado, os pistões indo e voltando juntos, igual os punhos de um boxeador.
 > E olha que esperto: deitado, o motor fica lá embaixo e o carro gruda no chão. Três litros, dois turbos, e a versão S passa dos quatrocentos e cinquenta cavalos.
@@ -14,7 +14,11 @@ Visual, legenda, voz e som seguem o vídeo do RX-7 (ver `CLAUDE.md`).
 > É o Porsche 911. Geração 992.
 > Agora escuta isso… é ele!
 
-~140 palavras ≈ 50 s no ritmo do Mateus (o RX-7 teve 124 palavras em 46 s).
+Arquivos em `remotion/public/p911/`: `voz.mp3` (52,2 s, pausas encurtadas; `voz-bruta.mp3` é o original de 54 s),
+`align.json` (tempo de cada palavra; "911", "992" e "450" já em número pra legenda).
+
+Tempos reais das frases: gancho 0–6,7 · boxer 6,9–14,4 · "olha que esperto" 14,7–19,5 · números 19,8–24,9 ·
+foguete 25,2–28,5 · pêndulo 28,8–35,7 · porta-malas/Fusca 36,0–42,2 · CTA 42,5–46,2 · revelação 46,5–49,8 · "é ele!" 50,2–52,2.
 
 ## Fatos para conferir
 - Motor atrás do eixo traseiro (não central): sim, desde o 911 original.
@@ -25,7 +29,7 @@ Visual, legenda, voz e som seguem o vídeo do RX-7 (ver `CLAUDE.md`).
 - Porta-malas dianteiro: sim.
 - Fusca × 911: Ferdinand Porsche projetou o Fusca; o 911 veio do 356 (derivado do Fusca) e foi desenhado pelo neto, Ferdinand Alexander Porsche. Os dois têm motor boxer traseiro.
 
-## Cenas (tempos estimados; ajustar à fala real)
+## Cenas (ajustar aos tempos reais acima)
 | Tempo | Imagem | Som |
 |---|---|---|
 | 0–5 s | Escuro. Só detalhes de perto, recortados pela luz: a roda traseira, a grade do motor atrás. Nada da silhueta inteira. | Marcha lenta |
