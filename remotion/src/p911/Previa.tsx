@@ -6,7 +6,6 @@ import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 
-const CORES: Record<string, string> = {Carroceria: '#b8bcc2', Plasticos: '#1a1a1c', Pneus: '#151515', Rodas: '#8a8d92', Metais: '#c9ccd0', Interior: '#2a2420', Assoalho: '#111', Detalhes: '#444', Espelhos: '#aaa', Farois_lanternas_vidro: '#e8e8e8'};
 const Cam: React.FC<{pos: [number, number, number]}> = ({pos}) => {
   const {camera} = useThree(); camera.position.set(...pos); camera.lookAt(0, 0.6, 0); camera.updateMatrixWorld(); return null;
 };
@@ -15,8 +14,16 @@ export const Previa911: React.FC = () => {
   const [h] = useState(() => delayRender('glb', {timeoutInMilliseconds: 120000}));
   useEffect(() => {
     new GLTFLoader().load(staticFile('p911/911-992.glb'), (g) => {
-      g.scene.traverse((o) => {const m = o as THREE.Mesh; if (!m.isMesh) return; const mat = m.material as THREE.MeshStandardMaterial; const c = CORES[mat.name]; if (c) mat.color = new THREE.Color(c); if (mat.name === 'Carroceria') {mat.metalness = 0.6; mat.roughness = 0.3;}});
-      setCar(g.scene); continueRender(h);
+      const r = g.scene;
+      r.traverse((o) => {const m = o as THREE.Mesh; if (!m.isMesh) return; const mat = m.material as THREE.MeshStandardMaterial; if (mat.name.startsWith('car_vpnt')) {mat.color = new THREE.Color('#b8bcc2'); mat.metalness = 0.8; mat.roughness = 0.3;}});
+      // normaliza: 4,52 m de comprimento, centrado, rodas no chão
+      let b = new THREE.Box3().setFromObject(r), sz = b.getSize(new THREE.Vector3());
+      if (sz.x > sz.z) r.rotation.y = Math.PI / 2;
+      b = new THREE.Box3().setFromObject(r); sz = b.getSize(new THREE.Vector3());
+      r.scale.multiplyScalar(4.52 / sz.z);
+      b = new THREE.Box3().setFromObject(r); const c = b.getCenter(new THREE.Vector3());
+      r.position.sub(new THREE.Vector3(c.x, b.min.y, c.z));
+      const g2 = new THREE.Group(); g2.add(r); setCar(g2); continueRender(h);
     });
   }, [h]);
   const vista = (pos: [number, number, number]) => (

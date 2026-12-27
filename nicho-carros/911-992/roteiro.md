@@ -46,14 +46,15 @@ foguete 25,2–28,5 · pêndulo 28,8–35,7 · porta-malas/Fusca 36,0–42,2 · 
 ## Materiais (em `remotion/public/p911/`)
 | Arquivo | O que é | Origem e licença |
 |---|---|---|
-| `911-992.glb` | 911 Carrera 4S (992) 2020 com aerokit, preto, 294.668 triângulos, 10,7 MB, em escala real (metros), frente em +Z. | "Porsche 911 C4S 2020 Aerokit", de JK3Dstudios (JK3Dstudio), **CC BY 4.0**: https://sketchfab.com/3d-models/porsche-911-c4s-2020-aerokit-ee69c474a1cc4085944cde4cb7ae87db (baixado pelo espelho Objaverse, no Hugging Face) |
+| `911-992.glb` | 911 Carrera 4S (992) 2019, 55 mil triângulos, 4,2 MB, peças separadas (pintura `car_vpnt…`, vidro, rodas, pinças) e até material de motor. Enviado pelo dono. | "2019 Porsche 911 Carrera 4S (992)", de Ddiaz Design, CC BY-NC-SA 4.0: https://sketchfab.com/3d-models/2019-porsche-911-carrera-4s-992-4e324fdfada24355aba3f34cf09a9552 |
 
 - Modificado: original com 323.216 triângulos; só o interior foi reduzido, lataria intacta. Rodas separadas e materiais renomeados.
 - Materiais: `Carroceria`, `Vidros`, `Farois_lanternas_vidro`, `Pneus`, `Rodas`, `Metais`, `Plasticos`, `Interior`, `Assoalho`, `Espelhos`, `Detalhes`.
 - Rodas: nós `Roda_DE`, `Roda_DD`, `Roda_TE`, `Roda_TD` (dianteira/traseira, esquerda/direita), com o centro no eixo: girar em X. As pinças ficam paradas.
 - Atenção: tem aerofólio fixo do aerokit, placas e o emblema "911 Carrera 4S" atrás (esconder antes da revelação). Não tem motor.
 - O capô dianteiro faz parte da lataria: para a cena do porta-malas precisa ser recortado em código. O aerofólio é uma malha solta dentro de `Carroceria`; dá para separar se quiser o 911 sem ele.
-- Crédito para a descrição do vídeo: modelo 3D "Porsche 911 C4S 2020 Aerokit" por JK3Dstudios (Sketchfab, CC BY 4.0, modificado).
+- Crédito para a descrição do vídeo: modelo 3D "2019 Porsche 911 Carrera 4S (992)" por Ddiaz Design (Sketchfab, CC BY-NC-SA 4.0, modificado).
+- `911-aerokit-errado.glb`: o primeiro modelo, descartado (frente de 991/997 GT3 e asa fixa; não é 992).
 
 ## Materiais que faltam
 - **Sons reais de um 992 Carrera/Carrera S** (biturbo, não GT3, que é aspirado e soa diferente): marcha lenta parada e uma aceleração forte. Busca de 26/12/2026: nenhum gratuito confirmado como 992. Opções:
