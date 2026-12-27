@@ -24,6 +24,8 @@ import {CoverREP} from './repara/Cover';
 import {CoverRX7Estudio} from './rx7/Cover';
 import {Previa911} from './p911/Previa';
 import {P911Teste, P911_TESTE_DURATION} from './p911/Teste';
+import {P911, P911_DURATION} from './p911/P911';
+import {Cover911} from './p911/Cover';
 import {LogoPerfil, LogoPerfilBranco, LogoHorizontal, BannerYT, MarcaDagua, MarcaDaguaQuadrada} from './marca/Logo';
 import {CardR6, BannerR6, CardRafa, BannerRafa, ELENCO_R6, ELENCO_RAFA} from './curso/Personagens';
 import {CoverALI} from './vouali/Cover';
@@ -123,6 +125,9 @@ export const Root: React.FC = () => (
     <Composition id="MT-capa-3x4" component={CoverMT} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="REPARA" component={Repara} durationInFrames={REP_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="P911-previa" component={Previa911} durationInFrames={1} fps={30} width={2000} height={1120} />
+    <Composition id="P911" component={P911} defaultProps={{som: true}} durationInFrames={P911_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="P911-capa-9x16" component={Cover911} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="P911-capa-3x4" component={Cover911} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="P911-teste" component={P911Teste} defaultProps={{som: true}} durationInFrames={P911_TESTE_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Logo-perfil" component={LogoPerfil} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Logo-perfil-branco" component={LogoPerfilBranco} durationInFrames={1} fps={30} width={1080} height={1080} />

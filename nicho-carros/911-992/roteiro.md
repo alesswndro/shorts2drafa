@@ -83,8 +83,17 @@ Cortes em `remotion/public/p911/sons/` (frequência medida: 6 cilindros, 3 explo
   em "atrás do eixo traseiro" (2,9–4,3 s) a traseira vira vidro (raio-x só de −Z até perto da cabine; rodas continuam sólidas),
   aparece o boxer atrás do eixo, linha fina azul no eixo com o rótulo "EIXO TRASEIRO". O carro inteiro não aparece.
   Copiar estúdio, shader de vidro, legenda e piso refletido de `remotion/src/rx7/Teste.tsx`. Som: `voz.mp3` + `992-marcha-lenta.wav` baixo + tema do canal.
-- **Teste de 5 s: feito, esperando o dono aprovar.** Composição `P911-teste` (`remotion/src/p911/Teste.tsx`), 5,33 s (vai até "E foi isso").
+- **Teste de 5 s: aprovado.** Composição `P911-teste` (`remotion/src/p911/Teste.tsx`), 5,33 s (vai até "E foi isso").
   Render: `npx remotion render P911-teste out/911-teste.mp4 --gl=angle --crf=16`. Som: `node tools/som_911_teste.mjs` → `mix-teste.wav`.
 - `boxer.tsx` refeito: a fase dos pistões estava invertida em relação ao virabrequim; agora as manivelas opostas ficam a 180°. Turbo reaproveitado do RX-7.
   Posição usada: centro do motor em (0; 0,36; −1,63), eixo traseiro em (0; 0,354; −1,203). `EixoTraseiro` = câmbio em vidro, diferencial e semi-árvores.
 - Escondidos em código até a revelação: brasão do cubo das rodas de trás (tampa lisa) e letreiro traseiro (`semLetreiro`).
+
+## Produção (vídeo pronto)
+- Vídeo: composição `P911` (`remotion/src/p911/P911.tsx`), 54,4 s. Carro, rodas e capô separados em `carro.tsx`; motor em `boxer.tsx`.
+- Som: `node tools/som_911.mjs` (dentro de `remotion/`) gera `public/p911/mix.wav`, que não vai pro Git. Rodar antes de renderizar.
+  Pneu, turbo, capô e cliques de luz são sintetizados; motor, partida e ronco são as gravações do dono.
+- Render: `npx remotion render P911 out/911-992.mp4 --gl=angle --crf=17`. Capas: `P911-capa-9x16` e `P911-capa-3x4` → `911-992-9x16.png` e `911-992-3x4.png`.
+- Cena a mais, fora da tabela: raio-x com "MOTOR" atrás e "PORTA-MALAS" na frente, na fala do carro popular (38,5–42,5 s).
+- Cuidado: não usar `<primitive>` direto pra modelo que aparece em mais de uma cena; o R3F esvazia o objeto ao desmontar. Usar o `Obj` de `P911.tsx`.
+- Pendente antes de publicar: a licença do modelo 3D (CC BY-NC-SA) não permite uso comercial.
