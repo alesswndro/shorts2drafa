@@ -54,9 +54,14 @@ O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só com
   carro em raio-x mostrando a peça do vídeo. Nome dos arquivos: `<video>-9x16.png` e `<video>-3x4.png`.
 
 ## Som
-- Música: tema do canal (`remotion/public/musica/tema-canal.mp3`), baixa. Nunca a trilha sintetizada.
-- Sons reais do carro (marcha lenta na abertura/raio-x, aceleração no fim). O ronco final é conteúdo: sobe quando a voz acaba.
-- SFX −18 dB em relação à voz; média final −17 dB. Mixagem do RX-7: `remotion/tools/som_rx7.mjs`.
+- **Sem música de fundo** (o tema-canal saiu). Nunca trilha sintetizada por código e nunca silêncio total por baixo da voz.
+- **Cama:** a marcha lenta do próprio carro, abafada e bem baixa (~−24 dB da voz), por baixo de toda a explicação.
+- **Sons mecânicos discretos nas animações**, a −18 dB da voz: clique quando uma peça ou rótulo encaixa, whoosh bem leve quando a
+  carroceria vira vidro, metal girando quando o mecanismo trabalha.
+- **Drone de ambiente** (opcional, só se precisar preencher): uma nota longa e grave, sem batida e sem melodia, quase imperceptível.
+  O dono escolhe a faixa na Biblioteca de áudio do YouTube; até lá, sem drone.
+- **O ronco final é o grande momento:** sobe quando a voz acaba e corta seco no pico. A partida do motor na revelação também é conteúdo.
+- Média final −17 dB, pico −1,5 dB. Mixagem de referência: `remotion/tools/som_911.mjs` (gera `public/p911/mix.wav`, fora do Git).
 
 ## Entrega
 - Descrição no chat, separada em: título do Shorts, descrição do Shorts, descrição do TikTok. O comentário fixado repete o CTA ("Qual carro você quer ver por aqui?").

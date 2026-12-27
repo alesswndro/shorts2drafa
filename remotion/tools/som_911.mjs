@@ -1,5 +1,6 @@
 // Som do 911: node tools/som_911.mjs → public/p911/mix.wav
-// Regras do canal: tema do canal, sfx −18 dB em relação à voz, média final −17 dB, pico −1,5 dB.
+// Regras do canal: sem música. Marcha lenta do carro bem baixa por baixo da voz o tempo todo (nunca silêncio),
+// sons mecânicos discretos nas animações a −18 dB da voz, média final −17 dB, pico −1,5 dB.
 // Exceções (são conteúdo): a partida na revelação e o ronco do fim, que sobe quando a voz acaba e é cortado no pico de giro.
 import {execFileSync} from 'child_process'; import fs from 'fs'; import os from 'os'; import path from 'path';
 const SR = 48000, DUR = 54.4, N = Math.round(DUR * SR), P = 'public/p911/', tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'p911-'));
@@ -19,24 +20,27 @@ let sem = 7; const ruido = () => ((sem = (sem * 16807) % 2147483647) / 107374182
 const banda = (freq, q = 4) => {let l = 0, b = 0; return (t) => {const f = 2 * Math.sin(Math.PI * Math.min(freq(t), 7000) / SR); l += f * b; const h = ruido() - l - b / q; b += f * h; return b;};};
 const rms = (s, a = 0, z = DUR) => {const q = SR / 10 * 2, v = []; for (let i = Math.round(a * SR) * 2; i + q < z * SR * 2 && i + q < s.length; i += q) {let e = 0; for (let j = 0; j < q; j++) e += s[i + j] ** 2; v.push(e / q);} const m = Math.max(...v) * 1e-3, u = v.filter((x) => x > m); return Math.sqrt(u.reduce((x, y) => x + y, 0) / u.length);};
 
-const voz = bus(), mus = bus(), sfx = bus(), partida = bus(), ronco = bus();
+const voz = bus(), cama = bus(), sfx = bus(), partida = bus(), ronco = bus();
 poe(voz, le(P + 'voz.mp3'), 0, 0, 52.25, () => 1);
-const tema = le('public/musica/tema-canal.mp3'), dTema = tema.length / 2 / SR - 0.5;
-for (let k = 0; k * dTema < DUR; k++) poe(mus, tema, k * dTema, 0, dTema, curva([[0, 1], [46.0, 1], [46.6, 0.35], [48.4, 0.6], [50.8, 0.5], [51.8, 0.2], [52.5, 0]]));
 const lenta = le(P + 'sons/992-marcha-lenta.wav'), abafada = grave(lenta, 420), laco = 7.8;
-const laca = (s, de, ate, g) => {for (let k = 0; de + k * laco < ate; k++) poe(sfx, s, de + k * laco, 0.3, Math.min(laco, ate - de - k * laco), g);};
-// marcha lenta: aberta nos detalhes, abafada no raio-x e no motor
+const laca = (s, de, ate, g, d = sfx) => {for (let k = 0; de + k * laco < ate; k++) poe(d, s, de + k * laco, 0.3, Math.min(laco, ate - de - k * laco), g);};
+// marcha lenta: aberta nos detalhes do começo; depois vira a cama, abafada e bem baixa, por baixo de toda a explicação
 laca(lenta, 0, 6.9, curva([[0, 0], [0.12, 1], [2.62, 1], [3.6, 0.3], [6.9, 0.3]]));
-laca(abafada, 2.6, 25.2, curva([[2.6, 0], [3.6, 1.5], [6.9, 1.5], [7.4, 0.8], [24.6, 0.8], [25.2, 0.6]]));
-laca(abafada, 38.4, 42.5, curva([[38.4, 0], [39, 0.9], [42.1, 0.9], [42.5, 0]]));
-const v1 = banda((t) => 300 + 2600 * t, 2); gera(sfx, 2.67, 1.25, (t) => v1(t) * 0.4 * Math.sin(Math.PI * t / 1.25)); // varredura do raio-x
+laca(abafada, 2.6, 46.7, curva([[2.6, 0], [3.6, 1], [46.3, 1], [46.7, 0]]), cama);
+// clique de encaixe: quando cada rótulo ou número entra na tela
+const clique = (em) => {const b = banda(() => 3200, 3); gera(sfx, em, 0.06, (t) => (b(t) * 0.9 + 0.35 * Math.sin(2 * Math.PI * 2400 * t)) * Math.exp(-t * 90));
+  const b2 = banda(() => 1400, 3); gera(sfx, em + 0.035, 0.05, (t) => b2(t) * 0.5 * Math.exp(-t * 110));};
+[3.46, 9.13, 17.06, 19.77, 20.41, 22.5, 25.54, 34.32].forEach(clique);
+// metal girando: virabrequim e bielas enquanto o boxer trabalha sozinho
+const m1 = banda(() => 1350, 6), m2 = banda(() => 2900, 10);
+gera(sfx, 6.93, 7.8, (t) => (m1(t) * 0.22 + m2(t) * 0.08 + 0.05 * Math.sin(2 * Math.PI * 180 * t)) * (0.55 + 0.45 * Math.abs(Math.sin(Math.PI * 4.5 * t))) * Math.min(1, t / 0.6, (7.8 - t) / 0.6));
+const v1 = banda((t) => 300 + 2600 * t, 2); gera(sfx, 2.67, 1.25, (t) => v1(t) * 0.22 * Math.sin(Math.PI * t / 1.25)); // whoosh leve: carroceria virando vidro
 const v6 = banda(() => 240, 1); gera(sfx, 6.9, 0.5, (t) => (Math.sin(2 * Math.PI * 55 * t) * 0.6 + v6(t) * 0.5) * Math.exp(-t * 9)); // corte pro motor
 const v2 = banda((t) => 900 + 700 * t, 9); gera(sfx, 20.4, 3.4, (t) => (v2(t) * 0.35 + 0.05 * Math.sin(2 * Math.PI * (1500 * t + 480 * t * t))) * Math.min(1, t / 2.2) * Math.min(1, (3.4 - t) / 0.5)); // turbos enchendo
 poe(sfx, le(P + 'sons/992-acelerada.wav'), 27.4, 2.9, 1.4, curva([[27.4, 0], [27.55, 0.8], [28.3, 1.3], [28.8, 0]])); // arrancada
 // pneu chiando: dois formantes que tremem, mais forte quando a traseira escapa
 const c1 = banda((t) => 980 + 70 * Math.sin(t * 9) + 40 * Math.sin(t * 31), 26), c2 = banda((t) => 1900 + 130 * Math.sin(t * 7 + 1), 20), escapa = curva([[30.0, 0], [30.6, 1], [31.2, 0.35], [31.7, 0.9], [32.2, 0.4], [33.4, 0.8], [35.3, 0.9], [35.95, 0]]);
 gera(sfx, 30.0, 5.98, (t) => (c1(t) * 0.17 + c2(t) * 0.07) * escapa(30 + t));
-poe(sfx, abafada, 28.8, 0.3, 7.15, curva([[28.8, 0.6], [35.5, 0.6], [35.95, 0]]));
 const v4 = banda(() => 900, 2); gera(sfx, 36.7, 0.25, (t) => (v4(t) * 1.1 + 0.7 * Math.sin(2 * Math.PI * 85 * t)) * Math.exp(-t * 26)); // trinco do capô
 const v5 = banda((t) => 350 + 250 * t, 1.5); gera(sfx, 36.85, 1.4, (t) => v5(t) * 0.25 * Math.sin(Math.PI * t / 1.4)); // capô subindo
 gera(sfx, 42.48, 1.1, (t) => 0.6 * Math.sin(2 * Math.PI * (60 * t - 12 * t * t)) * Math.exp(-t * 4)); // luz apaga
@@ -50,8 +54,8 @@ poe(ronco, le(P + 'sons/992-acelerada.wav'), 51.4, 1.55, 3.0, () => 1);
   const g = curva([[51.4, 0], [51.6, 0.16], [52.15, 0.22], [52.5, 0.7], [54.4, 1.1]]); for (let i = Math.round(51.4 * SR); i < N; i++) {const w = g(i / SR) * 0.2 / Math.max(0.03, e[Math.min(N - 1, i + 2400)]); ronco[i * 2] *= w; ronco[i * 2 + 1] *= w;}}
 
 const vr = rms(voz), aj = (s, alvo, a, z) => {const g = vr * db(alvo) / rms(s, a, z); for (let i = 0; i < s.length; i++) s[i] *= g;};
-aj(mus, -9); aj(sfx, -18); aj(partida, -9, 47.3, 49); aj(ronco, 0, 52.5, DUR);
-const mix = bus(); for (let i = 0; i < mix.length; i++) mix[i] = voz[i] + mus[i] + sfx[i] + partida[i] + ronco[i];
+aj(cama, -24, 3.6, 46.3); aj(sfx, -18); aj(partida, -9, 47.3, 49); aj(ronco, 0, 52.5, DUR);
+const mix = bus(); for (let i = 0; i < mix.length; i++) mix[i] = voz[i] + cama[i] + sfx[i] + partida[i] + ronco[i];
 const media = (s) => 20 * Math.log10(Math.sqrt(s.reduce((a, x) => a + x * x, 0) / s.length));
 const teto = db(-1.5); let g = db(-17 - media(mix)), out;
 for (let k = 0; k < 6; k++) { // limitador com antecipação de 2 ms
@@ -63,4 +67,4 @@ for (let k = 0; k < 6; k++) { // limitador com antecipação de 2 ms
 const b = Buffer.alloc(44 + out.length * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + out.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(2, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 4, 28); b.writeUInt16LE(4, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(out.length * 2, 40);
 out.forEach((x, i) => b.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(x * 32767))), 44 + i * 2)); fs.writeFileSync(P + 'mix.wav', b); fs.rmSync(tmp, {recursive: true});
 const d = (x) => (20 * Math.log10(x)).toFixed(1);
-console.log(`voz ${d(vr)} dB | música ${d(rms(mus) / vr)} | sfx ${d(rms(sfx) / vr)} | média ${media(out).toFixed(1)} dB | pico ${d(out.reduce((a, x) => Math.max(a, Math.abs(x)), 0))} dB`);
+console.log(`voz ${d(vr)} dB | cama ${d(rms(cama, 3.6, 46.3) / vr)} | sfx ${d(rms(sfx) / vr)} | média ${media(out).toFixed(1)} dB | pico ${d(out.reduce((a, x) => Math.max(a, Math.abs(x)), 0))} dB`);
