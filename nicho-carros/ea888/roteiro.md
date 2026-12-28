@@ -5,11 +5,11 @@ Formato **monta o motor**: o motor é montado peça por peça no estúdio escuro
 Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 
 ## Narração (RASCUNHO, aguardando aprovação)
-> Mano, bora montar um motor. No final, você vai descobrir que ele tá num monte de carro que você conhece.
-> Primeiro, o bloco: ferro fundido, quatro cilindros em linha.
-> Aqui embaixo, o virabrequim. Em cima dele, quatro pistões.
-> Agora o cabeçote de alumínio: dezesseis válvulas e dois comandos, puxados por corrente.
-> E olha que esperto: o coletor de escape já vem dentro do cabeçote, resfriado pela água do motor.
+> Imagina que você é um engenheiro alemão, e precisa criar um motor que caiba em quase tudo.
+> Você começa pelo bloco: ferro fundido, quatro cilindros em linha.
+> Embaixo, o virabrequim. Em cima dele, quatro pistões.
+> Depois, o cabeçote de alumínio: dezesseis válvulas e dois comandos, puxados por corrente.
+> E olha que esperto: você coloca o coletor de escape dentro do cabeçote, resfriado pela água do motor.
 > Injeção direta, e pra fechar… um turbo. Dois litros.
 > Mas antes: comenta aí qual motor você acha que acabou de montar.
 > Parabéns, você montou um EA888.
@@ -29,7 +29,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 ## Cenas
 | Narração | Imagem | Som |
 |---|---|---|
-| "bora montar um motor" | Estúdio escuro, chão fosco, uma luz de cima. Nada na mesa ainda. | Cama baixa |
+| "imagina que você é um engenheiro alemão" | Estúdio escuro, chão fosco, uma luz de cima. Nada na mesa ainda. | Cama baixa |
 | "o bloco" | O bloco desce devagar e assenta; 4 cilindros vistos de cima, rótulo "4 EM LINHA". | Clique pesado |
 | "virabrequim… quatro pistões" | Virabrequim entra por baixo e gira; pistões descem um a um nos cilindros (raio-x do bloco). | Clique em cada pistão, metal girando |
 | "cabeçote… 16 válvulas, dois comandos, corrente" | Cabeçote desce e assenta; comandos encaixam; a corrente se fecha. Rótulos "16V", "DOHC". | Cliques |
