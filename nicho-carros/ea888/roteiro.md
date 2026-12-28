@@ -37,7 +37,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 | "injeção direta… um turbo. Dois litros." | Bicos encaixam; o turbo encaixa colado no cabeçote e começa a girar. Número "2.0" entra limpo. | Clique, turbo enchendo |
 | CTA | Motor completo girando devagar no escuro; "Qual motor é esse?" no alto. | Cama |
 | "Parabéns, você montou um EA888" | Luz acende no motor; título "EA888" em laranja. | Partida |
-| Carros | Cada carro em 3D girando no estúdio (~1,2 s cada), com o nome embaixo e o cofre em raio-x mostrando o EA888 lá dentro. Ordem: Golf GTI → Jetta GLI → Tiguan → Audi A3 → Porsche Macan (o arremate). | Whoosh leve na troca |
+| Carros | Ver "Sequência dos carros" abaixo. | Whoosh leve na troca |
 | "180 a mais de 300 cavalos" | Contador "180 → 300+ cv". | — |
 | "escuta ele… modificações básicas" | Ronco sobe, corte seco no pico (loop). "Comenta qual motor você quer ver montado" no alto. | Ronco |
 
@@ -50,18 +50,30 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 
 ## Estado
 - Narração aprovada: `remotion/public/ea888/voz.mp3` (1,15×, 45,3 s), `align.json`, `roteiro.txt`.
-- Vídeo inteiro montado em `remotion/src/ea888/`: `motor.tsx` (motor), `carros.tsx` (carrega os 5 GLBs e abre o cofre em raio-x), `Carros3D.tsx` (motor no lugar dentro do carro), `Video.tsx` (cenas).
-- Composições: `EA888` (inteiro), `EA888-teste` (montagem, 6 s), `EA888-teste-carros` (carros e contador, 7,8 s), `EA888-previa` (motor), `EA888-carros` (conferência dos carros). Renderizar com `--gl=angle`.
+- Vídeo inteiro montado em `remotion/src/ea888/`: `motor.tsx` (motor), `carros.tsx` (carrega os 5 GLBs e mostra em raio-x), `Carros3D.tsx` (motor no lugar dentro do carro), `Video.tsx` (cenas).
+- Composições: `EA888` (inteiro), `EA888-teste` (montagem, 6 s), `EA888-teste-carros` (carros e contador, 9,7 s), `EA888-previa` (motor), `EA888-carros` (conferência dos carros). Renderizar com `--gl=angle`.
 - Resolvidos: brilho das bielas, rótulos na borda, volante, "2.0", turbo tapando o motor, contorno do fundo do bloco.
 - Modelos em `remotion/public/ea888/carros/` (fora do Git):
 
 | Arquivo | Modelo | Autor (Sketchfab) | Licença |
 |---|---|---|---|
 | golf.glb | Golf GTI (é Mk7.5, apesar do título "2021") | ItsDiyor | CC BY 4.0 |
-| jetta.glb | Jetta GLI 2025 | geyges | Sketchfab Standard |
-| tiguan.glb | Tiguan R, simplificado de 2,1 mi pra 605 mil triângulos (original em tiguan-original.glb) | Nieve5677 | CC BY 4.0 |
+| jetta.glb | Jetta GLI 2025, sem o interior: de 385 mil pra 231 mil triângulos (original em jetta-original.glb) | geyges | Sketchfab Standard |
+| tiguan.glb | Tiguan R, simplificado de 2,1 mi pra 292 mil triângulos (original em tiguan-original.glb) | Nieve5677 | CC BY 4.0 |
 | a3.glb | Audi A3 2021 | WillisChiejina | CC BY 4.0 |
 | macan.glb | Macan Turbo 2019, com o "turbo" da tampa escondido | Ddiaz Design | **CC BY-NC-SA 4.0: não permite uso comercial** |
 
 - Som: `node tools/som_ea888.mjs`. **Faltam os sons do EA888** em `public/ea888/sons/`: `marcha-lenta`, `partida` e `aceleradas` (.wav ou .mp3). Hoje a cama é a marcha lenta do 911, provisória; partida e ronco estão mudos.
 - Falta: aprovar os testes, decidir a licença do Macan, sons, vídeo final, capas e descrição.
+- "Sequência dos carros" abaixo: já implementada.
+
+## Sequência dos carros (decidido)
+- O EA888 continua no centro; cada carro se forma em volta dele em **raio-x** (carroceria de vidro), com o motor brilhando no cofre.
+- Troca com **corte seco**, whoosh bem leve; a câmera continua girando no mesmo ritmo (parece uma tomada só em que o carro muda).
+- Nome pequeno embaixo, SF Pro Medium cinza espaçado: "VOLKSWAGEN GOLF GTI", "VOLKSWAGEN JETTA GLI", "VOLKSWAGEN TIGUAN R", "AUDI A3", "PORSCHE MACAN".
+- **Cada carro entra 0,2 s ANTES da palavra** (imagem adiantada lê como sincronizada; atrasada parece delay). Não passar de 0,2 s.
+- Cortes (narração acelerada, já com −0,2 s): Golf **33,40** · Jetta **34,51** · Tiguan **35,63** · Audi A3 **36,32** · Macan **37,71**.
+- O Macan é o arremate: a luz acende inteira e ele sai do raio-x pra pintura sólida; fica até o contador "180 → 300+ cv" (entra em 38,92) e segue até "Agora escuta ele" (42,64).
+- **Simplificar** antes de usar: Tiguan (2,1 mi → ≤ 300 mil triângulos) e Jetta (385 mil → ≤ 300 mil). Golf, A3 e Macan ficam como estão.
+- **Padronizar o raio-x** dos cinco: mesmo vidro (mesma transparência), mesmo contorno azul frio `#7FB2FF` e mesma luz, igual ao motor. A cor original da pintura não aparece.
+- **Macan em prata** (`#a9afb6`, metálico com verniz, igual ao RX-7) quando acende em pintura sólida no final. Esconder o emblema "Turbo".

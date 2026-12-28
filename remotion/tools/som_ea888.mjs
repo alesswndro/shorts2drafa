@@ -47,9 +47,9 @@ gera(sfx, 11.7, 14.8, (t) => (m1(t) * 0.16 + m2(t) * 0.05 + 0.04 * Math.sin(2 * 
 const ag = banda((t) => 620 + 180 * Math.sin(t * 13) + 90 * Math.sin(t * 29), 5); gera(sfx, 21.2, 1.7, (t) => ag(t) * 0.22 * Math.sin(Math.PI * t / 1.7)); // água em volta do coletor
 const tb = banda((t) => 900 + 900 * t, 9); gera(sfx, 25.2, 1.7, (t) => (tb(t) * 0.3 + 0.04 * Math.sin(2 * Math.PI * (1500 * t + 600 * t * t))) * Math.min(1, t / 0.9) * Math.min(1, (1.7 - t) / 0.4)); // turbo enchendo
 const luz = banda(() => 1800, 1.5); gera(sfx, 30.38, 0.2, (t) => (luz(t) * 0.8 + 0.5 * Math.sin(2 * Math.PI * 110 * t)) * Math.exp(-t * 30)); // luz acende
-// carros: whoosh leve em cada troca, um mais fino quando o cofre abre (mesmos tempos do TROCA e do FRACO em Video.tsx)
-[33.25, 34.53, 35.68, 36.38, 37.36, 38.92].forEach((x) => whoosh(x - 0.18, 0.42, 0.26, 250, 1500));
-[33.6, 34.88, 35.86, 36.63, 37.96].forEach((x) => whoosh(x, 0.4, 0.1, 900, 3600));
+// carros: whoosh leve em cada troca, um mais longo quando o Macan acende (mesmos tempos do TROCA e do ACENDE em Video.tsx)
+[33.4, 34.51, 35.63, 36.32, 37.71, 42.64].forEach((x) => whoosh(x - 0.18, 0.42, 0.2, 250, 1500));
+whoosh(38.1, 0.8, 0.2, 400, 2800); clique(38.15, 0.5); // Macan: luz acende e a pintura fecha
 for (let n = 180; n < 300; n += 10) {const b = banda(() => 3000, 4), em = 39.86 + 1.09 * (n - 180) / 120; gera(sfx, em, 0.03, (t) => b(t) * 0.4 * Math.exp(-t * 160));} clique(40.95, 0.4); // contador
 const fPart = acha('partida'), fAcel = acha('aceleradas');
 if (fPart) poe(partida, le(fPart), 30.45, 0, 2.8, curva([[30.45, 1.3], [31.4, 1], [32.4, 0.6], [33.25, 0]])); else falta.push('partida');

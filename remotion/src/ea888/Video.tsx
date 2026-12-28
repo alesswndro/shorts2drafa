@@ -64,14 +64,16 @@ const EL = K(kt, [0.3, 0.32, 0.3, 0.36, 0.34, 0.26, 0.38, 0.66, 0.34, 0.3, 0.26,
 const DI = K(kt, [4.0, 3.6, 2.35, 2.2, 2.0, 1.7, 1.45, 1.95, 2.3, 2.3, 2.4, 2.3, 2.75, 2.5, 2.05, 1.7]);
 const AY = K(kt, [0.32, 0.3, 0.12, 0.16, 0.2, 0.18, 0.27, 0.24, 0.2, 0.19, 0.23, 0.23, 0.3, 0.27, 0.15, 0.15]);
 const AZZ = K(kt, [0, 0, 0, 0, 0, 0, 0.06, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
-// carros: um corte por nome falado; a câmera dá a volta (o carro gira) e chega perto enquanto o cofre abre
-export const TROCA = [T.carros, 34.53, 35.68, 36.38, 37.36, T.cento];
+// carros: corte seco 0,2 s antes de cada nome falado; a câmera gira sempre no mesmo ritmo em volta do motor (parece uma tomada só em que o carro muda)
+export const TROCA = [33.4, 34.51, 35.63, 36.32, 37.71, T.agora];
 const qual = (t: number) => (t < TROCA[0] || t >= TROCA[5] ? -1 : TROCA.findIndex((a, i) => t >= a && t < TROCA[i + 1]));
-const FRACO = [0.35, 0.35, 0.18, 0.25, 0.6]; // quando o cofre começa a abrir (s depois do corte)
+const ACENDE = 38.15; // o Macan sai do raio-x pra pintura sólida
 export const cam = (t: number): Cam => {
   const q = qual(t);
   if (q >= 0) {
-    const u = t - TROCA[q], az = 0.95 - 0.42 * u, el = 0.2 + 0.05 * u, d = 15.4 - 0.9 * u, alvo = V(0, 0.42, 0.2);
+    const u = t - TROCA[0], az = 0.58 - 0.12 * u, el = 0.21, d = 16 - 0.05 * u;
+    // mira presa no motor de cada carro (ele fica no mesmo ponto da tela em todas as trocas); no Macan aceso, escorrega pro meio do carro
+    const alvo = V(0, 0.42, (CARROS[q].motor[2] - 1.3) * (q === 4 ? interpolate(t, [ACENDE, T.agora], [1, 0], {...lim, easing: suave}) : 1));
     return {pos: alvo.clone().add(V(Math.sin(az) * Math.cos(el) * d, Math.sin(el) * d, Math.cos(az) * Math.cos(el) * d)), alvo, fov: 28};
   }
   const az = AZ(t) + 0.012 * t, el = EL(t), d = DI(t), alvo = V(0, Y0 + AY(t), AZZ(t));
@@ -87,22 +89,22 @@ const naTela = (p: THREE.Vector3, t: number, w: number, h: number) => {
 
 // um carro por vez no estúdio, com o EA888 aparecendo no cofre
 const CenaCarro: React.FC<{t: number; q: number; c: Carro}> = ({t, q, c}) => {
-  const {scene} = useThree(), u = t - TROCA[q];
-  abre(c, interpolate(u, [FRACO[q], FRACO[q] + 0.4], [0, 1], {...lim, easing: suave}), 1.1);
-  scene.environmentRotation.set(0, 0.95 - 0.42 * u + 0.35 + 0.5 * u, 0); // reflexos correm pela lataria enquanto gira
-  scene.environmentIntensity = interpolate(u, [0, 0.15], [0.35, 1.0], lim);
+  const {scene} = useThree(), u = t - TROCA[0], luz = q === 4 ? interpolate(t, [ACENDE - 0.1, ACENDE + 0.6], [0, 1], lim) : 0;
+  abre(c, q === 4 ? interpolate(t, [ACENDE, ACENDE + 0.7], [1, 0], {...lim, easing: suave}) : 1, 1.1);
+  scene.environmentRotation.set(0, 0.9 + 0.06 * u, 0); // reflexos correm pela lataria enquanto gira
+  scene.environmentIntensity = 0.6 + 0.5 * luz;
   if (scene.fog) {(scene.fog as THREE.Fog).near = 18; (scene.fog as THREE.Fog).far = 34;}
   const [x, y, z] = c.d.motor;
   return (
     <group key={c.d.arq}>
       <primitive object={c.solido} dispose={null} /><primitive object={c.vidro} dispose={null} />
-      <MotorNoCarro d={c.d}><EA888 e={PRONTO(giro(t))} /></MotorNoCarro>
+      {luz < 1 && <MotorNoCarro d={c.d}><EA888 e={PRONTO(giro(t))} /></MotorNoCarro>}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.002, 0]}><planeGeometry args={[80, 80]} /><meshLambertMaterial color="#090a0c" /></mesh>
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.002, 0]} scale={[1.25, 2.65, 1]}><planeGeometry args={[2, 2]} /><shaderMaterial transparent depthWrite={false} vertexShader="varying vec2 vU; void main(){vU=uv*2.-1.; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}" fragmentShader="varying vec2 vU; void main(){float r=length(vU); gl_FragColor=vec4(0.,0.,0.,.9*(1.-smoothstep(.45,1.,r)));}" /></mesh>
-      <spotLight position={[3, 5.5, 4.5]} intensity={90} angle={0.6} penumbra={1} color="#fff3e6" distance={14} />
-      <pointLight position={[-5, 3, 4]} intensity={9} color="#cfe0ff" distance={12} />
-      <pointLight position={[x + 0.55, y + 0.95, z + 0.5]} intensity={5} color="#ffe6c8" distance={1.9} />
-      <pointLight position={[x - 0.6, y + 0.5, z + 0.7]} intensity={2.5} color="#dfeaff" distance={1.8} />
+      <spotLight position={[3, 5.5, 4.5]} intensity={90 * luz} angle={0.6} penumbra={1} color="#fff3e6" distance={14} />
+      <pointLight position={[-5, 3, 4]} intensity={9 * luz} color="#cfe0ff" distance={12} />
+      <pointLight position={[x + 0.55, y + 0.95, z + 0.6]} intensity={11 * (1 - luz)} color="#ffe6c8" distance={2.4} />
+      <pointLight position={[x - 0.6, y + 0.5, z + 0.9]} intensity={7 * (1 - luz)} color="#dfeaff" distance={2.4} />
     </group>
   );
 };
@@ -189,11 +191,10 @@ const Numero: React.FC<{t: number}> = ({t}) => {
 // ───────── nome do carro, embaixo (a legenda sai nesse trecho: o nome é a legenda) ─────────
 const Nome: React.FC<{t: number}> = ({t}) => {
   const q = qual(t); if (q < 0) return null;
-  const a = interpolate(t - TROCA[q], [0.05, 0.25], [0, 1], lim), [m, ...r] = CARROS[q].nome.split(' ');
+  const a = t < T.cento - 0.25 ? 1 : interpolate(t, [T.cento - 0.25, T.cento], [1, 0], lim);
   return (
     <div style={{position: 'absolute', top: '65%', width: '100%', textAlign: 'center', opacity: a, fontFamily: F}}>
-      <div style={{fontWeight: 500, fontSize: 34, letterSpacing: 10, color: '#9AA3B2'}}>EA888</div>
-      <div style={{fontWeight: 700, fontSize: 104, lineHeight: 1.1, color: '#fff'}}>{[m, ...r].join(' ')}</div>
+      <div style={{fontWeight: 500, fontSize: 40, letterSpacing: 9, color: '#9AA3B2'}}>{CARROS[q].nome.toUpperCase()}</div>
     </div>
   );
 };
@@ -245,7 +246,7 @@ export const EA888Video: React.FC<{de?: number; som?: boolean}> = ({de = 0, som 
       </ThreeCanvas>}
       {ROTULOS.map((r) => <Rotulo key={r.texto} r={r} t={t} />)}
       <Numero t={t} /><Topo t={t} /><Nome t={t} /><Potencia t={t} />
-      {qual(t) < 0 && <Legenda t={t} />}
+      {(qual(t) < 0 || t >= T.cento - 0.03) && <Legenda t={t} />}
       <AbsoluteFill style={{background: '#050608', opacity: interpolate(t, [0, 0.25], [1, 0], lim)}} />
       {som && <Audio src={staticFile('ea888/mix.wav')} startFrom={Math.round(de * FPS)} />}
     </AbsoluteFill>

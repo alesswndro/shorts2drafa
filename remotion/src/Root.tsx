@@ -129,7 +129,7 @@ export const Root: React.FC = () => (
     <Composition id="REPARA" component={Repara} durationInFrames={REP_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="EA888" component={EA888Video} defaultProps={{de: 0, som: true}} durationInFrames={EA888_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="EA888-teste" component={EA888Video} defaultProps={{de: 4.6, som: true}} durationInFrames={180} fps={30} width={1080} height={1920} />
-    <Composition id="EA888-teste-carros" component={EA888Video} defaultProps={{de: 33.2, som: true}} durationInFrames={234} fps={30} width={1080} height={1920} />
+    <Composition id="EA888-teste-carros" component={EA888Video} defaultProps={{de: 33.2, som: true}} durationInFrames={290} fps={30} width={1080} height={1920} />
     <Composition id="EA888-previa" component={PreviaEA888} durationInFrames={1} fps={30} width={2400} height={1200} />
     <Composition id="EA888-carros" component={PreviaCarros} durationInFrames={1} fps={30} width={2400} height={2400} />
     <Composition id="P911-previa" component={Previa911} durationInFrames={1} fps={30} width={2000} height={1120} />
