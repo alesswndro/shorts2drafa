@@ -78,3 +78,8 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 - **Simplificar** antes de usar: Tiguan (2,1 mi → ≤ 300 mil triângulos) e Jetta (385 mil → ≤ 300 mil). Golf, A3 e Macan ficam como estão.
 - **Padronizar o raio-x** dos cinco: mesmo vidro (mesma transparência), mesmo contorno azul frio `#7FB2FF` e mesma luz, igual ao motor. A cor original da pintura não aparece.
 - **Macan em prata** (`#a9afb6`, metálico com verniz, igual ao RX-7) quando acende em pintura sólida no final. Esconder o emblema "Turbo".
+
+## Sons (cortados dos vídeos do dono, que vieram com a tela preta: separados só pelo volume e pelo giro)
+- `remotion/public/ea888/sons/ea888-partida.wav` (3,5 s): arranque e pega por volta de 0,8 s.
+- `ea888-marcha-lenta.wav` (10 s): marcha lenta estável, pra cama.
+- `ea888-aceleradas-1.wav` (10,6 s) e `ea888-aceleradas-2.wav` (7 s): aceleradas; o dono confirma de ouvido qual é a melhor pro ronco do final.
