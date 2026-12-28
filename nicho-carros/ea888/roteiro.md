@@ -64,8 +64,9 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 | macan.glb | Macan Turbo 2019, com o "turbo" da tampa escondido | Ddiaz Design | **CC BY-NC-SA 4.0: não permite uso comercial** |
 
 - Som: `node tools/som_ea888.mjs`. **Faltam os sons do EA888** em `public/ea888/sons/`: `marcha-lenta`, `partida` e `aceleradas` (.wav ou .mp3). Hoje a cama é a marcha lenta do 911, provisória; partida e ronco estão mudos.
-- Falta: aprovar os testes, decidir a licença do Macan, sons, vídeo final, capas e descrição.
+- Falta: aprovar os testes, sons do EA888, vídeo final, capas e descrição.
 - "Sequência dos carros" abaixo: já implementada.
+- Macan: o dono decidiu usar este modelo mesmo (licença não comercial, avisado). Nomes de autor e placas conferidos: nenhum aparece no vídeo; os créditos vão na descrição.
 
 ## Sequência dos carros (decidido)
 - O EA888 continua no centro; cada carro se forma em volta dele em **raio-x** (carroceria de vidro), com o motor brilhando no cofre.
