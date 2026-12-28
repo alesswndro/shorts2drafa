@@ -13,7 +13,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 > Injeção direta, e pra fechar… um turbo. Dois litros.
 > Mas antes: comenta aí qual motor você acha que acabou de montar.
 > Parabéns, você montou um EA888.
-> Ele tá no Golf GTI, no Golf R, no Jetta GLI, no Tiguan, no Audi A3, no S3, no A4… e até no Porsche Macan.
+> Ele tá no Golf GTI, no Jetta GLI, no Tiguan, no Audi A3… e até no Porsche Macan.
 > De cento e oitenta a mais de trezentos cavalos, dependendo do carro.
 > Agora escuta isso… é ele!
 
@@ -23,7 +23,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 - EA888: família de motores 4 cilindros turbo de injeção direta do grupo VW (1.8 e 2.0 TSI/TFSI), desde 2008, hoje na 4ª geração.
 - Bloco de ferro fundido (paredes finas na 3ª geração), cabeçote de alumínio, 16 válvulas, duplo comando, corrente de comando.
 - Coletor de escape integrado ao cabeçote e refrigerado a água: a partir da 3ª geração.
-- Carros (2.0 EA888, conforme geração e mercado): Golf GTI, Golf R, Jetta GLI, Tiguan, Audi A3/S3, A4, Porsche Macan (versão de entrada 2.0, 2014–2024).
+- Carros mostrados (2.0 EA888): Golf GTI, Jetta GLI, Tiguan, Audi A3, Porsche Macan (versão de entrada 2.0, 2014–2024). Também usam: Golf R, S3, A4, Q5, Passat, Arteon…
 - Potência: de 180 cv (1.8 TFSI do A3) a mais de 300 cv (Golf R / S3 mais novos) → "de 180 a mais de 300".
 
 ## Cenas
@@ -37,11 +37,13 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 | "injeção direta… um turbo. Dois litros." | Bicos encaixam; o turbo encaixa colado no cabeçote e começa a girar. Número "2.0" entra limpo. | Clique, turbo enchendo |
 | CTA | Motor completo girando devagar no escuro; "Qual motor é esse?" no alto. | Cama |
 | "Parabéns, você montou um EA888" | Luz acende no motor; título "EA888" em laranja. | Partida |
-| Carros | Silhuetas de lado em linha fina azul, uma por vez, com o nome embaixo; o motor pequeno brilha no cofre de cada uma. Macan por último. | Clique a cada carro |
+| Carros | Cada carro em 3D girando no estúdio (~1,2 s cada), com o nome embaixo e o cofre em raio-x mostrando o EA888 lá dentro. Ordem: Golf GTI → Jetta GLI → Tiguan → Audi A3 → Porsche Macan (o arremate). | Whoosh leve na troca |
 | "180 a mais de 300 cavalos" | Contador "180 → 300+ cv". | — |
 | "é ele!" | Ronco sobe, corte seco no pico (loop). "Comenta qual motor você quer ver montado" no alto. | Ronco |
 
 ## Materiais que faltam
 - **Sons de um EA888** (Golf GTI, Golf R, Jetta GLI ou A3/S3 2.0): marcha lenta parado e aceleradas fortes.
-- **Silhuetas dos carros**: fotos de perfil (de lado, fundo limpo) ou blueprints de cada um. Eu converto em linha fina.
-- Motor inteiro modelado em código (bloco, virabrequim, pistões, cabeçote, comandos, corrente, turbo). Não precisa de modelo 3D de carro.
+- **Modelos 3D (GLB) dos 5 carros**, cada um conferido na prévia de 4 vistas antes de usar (o primeiro 911 veio errado):
+  - Golf GTI Mk7 ou Mk7.5 · Jetta GLI (Mk7) · Tiguan (Allspace, 2ª geração) · Audi A3 8V · Porsche Macan (95B).
+  - Até ~300 mil triângulos cada; carroceria, vidros e rodas separados.
+- Motor inteiro modelado em código (bloco, virabrequim, pistões, cabeçote, comandos, corrente, turbo).
