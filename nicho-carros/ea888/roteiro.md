@@ -63,8 +63,9 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 | a3.glb | Audi A3 2021 | WillisChiejina | CC BY 4.0 |
 | macan.glb | Macan Turbo 2019, com o "turbo" da tampa escondido | Ddiaz Design | **CC BY-NC-SA 4.0: não permite uso comercial** |
 
-- Som: `node tools/som_ea888.mjs`. **Faltam os sons do EA888** em `public/ea888/sons/`: `marcha-lenta`, `partida` e `aceleradas` (.wav ou .mp3). Hoje a cama é a marcha lenta do 911, provisória; partida e ronco estão mudos.
-- Falta: aprovar os testes, sons do EA888, vídeo final, capas e descrição.
+- Som: `node tools/som_ea888.mjs` com os sons reais: marcha lenta abafada como cama, partida pegando junto de "EA888" (31,72 s) e a aceleradas-1 inteira no final, a partir de 45,3 s. O vídeo dura 55,9 s: espera o ronco acabar (pedido do dono).
+- Testes de som: `EA888-teste-som` (partida, 5,5 s) e `EA888-teste-final` (ronco, 13,5 s).
+- Falta: aprovar os testes, vídeo final, capas e descrição.
 - "Sequência dos carros" abaixo: já implementada.
 - Macan: o dono decidiu usar este modelo mesmo (licença não comercial, avisado). Nomes de autor e placas conferidos: nenhum aparece no vídeo; os créditos vão na descrição.
 

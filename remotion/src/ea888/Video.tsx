@@ -13,7 +13,7 @@ import {MotorNoCarro, PRONTO} from './Carros3D';
 import {AZUL, DECK, EA888, Estado, TOPO_CAB, XS} from './motor';
 
 const FPS = 30;
-export const EA888_DURATION = Math.round(48.4 * FPS);
+export const EA888_DURATION = Math.round(55.9 * FPS);
 const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 const F = 'SF Pro RX7';
@@ -24,15 +24,19 @@ const Y0 = 0; // altura do virabrequim no mundo
 export const T = {
   bloco: 5.57, quatro: 7.2, vira: 9.39, pistoes: 11.03, cab: 12.8, valv: 14.12, coman: 15.58, corrente: 16.7,
   esperto: 17.5, coletor: 19.03, agua: 21.9, inj: 22.96, turbo: 25.11, litros: 25.85, cta: 26.89, parabens: 30.38, nome: 31.72,
-  carros: 33.25, cento: 38.92, agora: 42.64, fimVoz: 45.36,
+  carros: 33.25, cento: 38.92, agora: 42.64, fimVoz: 45.36, ronco: 45.3, // ronco = a aceleradas-1 inteira (10,6 s) até o último quadro
 };
 const rampa = (t: number, a: number, d = 0.6) => interpolate(t, [a, a + d], [0, 1], lim);
 
+// giro do motor no ronco (voltas/s, em câmera lenta), acompanhando o áudio: acelera, alivia, volta a acelerar até o corte
+const RPS: [number, number][] = [[T.agora, 0], [T.ronco, 1.2], [45.6, 4.5], [47.2, 4.8], [47.8, 6], [48.4, 3], [50.4, 1.3], [51.6, 2.2], [52.8, 5], [53.2, 4], [53.9, 6], [55.9, 6]];
+const voltas = (t: number) => {let v = 0; for (let i = 1; i < RPS.length && t > RPS[i - 1][0]; i++) {const [a, x] = RPS[i - 1], [b, y] = RPS[i], f = Math.min(t, b), z = x + ((y - x) * (f - a)) / (b - a); v += ((x + z) / 2) * (f - a);} return v;};
+const forca = (t: number) => interpolate(t, RPS.map((r) => r[0]), RPS.map((r) => r[1] / 6), lim);
 // ───────── estado do motor no tempo ─────────
 const giro = (t: number) => { // ângulo do virabrequim: parado até os pistões entrarem, depois 45 rpm (câmera lenta)
   const w = (2 * Math.PI * 45) / 60, a = T.pistoes + 0.6, r = 1.2;
   if (t < a) return 0;
-  const u = t - a, f = Math.max(0, t - T.agora), acel = 2 * Math.PI * (f < 1.6 ? 0.5 * f * f : 1.28 + 1.6 * (f - 1.6)); // no fim o motor sobe de giro
+  const u = t - a, acel = 2 * Math.PI * voltas(t);
   return (u < r ? (w * u * u) / (2 * r) : w * (r / 2 + (u - r))) + acel;
 };
 export const estado = (t: number): Estado => ({
@@ -50,7 +54,7 @@ export const estado = (t: number): Estado => ({
   coletor: rampa(t, T.coletor - 0.3, 0.6),
   blocoVidro: interpolate(t, [T.vira - 0.6, T.vira - 0.1, T.turbo + 0.4, T.cta + 0.1, T.agora, T.agora + 0.8], [0, 1, 1, 0, 0, 1], lim),
   cabVidro: interpolate(t, [T.valv - 0.35, T.valv + 0.35, T.turbo - 0.5, T.turbo + 0.3, T.agora, T.agora + 0.8], [0, 1, 1, 0, 0, 1], lim),
-  quente: interpolate(t, [T.coletor, T.coletor + 0.8, T.inj - 0.3, T.inj + 0.3, T.agora + 0.5, T.fimVoz, EA888_DURATION / FPS], [0, 0.8, 0.8, 0, 0, 0.35, 1], lim),
+  quente: interpolate(t, [T.coletor, T.coletor + 0.8, T.inj - 0.3, T.inj + 0.3, T.agora + 0.5, T.fimVoz], [0, 0.8, 0.8, 0, 0, 0.3], lim) + (t > T.ronco ? 0.7 * forca(t) : 0),
 });
 // vista explodida flutuando de leve antes de montar
 const flutua = (t: number) => 0.012 * Math.sin(t * 1.6) * (1 - rampa(t, T.bloco, 1));
@@ -58,10 +62,10 @@ const flutua = (t: number) => 0.012 * Math.sin(t * 1.6) * (1 - rampa(t, T.bloco,
 // ───────── câmera: órbita em volta do motor (az = 0 → olhando do lado do escape, +Z) ─────────
 type Cam = {pos: THREE.Vector3; alvo: THREE.Vector3; fov: number};
 const K = (ts: number[], vs: number[]) => (t: number) => interpolate(t, ts, vs, {...lim, easing: suave});
-const kt = [0, 5.2, 9.0, 12.4, 15.0, 17.3, 19.0, 23.5, 25.6, 28.2, 30.2, 33.2, 38.9, 42.6, 45.3, 48.4];
-const AZ = K(kt, [0.95, 0.8, 0.62, 0.42, -0.35, -0.75, 0.22, 0.3, 0.1, -0.75, -0.95, -1.15, -1.4, -1.25, -1.05, -0.95]);
+const kt = [0, 5.2, 9.0, 12.4, 15.0, 17.3, 19.0, 23.5, 25.6, 28.2, 30.2, 33.2, 38.9, 42.6, 45.3, 55.9];
+const AZ = K(kt, [0.95, 0.8, 0.62, 0.42, -0.35, -0.75, 0.22, 0.3, 0.1, -0.75, -0.95, -1.15, -1.4, -1.25, -1.05, -0.92]);
 const EL = K(kt, [0.3, 0.32, 0.3, 0.36, 0.34, 0.26, 0.38, 0.66, 0.34, 0.3, 0.26, 0.24, 0.3, 0.26, 0.2, 0.16]);
-const DI = K(kt, [4.0, 3.6, 2.35, 2.2, 2.0, 1.7, 1.45, 1.95, 2.3, 2.3, 2.4, 2.3, 2.75, 2.5, 2.05, 1.7]);
+const DI = K(kt, [4.0, 3.6, 2.35, 2.2, 2.0, 1.7, 1.45, 1.95, 2.3, 2.3, 2.4, 2.3, 2.75, 2.5, 2.05, 1.98]);
 const AY = K(kt, [0.32, 0.3, 0.12, 0.16, 0.2, 0.18, 0.27, 0.24, 0.2, 0.19, 0.23, 0.23, 0.3, 0.27, 0.15, 0.15]);
 const AZZ = K(kt, [0, 0, 0, 0, 0, 0, 0.06, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
 // carros: corte seco 0,2 s antes de cada nome falado; a câmera gira sempre no mesmo ritmo em volta do motor (parece uma tomada só em que o carro muda)
@@ -77,7 +81,7 @@ export const cam = (t: number): Cam => {
     return {pos: alvo.clone().add(V(Math.sin(az) * Math.cos(el) * d, Math.sin(el) * d, Math.cos(az) * Math.cos(el) * d)), alvo, fov: 28};
   }
   const az = AZ(t) + 0.012 * t, el = EL(t), d = DI(t), alvo = V(0, Y0 + AY(t), AZZ(t));
-  if (t > T.fimVoz) {const k = Math.min(1, (t - T.fimVoz) / 3) * 0.0035; alvo.add(V(k * Math.sin(t * 97), k * Math.sin(t * 131), 0));} // o motor treme no ronco
+  if (t > T.fimVoz) {const k = forca(t) * 0.0032; alvo.add(V(k * Math.sin(t * 97), k * Math.sin(t * 131), 0));} // o motor treme no ronco
   return {pos: alvo.clone().add(V(Math.sin(az) * Math.cos(el) * d, Math.sin(el) * d, Math.cos(az) * Math.cos(el) * d)), alvo, fov: 28};
 };
 const poe = (k: THREE.PerspectiveCamera, c: Cam) => {k.fov = c.fov; k.near = 0.05; k.far = 60; k.position.copy(c.pos); k.lookAt(c.alvo); k.updateProjectionMatrix(); k.updateMatrixWorld();};
