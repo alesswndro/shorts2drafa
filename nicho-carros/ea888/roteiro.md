@@ -4,7 +4,7 @@ Formato **monta o motor**: o motor é montado peça por peça no estúdio escuro
 ("qual motor você acha que acabou de montar") antes da revelação; depois aparecem os carros que usam ele.
 Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 
-## Narração (RASCUNHO, aguardando aprovação)
+## Narração (APROVADA; gerada e acelerada 1,15× = 45,3 s, pausas mantidas: `remotion/public/ea888/voz.mp3`)
 > Imagina que você é um engenheiro alemão, e precisa criar um motor que caiba em quase tudo.
 > Você começa pelo bloco: ferro fundido, quatro cilindros em linha.
 > Embaixo, o virabrequim. Em cima dele, quatro pistões.

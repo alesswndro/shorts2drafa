@@ -1,0 +1,954 @@
+{
+ "duration": 45.322,
+ "segments": [
+  [
+   0.0,
+   4.8
+  ],
+  [
+   4.904,
+   8.626
+  ],
+  [
+   8.73,
+   12.243
+  ],
+  [
+   12.313,
+   17.461
+  ],
+  [
+   17.496,
+   22.887
+  ],
+  [
+   22.957,
+   26.609
+  ],
+  [
+   26.894,
+   30.087
+  ],
+  [
+   30.377,
+   33.183
+  ],
+  [
+   33.252,
+   38.887
+  ],
+  [
+   38.922,
+   42.574
+  ],
+  [
+   42.643,
+   45.357
+  ]
+ ],
+ "words": [
+  {
+   "w": "Imagina",
+   "line": 0,
+   "quote": false,
+   "start": 0.0,
+   "end": 0.348
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "quote": false,
+   "start": 0.383,
+   "end": 0.417
+  },
+  {
+   "w": "você",
+   "line": 0,
+   "quote": false,
+   "start": 0.487,
+   "end": 0.765
+  },
+  {
+   "w": "é",
+   "line": 0,
+   "quote": false,
+   "start": 0.8,
+   "end": 0.835
+  },
+  {
+   "w": "um",
+   "line": 0,
+   "quote": false,
+   "start": 0.87,
+   "end": 0.904
+  },
+  {
+   "w": "engenheiro",
+   "line": 0,
+   "quote": false,
+   "start": 0.974,
+   "end": 1.322
+  },
+  {
+   "w": "alemão,",
+   "line": 0,
+   "quote": false,
+   "start": 1.461,
+   "end": 1.948
+  },
+  {
+   "w": "e",
+   "line": 0,
+   "quote": false,
+   "start": 2.017,
+   "end": 2.087
+  },
+  {
+   "w": "precisa",
+   "line": 0,
+   "quote": false,
+   "start": 2.157,
+   "end": 2.365
+  },
+  {
+   "w": "criar",
+   "line": 0,
+   "quote": false,
+   "start": 2.435,
+   "end": 2.574
+  },
+  {
+   "w": "um",
+   "line": 0,
+   "quote": false,
+   "start": 2.643,
+   "end": 2.678
+  },
+  {
+   "w": "motor",
+   "line": 0,
+   "quote": false,
+   "start": 2.713,
+   "end": 3.061
+  },
+  {
+   "w": "que",
+   "line": 0,
+   "quote": false,
+   "start": 3.096,
+   "end": 3.13
+  },
+  {
+   "w": "caiba",
+   "line": 0,
+   "quote": false,
+   "start": 3.27,
+   "end": 3.478
+  },
+  {
+   "w": "em",
+   "line": 0,
+   "quote": false,
+   "start": 3.583,
+   "end": 3.687
+  },
+  {
+   "w": "quase",
+   "line": 0,
+   "quote": false,
+   "start": 3.722,
+   "end": 3.965
+  },
+  {
+   "w": "tudo.",
+   "line": 0,
+   "quote": false,
+   "start": 4.104,
+   "end": 4.8
+  },
+  {
+   "w": "Você",
+   "line": 1,
+   "quote": false,
+   "start": 4.904,
+   "end": 5.009
+  },
+  {
+   "w": "começa",
+   "line": 1,
+   "quote": false,
+   "start": 5.113,
+   "end": 5.287
+  },
+  {
+   "w": "pelo",
+   "line": 1,
+   "quote": false,
+   "start": 5.357,
+   "end": 5.496
+  },
+  {
+   "w": "bloco:",
+   "line": 1,
+   "quote": false,
+   "start": 5.565,
+   "end": 6.191
+  },
+  {
+   "w": "ferro",
+   "line": 1,
+   "quote": false,
+   "start": 6.261,
+   "end": 6.4
+  },
+  {
+   "w": "fundido,",
+   "line": 1,
+   "quote": false,
+   "start": 6.47,
+   "end": 7.165
+  },
+  {
+   "w": "quatro",
+   "line": 1,
+   "quote": false,
+   "start": 7.2,
+   "end": 7.443
+  },
+  {
+   "w": "cilindros",
+   "line": 1,
+   "quote": false,
+   "start": 7.513,
+   "end": 7.861
+  },
+  {
+   "w": "em",
+   "line": 1,
+   "quote": false,
+   "start": 7.93,
+   "end": 8.0
+  },
+  {
+   "w": "linha.",
+   "line": 1,
+   "quote": false,
+   "start": 8.07,
+   "end": 8.626
+  },
+  {
+   "w": "Embaixo,",
+   "line": 2,
+   "quote": false,
+   "start": 8.73,
+   "end": 9.252
+  },
+  {
+   "w": "o",
+   "line": 2,
+   "quote": false,
+   "start": 9.287,
+   "end": 9.322
+  },
+  {
+   "w": "virabrequim.",
+   "line": 2,
+   "quote": false,
+   "start": 9.391,
+   "end": 10.157
+  },
+  {
+   "w": "Em",
+   "line": 2,
+   "quote": false,
+   "start": 10.226,
+   "end": 10.296
+  },
+  {
+   "w": "cima",
+   "line": 2,
+   "quote": false,
+   "start": 10.33,
+   "end": 10.504
+  },
+  {
+   "w": "dele,",
+   "line": 2,
+   "quote": false,
+   "start": 10.574,
+   "end": 10.991
+  },
+  {
+   "w": "quatro",
+   "line": 2,
+   "quote": false,
+   "start": 11.026,
+   "end": 11.27
+  },
+  {
+   "w": "pistões.",
+   "line": 2,
+   "quote": false,
+   "start": 11.339,
+   "end": 12.243
+  },
+  {
+   "w": "Depois,",
+   "line": 3,
+   "quote": false,
+   "start": 12.313,
+   "end": 12.661
+  },
+  {
+   "w": "o",
+   "line": 3,
+   "quote": false,
+   "start": 12.73,
+   "end": 12.765
+  },
+  {
+   "w": "cabeçote",
+   "line": 3,
+   "quote": false,
+   "start": 12.8,
+   "end": 13.287
+  },
+  {
+   "w": "de",
+   "line": 3,
+   "quote": false,
+   "start": 13.322,
+   "end": 13.357
+  },
+  {
+   "w": "alumínio:",
+   "line": 3,
+   "quote": false,
+   "start": 13.391,
+   "end": 14.052
+  },
+  {
+   "w": "dezesseis",
+   "line": 3,
+   "quote": false,
+   "start": 14.122,
+   "end": 14.539
+  },
+  {
+   "w": "válvulas",
+   "line": 3,
+   "quote": false,
+   "start": 14.678,
+   "end": 15.096
+  },
+  {
+   "w": "e",
+   "line": 3,
+   "quote": false,
+   "start": 15.165,
+   "end": 15.235
+  },
+  {
+   "w": "dois",
+   "line": 3,
+   "quote": false,
+   "start": 15.304,
+   "end": 15.513
+  },
+  {
+   "w": "comandos,",
+   "line": 3,
+   "quote": false,
+   "start": 15.583,
+   "end": 16.139
+  },
+  {
+   "w": "puxados",
+   "line": 3,
+   "quote": false,
+   "start": 16.185,
+   "end": 16.487
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "quote": false,
+   "start": 16.557,
+   "end": 16.626
+  },
+  {
+   "w": "corrente.",
+   "line": 3,
+   "quote": false,
+   "start": 16.696,
+   "end": 17.461
+  },
+  {
+   "w": "E",
+   "line": 4,
+   "quote": false,
+   "start": 17.496,
+   "end": 17.53
+  },
+  {
+   "w": "olha",
+   "line": 4,
+   "quote": false,
+   "start": 17.565,
+   "end": 17.67
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "quote": false,
+   "start": 17.704,
+   "end": 17.739
+  },
+  {
+   "w": "esperto:",
+   "line": 4,
+   "quote": false,
+   "start": 17.809,
+   "end": 18.435
+  },
+  {
+   "w": "você",
+   "line": 4,
+   "quote": false,
+   "start": 18.47,
+   "end": 18.643
+  },
+  {
+   "w": "coloca",
+   "line": 4,
+   "quote": false,
+   "start": 18.713,
+   "end": 18.922
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "quote": false,
+   "start": 18.957,
+   "end": 18.991
+  },
+  {
+   "w": "coletor",
+   "line": 4,
+   "quote": false,
+   "start": 19.026,
+   "end": 19.339
+  },
+  {
+   "w": "de",
+   "line": 4,
+   "quote": false,
+   "start": 19.409,
+   "end": 19.443
+  },
+  {
+   "w": "escape",
+   "line": 4,
+   "quote": false,
+   "start": 19.478,
+   "end": 19.965
+  },
+  {
+   "w": "dentro",
+   "line": 4,
+   "quote": false,
+   "start": 20.07,
+   "end": 20.243
+  },
+  {
+   "w": "do",
+   "line": 4,
+   "quote": false,
+   "start": 20.313,
+   "end": 20.383
+  },
+  {
+   "w": "cabeçote,",
+   "line": 4,
+   "quote": false,
+   "start": 20.417,
+   "end": 21.078
+  },
+  {
+   "w": "resfriado",
+   "line": 4,
+   "quote": false,
+   "start": 21.183,
+   "end": 21.635
+  },
+  {
+   "w": "pela",
+   "line": 4,
+   "quote": false,
+   "start": 21.67,
+   "end": 21.843
+  },
+  {
+   "w": "água",
+   "line": 4,
+   "quote": false,
+   "start": 21.913,
+   "end": 22.017
+  },
+  {
+   "w": "do",
+   "line": 4,
+   "quote": false,
+   "start": 22.052,
+   "end": 22.087
+  },
+  {
+   "w": "motor.",
+   "line": 4,
+   "quote": false,
+   "start": 22.122,
+   "end": 22.887
+  },
+  {
+   "w": "Injeção",
+   "line": 5,
+   "quote": false,
+   "start": 22.957,
+   "end": 23.235
+  },
+  {
+   "w": "direta,",
+   "line": 5,
+   "quote": false,
+   "start": 23.304,
+   "end": 23.861
+  },
+  {
+   "w": "e",
+   "line": 5,
+   "quote": false,
+   "start": 23.93,
+   "end": 24.0
+  },
+  {
+   "w": "pra",
+   "line": 5,
+   "quote": false,
+   "start": 24.07,
+   "end": 24.139
+  },
+  {
+   "w": "fechar…",
+   "line": 5,
+   "quote": false,
+   "start": 24.243,
+   "end": 24.835
+  },
+  {
+   "w": "um",
+   "line": 5,
+   "quote": false,
+   "start": 24.87,
+   "end": 24.904
+  },
+  {
+   "w": "turbo.",
+   "line": 5,
+   "quote": false,
+   "start": 25.113,
+   "end": 25.809
+  },
+  {
+   "w": "Dois",
+   "line": 5,
+   "quote": false,
+   "start": 25.843,
+   "end": 25.948
+  },
+  {
+   "w": "litros.",
+   "line": 5,
+   "quote": false,
+   "start": 26.087,
+   "end": 26.609
+  },
+  {
+   "w": "Mas",
+   "line": 6,
+   "quote": false,
+   "start": 26.894,
+   "end": 26.922
+  },
+  {
+   "w": "antes:",
+   "line": 6,
+   "quote": false,
+   "start": 26.991,
+   "end": 27.548
+  },
+  {
+   "w": "comenta",
+   "line": 6,
+   "quote": false,
+   "start": 27.617,
+   "end": 27.896
+  },
+  {
+   "w": "aí",
+   "line": 6,
+   "quote": false,
+   "start": 27.93,
+   "end": 28.035
+  },
+  {
+   "w": "qual",
+   "line": 6,
+   "quote": false,
+   "start": 28.104,
+   "end": 28.243
+  },
+  {
+   "w": "motor",
+   "line": 6,
+   "quote": false,
+   "start": 28.417,
+   "end": 28.591
+  },
+  {
+   "w": "você",
+   "line": 6,
+   "quote": false,
+   "start": 28.626,
+   "end": 28.8
+  },
+  {
+   "w": "acha",
+   "line": 6,
+   "quote": false,
+   "start": 28.87,
+   "end": 29.009
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "quote": false,
+   "start": 29.043,
+   "end": 29.078
+  },
+  {
+   "w": "acabou",
+   "line": 6,
+   "quote": false,
+   "start": 29.148,
+   "end": 29.426
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "quote": false,
+   "start": 29.496,
+   "end": 29.565
+  },
+  {
+   "w": "montar.",
+   "line": 6,
+   "quote": false,
+   "start": 29.67,
+   "end": 30.087
+  },
+  {
+   "w": "Parabéns,",
+   "line": 7,
+   "quote": false,
+   "start": 30.377,
+   "end": 30.887
+  },
+  {
+   "w": "você",
+   "line": 7,
+   "quote": false,
+   "start": 30.957,
+   "end": 31.096
+  },
+  {
+   "w": "montou",
+   "line": 7,
+   "quote": false,
+   "start": 31.165,
+   "end": 31.443
+  },
+  {
+   "w": "um",
+   "line": 7,
+   "quote": false,
+   "start": 31.478,
+   "end": 31.513
+  },
+  {
+   "w": "EA888.",
+   "line": 7,
+   "quote": false,
+   "start": 31.722,
+   "end": 33.183
+  },
+  {
+   "w": "Ele",
+   "line": 8,
+   "quote": false,
+   "start": 33.252,
+   "end": 33.322
+  },
+  {
+   "w": "tá",
+   "line": 8,
+   "quote": false,
+   "start": 33.391,
+   "end": 33.461
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "quote": false,
+   "start": 33.496,
+   "end": 33.53
+  },
+  {
+   "w": "Golf",
+   "line": 8,
+   "quote": false,
+   "start": 33.6,
+   "end": 33.809
+  },
+  {
+   "w": "GTI,",
+   "line": 8,
+   "quote": false,
+   "start": 33.878,
+   "end": 34.504
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "quote": false,
+   "start": 34.574,
+   "end": 34.643
+  },
+  {
+   "w": "Jetta",
+   "line": 8,
+   "quote": false,
+   "start": 34.713,
+   "end": 34.991
+  },
+  {
+   "w": "GLI,",
+   "line": 8,
+   "quote": false,
+   "start": 35.061,
+   "end": 35.687
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "quote": false,
+   "start": 35.722,
+   "end": 35.757
+  },
+  {
+   "w": "Tiguan,",
+   "line": 8,
+   "quote": false,
+   "start": 35.826,
+   "end": 36.383
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "quote": false,
+   "start": 36.417,
+   "end": 36.452
+  },
+  {
+   "w": "Audi",
+   "line": 8,
+   "quote": false,
+   "start": 36.522,
+   "end": 36.73
+  },
+  {
+   "w": "A3…",
+   "line": 8,
+   "quote": false,
+   "start": 36.765,
+   "end": 37.357
+  },
+  {
+   "w": "e",
+   "line": 8,
+   "quote": false,
+   "start": 37.391,
+   "end": 37.426
+  },
+  {
+   "w": "até",
+   "line": 8,
+   "quote": false,
+   "start": 37.496,
+   "end": 37.739
+  },
+  {
+   "w": "no",
+   "line": 8,
+   "quote": false,
+   "start": 37.774,
+   "end": 37.843
+  },
+  {
+   "w": "Porsche",
+   "line": 8,
+   "quote": false,
+   "start": 37.913,
+   "end": 38.122
+  },
+  {
+   "w": "Macan.",
+   "line": 8,
+   "quote": false,
+   "start": 38.191,
+   "end": 38.887
+  },
+  {
+   "w": "De",
+   "line": 9,
+   "quote": false,
+   "start": 38.922,
+   "end": 38.957
+  },
+  {
+   "w": "cento",
+   "line": 9,
+   "quote": false,
+   "start": 39.096,
+   "end": 39.27
+  },
+  {
+   "w": "e",
+   "line": 9,
+   "quote": false,
+   "start": 39.304,
+   "end": 39.374
+  },
+  {
+   "w": "oitenta",
+   "line": 9,
+   "quote": false,
+   "start": 39.443,
+   "end": 39.722
+  },
+  {
+   "w": "a",
+   "line": 9,
+   "quote": false,
+   "start": 39.861,
+   "end": 39.93
+  },
+  {
+   "w": "mais",
+   "line": 9,
+   "quote": false,
+   "start": 40.07,
+   "end": 40.209
+  },
+  {
+   "w": "de",
+   "line": 9,
+   "quote": false,
+   "start": 40.278,
+   "end": 40.348
+  },
+  {
+   "w": "trezentos",
+   "line": 9,
+   "quote": false,
+   "start": 40.417,
+   "end": 40.904
+  },
+  {
+   "w": "cavalos,",
+   "line": 9,
+   "quote": false,
+   "start": 40.974,
+   "end": 41.426
+  },
+  {
+   "w": "dependendo",
+   "line": 9,
+   "quote": false,
+   "start": 41.461,
+   "end": 41.809
+  },
+  {
+   "w": "do",
+   "line": 9,
+   "quote": false,
+   "start": 41.843,
+   "end": 41.878
+  },
+  {
+   "w": "carro.",
+   "line": 9,
+   "quote": false,
+   "start": 41.948,
+   "end": 42.574
+  },
+  {
+   "w": "Agora",
+   "line": 10,
+   "quote": false,
+   "start": 42.643,
+   "end": 42.852
+  },
+  {
+   "w": "escuta",
+   "line": 10,
+   "quote": false,
+   "start": 42.922,
+   "end": 43.2
+  },
+  {
+   "w": "ele…",
+   "line": 10,
+   "quote": false,
+   "start": 43.339,
+   "end": 43.687
+  },
+  {
+   "w": "com",
+   "line": 10,
+   "quote": false,
+   "start": 43.722,
+   "end": 43.757
+  },
+  {
+   "w": "umas",
+   "line": 10,
+   "quote": false,
+   "start": 43.826,
+   "end": 43.965
+  },
+  {
+   "w": "modificações",
+   "line": 10,
+   "quote": false,
+   "start": 44.035,
+   "end": 44.522
+  },
+  {
+   "w": "básicas.",
+   "line": 10,
+   "quote": false,
+   "start": 44.661,
+   "end": 45.357
+  }
+ ]
+}
