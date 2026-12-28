@@ -47,3 +47,11 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
   - Golf GTI Mk7 ou Mk7.5 · Jetta GLI (Mk7) · Tiguan (Allspace, 2ª geração) · Audi A3 8V · Porsche Macan (95B).
   - Até ~300 mil triângulos cada; carroceria, vidros e rodas separados.
 - Motor inteiro modelado em código (bloco, virabrequim, pistões, cabeçote, comandos, corrente, turbo).
+
+## Estado (passado pro Claude do PC)
+- Narração aprovada: `remotion/public/ea888/voz.mp3` (1,15×, 45,3 s), `align.json`, `roteiro.txt`.
+- Motor em código: `remotion/src/ea888/motor.tsx` (EA888 com medidas reais 82,5 × 92,8 mm, biela 144, passo 88; cada peça tem "monta" 0→1).
+- Vídeo: `remotion/src/ea888/Video.tsx` (composições `EA888`, `EA888-teste` = 4,6 s→10,6 s, `EA888-previa`). Rascunho da montagem até o CTA; falta carros, contador, final e o mix.
+- Problemas vistos no rascunho: bielas estouram de brilho (bloom); rótulos cortam na borda; volante é um disco grande e chapado; "2.0" fica atrás do cabeçote; turbo tapa o motor no CTA; contorno do fundo do bloco polui no raio-x.
+- Modelos dos carros (não vão pro Git, ficam em `remotion/public/ea888/carros/`): golf.glb (GTI 2021, Mk8, 260k tris), jetta.glb (GLI 2025, 385k), tiguan.glb (Tiguan R, 2,1 mi tris, 86 MB: precisa simplificar), a3.glb (A3 2021 = 8Y, 194k), macan.glb (Macan Turbo 2019, 148k: tirar o emblema "Turbo", o Turbo é V6).
+- Falta: `tools/som_ea888.mjs` (copiar som_911) e os sons do EA888.
