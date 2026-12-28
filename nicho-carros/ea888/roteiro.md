@@ -82,4 +82,4 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 ## Sons (cortados dos vídeos do dono, que vieram com a tela preta: separados só pelo volume e pelo giro)
 - `remotion/public/ea888/sons/ea888-partida.wav` (3,5 s): arranque e pega por volta de 0,8 s.
 - `ea888-marcha-lenta.wav` (10 s): marcha lenta estável, pra cama.
-- `ea888-aceleradas-1.wav` (10,6 s) e `ea888-aceleradas-2.wav` (7 s): aceleradas; o dono confirma de ouvido qual é a melhor pro ronco do final.
+- `ea888-aceleradas-1.wav` (10,6 s) e `ea888-aceleradas-2.wav` (7 s): aceleradas; o dono conferiu de ouvido: os 4 cortes estão certos. Ronco do final: `ea888-aceleradas-2` por padrão (é o bloco final, mais longo no alto); trocar pela 1 se o dono preferir.
