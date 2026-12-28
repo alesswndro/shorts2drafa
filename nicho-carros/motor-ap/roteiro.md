@@ -1,0 +1,45 @@
+# Motor AP: "o Brasil se recusa a largar ele"
+
+Formato **adivinha o motor** (ver `CLAUDE.md`). O nome só aparece na revelação. Visual de referência: EA888 (`remotion/src/ea888/`).
+Um carro só no vídeo: **Gol quadrado (GTI)**.
+
+## Narração (RASCUNHO v1, aguardando aprovação; não gerar a fala antes)
+> Mano, esse motor saiu de linha faz mais de dez anos. E o Brasil se recusa a largar ele.
+> A receita é simples: bloco de ferro, quatro cilindros em linha e só oito válvulas.
+> Um comando só, puxado por correia. E de fábrica, nada de turbo.
+> E olha que esperto: o bloco é tão parrudo que a galera coloca o turbo por conta própria. Resultado? Tem preparado passando dos mil cavalos.
+> Foi com ele que o Brasil teve o primeiro carro nacional com injeção eletrônica. E até a Ford já usou.
+> Só que nem tudo são flores: a correia tem prazo. Esqueceu de trocar, ele te deixa na rua.
+> Mas antes de eu falar qual é: comenta aí qual motor você acha que é.
+> É o AP, da Volkswagen. O motor do Gol, da Parati, da Saveiro e do Santana.
+> Agora escuta isso… é ele!
+
+## Fatos para conferir
+- "AP" = Alta Performance, nome de propaganda usado a partir de 1985; internamente é o EA827. No Brasil essa família chegou em 1974, no Passat.
+- Fim de linha: as fontes divergem entre 2012 (Parati) e 2013 (Gol G4) → "mais de dez anos" vale nos dois casos.
+- Bloco de ferro, cabeçote de alumínio, 8 válvulas, 1 comando no cabeçote, correia dentada (o Gol GTI 16V é exceção, fica fora). Conhecimento geral, sem fonte aberta: **o dono confirma**.
+- AP-2000 do Gol GTI: 82,5 × 92,8 mm, 120 cv. AP-1800: 81 × 86,4 mm.
+- Gol GTI: mostrado no Salão de 1988, linha 1989, primeiro nacional com injeção eletrônica.
+- Ford com motor AP (Autolatina): Escort, Del Rey, Belina e Pampa, a partir de 1989.
+- Mais de mil cavalos: relato de preparadores, em motor quase todo refeito e às vezes sem o bloco original. Na tela: "PREPARADO".
+- Não dizer que empena (ou não) válvula quando a correia arrebenta: sem fonte.
+
+## Cenas (tempos estimados)
+| Tempo | Narração | Imagem | Som |
+|---|---|---|---|
+| 0–6 s | "saiu de linha… se recusa a largar" | Motor no escuro, só o contorno; a luz corre pela tampa de válvulas (sem nome). | Marcha lenta |
+| 6–12 s | "bloco de ferro… oito válvulas" | Bloco vira vidro: 4 pistões trabalhando, 8 válvulas acendem. Rótulos "4 EM LINHA", "8V". | Abafada, cliques |
+| 12–17 s | "um comando só… correia… nada de turbo" | Câmera vai pra frente do motor: correia girando, comando em cima. Rótulo "1 COMANDO". | Metal girando |
+| 17–26 s | "bloco parrudo… mil cavalos" | O turbo encaixa e gira; dutos em laranja. Contador 120 → 1.000+ cv, rótulo "PREPARADO". | Clique, turbo enchendo |
+| 26–33 s | "injeção eletrônica… até a Ford" | Bicos encaixam e pulverizam; rótulo "1989 · INJEÇÃO ELETRÔNICA". | Cliques |
+| 33–39 s | "a correia tem prazo" | Close na correia gasta; ela para e o motor apaga. | O motor morre |
+| 39–43 s | CTA | Motor parado no escuro, "Qual motor é esse?" no alto. | Drone ou ambiente bem baixo |
+| 43–50 s | "É o AP…" | Luz acende, título "AP" em laranja; Gol quadrado se forma em raio-x em volta do motor e vira pintura sólida. | Partida |
+| 50 s–fim | "é ele!" | Gol inteiro girando, pistões acompanhando o ronco até o áudio acabar. "Comenta qual motor você quer ver" no alto. | Ronco |
+
+## Materiais que faltam
+- **Gol quadrado em GLB** (GTI de preferência), até ~300 mil triângulos, licença que permita uso comercial (CC BY). Não achei nenhum confirmado.
+- **Sons de um AP**: partida, marcha lenta (~10 s) e aceleradas (~10 s).
+
+## Aproveitado do EA888
+Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer: bloco mais alto e inclinado, cabeçote 8V de um comando, correia, tampa, motor **longitudinal** no cofre.
