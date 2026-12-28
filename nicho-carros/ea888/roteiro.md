@@ -37,7 +37,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 | "injeção direta… um turbo. Dois litros." | Bicos encaixam; o turbo encaixa colado no cabeçote e começa a girar. Número "2.0" entra limpo. | Clique, turbo enchendo |
 | CTA | Motor completo girando devagar no escuro; "Qual motor é esse?" no alto. | Cama |
 | "Parabéns, você montou um EA888" | Luz acende no motor; título "EA888" em laranja. | Partida |
-| Carros | Cada carro em 3D girando no estúdio (~1,2 s cada), com o nome embaixo e o cofre em raio-x mostrando o EA888 lá dentro. Ordem: Golf GTI → Jetta GLI → Tiguan → Audi A3 → Porsche Macan (o arremate). | Whoosh leve na troca |
+| Carros | Ver "Sequência dos carros" abaixo. | Whoosh leve na troca |
 | "180 a mais de 300 cavalos" | Contador "180 → 300+ cv". | — |
 | "escuta ele… modificações básicas" | Ronco sobe, corte seco no pico (loop). "Comenta qual motor você quer ver montado" no alto. | Ronco |
 
@@ -55,3 +55,11 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 - Problemas vistos no rascunho: bielas estouram de brilho (bloom); rótulos cortam na borda; volante é um disco grande e chapado; "2.0" fica atrás do cabeçote; turbo tapa o motor no CTA; contorno do fundo do bloco polui no raio-x.
 - Modelos dos carros (não vão pro Git, ficam em `remotion/public/ea888/carros/`): golf.glb (GTI 2021, Mk8, 260k tris), jetta.glb (GLI 2025, 385k), tiguan.glb (Tiguan R, 2,1 mi tris, 86 MB: precisa simplificar), a3.glb (A3 2021 = 8Y, 194k), macan.glb (Macan Turbo 2019, 148k: tirar o emblema "Turbo", o Turbo é V6).
 - Falta: `tools/som_ea888.mjs` (copiar som_911) e os sons do EA888.
+
+## Sequência dos carros (decidido)
+- O EA888 continua no centro; cada carro se forma em volta dele em **raio-x** (carroceria de vidro), com o motor brilhando no cofre.
+- Troca com **corte seco**, whoosh bem leve; a câmera continua girando no mesmo ritmo (parece uma tomada só em que o carro muda).
+- Nome pequeno embaixo, SF Pro Medium cinza espaçado: "VOLKSWAGEN GOLF GTI", "VOLKSWAGEN JETTA GLI", "VOLKSWAGEN TIGUAN R", "AUDI A3", "PORSCHE MACAN".
+- **Cada carro entra 0,2 s ANTES da palavra** (imagem adiantada lê como sincronizada; atrasada parece delay). Não passar de 0,2 s.
+- Cortes (narração acelerada, já com −0,2 s): Golf **33,40** · Jetta **34,51** · Tiguan **35,63** · Audi A3 **36,32** · Macan **37,71**.
+- O Macan é o arremate: a luz acende inteira e ele sai do raio-x pra pintura sólida; fica até o contador "180 → 300+ cv" (entra em 38,92) e segue até "Agora escuta ele" (42,64).
