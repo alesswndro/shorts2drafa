@@ -28,6 +28,7 @@ import {P911, P911_DURATION} from './p911/P911';
 import {Cover911} from './p911/Cover';
 import {PreviaEA888} from './ea888/Previa';
 import {PreviaCarros} from './ea888/PreviaCarros';
+import {CoverEA888} from './ea888/Cover';
 import {EA888Video, EA888_DURATION} from './ea888/Video';
 import {LogoPerfil, LogoPerfilBranco, LogoHorizontal, BannerYT, MarcaDagua, MarcaDaguaQuadrada} from './marca/Logo';
 import {CardR6, BannerR6, CardRafa, BannerRafa, ELENCO_R6, ELENCO_RAFA} from './curso/Personagens';
@@ -132,6 +133,10 @@ export const Root: React.FC = () => (
     <Composition id="EA888-teste-som" component={EA888Video} defaultProps={{de: 29.6, som: true}} durationInFrames={165} fps={30} width={1080} height={1920} />
     <Composition id="EA888-teste-final" component={EA888Video} defaultProps={{de: 42.4, som: true}} durationInFrames={405} fps={30} width={1080} height={1920} />
     <Composition id="EA888-teste-carros" component={EA888Video} defaultProps={{de: 33.2, som: true}} durationInFrames={290} fps={30} width={1080} height={1920} />
+    <Composition id="EA888-capa-9x16" component={CoverEA888} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="EA888-capa-3x4" component={CoverEA888} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
+    <Composition id="EA888-capa-misterio-9x16" component={CoverEA888} defaultProps={{h: 1920, misterio: true}} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="EA888-capa-misterio-3x4" component={CoverEA888} defaultProps={{h: 1440, misterio: true}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="EA888-previa" component={PreviaEA888} durationInFrames={1} fps={30} width={2400} height={1200} />
     <Composition id="EA888-carros" component={PreviaCarros} durationInFrames={1} fps={30} width={2400} height={2400} />
     <Composition id="P911-previa" component={Previa911} durationInFrames={1} fps={30} width={2000} height={1120} />

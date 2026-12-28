@@ -65,7 +65,7 @@ const K = (ts: number[], vs: number[]) => (t: number) => interpolate(t, ts, vs, 
 const kt = [0, 5.2, 9.0, 12.4, 15.0, 17.3, 19.0, 23.5, 25.6, 28.2, 30.2, 33.2, 38.9, 42.6, 45.3, 55.9];
 const AZ = K(kt, [0.95, 0.8, 0.62, 0.42, -0.35, -0.75, 0.22, 0.3, 0.1, -0.75, -0.95, -1.15, -1.4, -1.25, -1.05, -0.92]);
 const EL = K(kt, [0.3, 0.32, 0.3, 0.36, 0.34, 0.26, 0.38, 0.66, 0.34, 0.3, 0.26, 0.24, 0.3, 0.26, 0.2, 0.16]);
-const DI = K(kt, [4.0, 3.6, 2.35, 2.2, 2.0, 1.7, 1.45, 1.95, 2.3, 2.3, 2.4, 2.3, 2.75, 2.5, 2.05, 1.98]);
+const DI = K(kt, [4.0, 3.6, 2.35, 2.2, 2.1, 2.1, 1.9, 1.98, 2.3, 2.3, 2.4, 2.3, 2.75, 2.5, 2.05, 1.98]);
 const AY = K(kt, [0.32, 0.3, 0.12, 0.16, 0.2, 0.18, 0.27, 0.24, 0.2, 0.19, 0.23, 0.23, 0.3, 0.27, 0.15, 0.15]);
 const AZZ = K(kt, [0, 0, 0, 0, 0, 0, 0.06, 0, 0, 0, 0, 0, 0, 0, 0, 0]);
 // carros: corte seco 0,2 s antes de cada nome falado; a câmera gira sempre no mesmo ritmo em volta do motor (parece uma tomada só em que o carro muda)
@@ -120,7 +120,7 @@ const CenaMotor: React.FC<{t: number}> = ({t}) => {
   const {scene} = useThree();
   scene.environmentRotation.set(0, 0.4 + 0.05 * t, 0);
   // começa quase no escuro; a luz abre conforme o motor fica pronto; na revelação acende tudo
-  scene.environmentIntensity = interpolate(t, [0, 1.2, T.cta, T.cta + 0.6, T.parabens, T.parabens + 0.5, T.agora, T.agora + 0.8], [0.08, 0.55, 0.65, 0.42, 0.42, 0.95, 0.95, 0.6], lim);
+  scene.environmentIntensity = interpolate(t, [0, 0.5, T.cta, T.cta + 0.6, T.parabens, T.parabens + 0.5, T.agora, T.agora + 0.8], [0.25, 0.6, 0.65, 0.42, 0.42, 0.95, 0.95, 0.6], lim);
   if (scene.fog) {(scene.fog as THREE.Fog).near = 6; (scene.fog as THREE.Fog).far = 14;}
   const e = estado(t), destaque = interpolate(t, [T.bloco - 0.1, T.bloco + 0.4, T.bloco + 2.2], [0, 1, 0.35], lim);
   return (

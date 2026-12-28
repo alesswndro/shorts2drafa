@@ -65,7 +65,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 
 - Som: `node tools/som_ea888.mjs` com os sons reais: marcha lenta abafada como cama, partida pegando junto de "EA888" (31,72 s) e a aceleradas-1 inteira no final, a partir de 45,3 s. O vídeo dura 55,9 s: espera o ronco acabar (pedido do dono).
 - Testes de som: `EA888-teste-som` (partida, 5,5 s) e `EA888-teste-final` (ronco, 13,5 s).
-- Falta: aprovar os testes, vídeo final, capas e descrição.
+- **Pronto:** vídeo final `out/ea888.mp4` (55,9 s; `npx remotion render EA888 out/ea888.mp4 --gl=angle --crf=17`), capas `ea888-9x16.png` e `ea888-3x4.png` e as de mistério `ea888-misterio-*.png` (composições `EA888-capa-*`). Falta publicar.
 - "Sequência dos carros" abaixo: já implementada.
 - Macan: o dono decidiu usar este modelo mesmo (licença não comercial, avisado). Nomes de autor e placas conferidos: nenhum aparece no vídeo; os créditos vão na descrição.
 
