@@ -1,0 +1,47 @@
+# EA888: "você montou um…" (o motor que tá em todo lugar)
+
+Formato **monta o motor**: o motor é montado peça por peça no estúdio escuro, sem dizer qual é. O CTA pede o chute
+("qual motor você acha que acabou de montar") antes da revelação; depois aparecem os carros que usam ele.
+Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
+
+## Narração (RASCUNHO, aguardando aprovação)
+> Mano, bora montar um motor. No final, você vai descobrir que ele tá num monte de carro que você conhece.
+> Primeiro, o bloco: ferro fundido, quatro cilindros em linha.
+> Aqui embaixo, o virabrequim. Em cima dele, quatro pistões.
+> Agora o cabeçote de alumínio: dezesseis válvulas e dois comandos, puxados por corrente.
+> E olha que esperto: o coletor de escape já vem dentro do cabeçote, resfriado pela água do motor.
+> Injeção direta, e pra fechar… um turbo. Dois litros.
+> Mas antes: comenta aí qual motor você acha que acabou de montar.
+> Parabéns, você montou um EA888.
+> Ele tá no Golf GTI, no Golf R, no Jetta GLI, no Tiguan, no Audi A3, no S3, no A4… e até no Porsche Macan.
+> De cento e oitenta a mais de trezentos cavalos, dependendo do carro.
+> Agora escuta isso… é ele!
+
+~125 palavras ≈ 47 s.
+
+## Fatos para conferir
+- EA888: família de motores 4 cilindros turbo de injeção direta do grupo VW (1.8 e 2.0 TSI/TFSI), desde 2008, hoje na 4ª geração.
+- Bloco de ferro fundido (paredes finas na 3ª geração), cabeçote de alumínio, 16 válvulas, duplo comando, corrente de comando.
+- Coletor de escape integrado ao cabeçote e refrigerado a água: a partir da 3ª geração.
+- Carros (2.0 EA888, conforme geração e mercado): Golf GTI, Golf R, Jetta GLI, Tiguan, Audi A3/S3, A4, Porsche Macan (versão de entrada 2.0, 2014–2024).
+- Potência: de 180 cv (1.8 TFSI do A3) a mais de 300 cv (Golf R / S3 mais novos) → "de 180 a mais de 300".
+
+## Cenas
+| Narração | Imagem | Som |
+|---|---|---|
+| "bora montar um motor" | Estúdio escuro, chão fosco, uma luz de cima. Nada na mesa ainda. | Cama baixa |
+| "o bloco" | O bloco desce devagar e assenta; 4 cilindros vistos de cima, rótulo "4 EM LINHA". | Clique pesado |
+| "virabrequim… quatro pistões" | Virabrequim entra por baixo e gira; pistões descem um a um nos cilindros (raio-x do bloco). | Clique em cada pistão, metal girando |
+| "cabeçote… 16 válvulas, dois comandos, corrente" | Cabeçote desce e assenta; comandos encaixam; a corrente se fecha. Rótulos "16V", "DOHC". | Cliques |
+| "coletor dentro do cabeçote" | Cabeçote em raio-x: os 4 dutos de escape se juntam lá dentro; água azul circulando em volta. | Água/whoosh leve |
+| "injeção direta… um turbo. Dois litros." | Bicos encaixam; o turbo encaixa colado no cabeçote e começa a girar. Número "2.0" entra limpo. | Clique, turbo enchendo |
+| CTA | Motor completo girando devagar no escuro; "Qual motor é esse?" no alto. | Cama |
+| "Parabéns, você montou um EA888" | Luz acende no motor; título "EA888" em laranja. | Partida |
+| Carros | Silhuetas de lado em linha fina azul, uma por vez, com o nome embaixo; o motor pequeno brilha no cofre de cada uma. Macan por último. | Clique a cada carro |
+| "180 a mais de 300 cavalos" | Contador "180 → 300+ cv". | — |
+| "é ele!" | Ronco sobe, corte seco no pico (loop). "Comenta qual motor você quer ver montado" no alto. | Ronco |
+
+## Materiais que faltam
+- **Sons de um EA888** (Golf GTI, Golf R, Jetta GLI ou A3/S3 2.0): marcha lenta parado e aceleradas fortes.
+- **Silhuetas dos carros**: fotos de perfil (de lado, fundo limpo) ou blueprints de cada um. Eu converto em linha fina.
+- Motor inteiro modelado em código (bloco, virabrequim, pistões, cabeçote, comandos, corrente, turbo). Não precisa de modelo 3D de carro.

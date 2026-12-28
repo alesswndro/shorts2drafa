@@ -1,5 +1,7 @@
 # Audi A3 (8V) · motor EA888 2.0 TFSI: "a fábrica deixou cavalo guardado"
 
+> **Cancelado:** o dono preferiu fazer só o vídeo do motor EA888 (`nicho-carros/ea888/`).
+
 Formato **adivinha o carro** (ver `CLAUDE.md`). O nome só aparece na revelação. Isca nos comentários: o **Golf GTI** (mesmo motor e mesma plataforma).
 
 ## Narração (RASCUNHO v2, aguardando aprovação). Foco: por que o brasileiro ama: é fácil de ganhar potência
