@@ -15,7 +15,7 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 > Parabéns, você montou um EA888.
 > Ele tá no Golf GTI, no Jetta GLI, no Tiguan, no Audi A3… e até no Porsche Macan.
 > De cento e oitenta a mais de trezentos cavalos, dependendo do carro.
-> Agora escuta isso… é ele!
+> Agora escuta ele… com umas modificações básicas.
 
 ~125 palavras ≈ 47 s.
 
@@ -39,10 +39,10 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
 | "Parabéns, você montou um EA888" | Luz acende no motor; título "EA888" em laranja. | Partida |
 | Carros | Cada carro em 3D girando no estúdio (~1,2 s cada), com o nome embaixo e o cofre em raio-x mostrando o EA888 lá dentro. Ordem: Golf GTI → Jetta GLI → Tiguan → Audi A3 → Porsche Macan (o arremate). | Whoosh leve na troca |
 | "180 a mais de 300 cavalos" | Contador "180 → 300+ cv". | — |
-| "é ele!" | Ronco sobe, corte seco no pico (loop). "Comenta qual motor você quer ver montado" no alto. | Ronco |
+| "escuta ele… modificações básicas" | Ronco sobe, corte seco no pico (loop). "Comenta qual motor você quer ver montado" no alto. | Ronco |
 
 ## Materiais que faltam
-- **Sons de um EA888** (Golf GTI, Golf R, Jetta GLI ou A3/S3 2.0): marcha lenta parado e aceleradas fortes.
+- **Sons de um EA888** (Golf GTI, Golf R, Jetta GLI ou A3/S3 2.0): marcha lenta parado (de série, pra cama da explicação) e aceleradas fortes de um **modificado** (catless/downpipe) pro ronco do final.
 - **Modelos 3D (GLB) dos 5 carros**, cada um conferido na prévia de 4 vistas antes de usar (o primeiro 911 veio errado):
   - Golf GTI Mk7 ou Mk7.5 · Jetta GLI (Mk7) · Tiguan (Allspace, 2ª geração) · Audi A3 8V · Porsche Macan (95B).
   - Até ~300 mil triângulos cada; carroceria, vidros e rodas separados.
