@@ -48,10 +48,20 @@ Substitui o vídeo do A3 8V (`nicho-carros/a3-8v/`, que não vai ser feito).
   - Até ~300 mil triângulos cada; carroceria, vidros e rodas separados.
 - Motor inteiro modelado em código (bloco, virabrequim, pistões, cabeçote, comandos, corrente, turbo).
 
-## Estado (passado pro Claude do PC)
+## Estado
 - Narração aprovada: `remotion/public/ea888/voz.mp3` (1,15×, 45,3 s), `align.json`, `roteiro.txt`.
-- Motor em código: `remotion/src/ea888/motor.tsx` (EA888 com medidas reais 82,5 × 92,8 mm, biela 144, passo 88; cada peça tem "monta" 0→1).
-- Vídeo: `remotion/src/ea888/Video.tsx` (composições `EA888`, `EA888-teste` = 4,6 s→10,6 s, `EA888-previa`). Rascunho da montagem até o CTA; falta carros, contador, final e o mix.
-- Problemas vistos no rascunho: bielas estouram de brilho (bloom); rótulos cortam na borda; volante é um disco grande e chapado; "2.0" fica atrás do cabeçote; turbo tapa o motor no CTA; contorno do fundo do bloco polui no raio-x.
-- Modelos dos carros (não vão pro Git, ficam em `remotion/public/ea888/carros/`): golf.glb (GTI 2021, Mk8, 260k tris), jetta.glb (GLI 2025, 385k), tiguan.glb (Tiguan R, 2,1 mi tris, 86 MB: precisa simplificar), a3.glb (A3 2021 = 8Y, 194k), macan.glb (Macan Turbo 2019, 148k: tirar o emblema "Turbo", o Turbo é V6).
-- Falta: `tools/som_ea888.mjs` (copiar som_911) e os sons do EA888.
+- Vídeo inteiro montado em `remotion/src/ea888/`: `motor.tsx` (motor), `carros.tsx` (carrega os 5 GLBs e abre o cofre em raio-x), `Carros3D.tsx` (motor no lugar dentro do carro), `Video.tsx` (cenas).
+- Composições: `EA888` (inteiro), `EA888-teste` (montagem, 6 s), `EA888-teste-carros` (carros e contador, 7,8 s), `EA888-previa` (motor), `EA888-carros` (conferência dos carros). Renderizar com `--gl=angle`.
+- Resolvidos: brilho das bielas, rótulos na borda, volante, "2.0", turbo tapando o motor, contorno do fundo do bloco.
+- Modelos em `remotion/public/ea888/carros/` (fora do Git):
+
+| Arquivo | Modelo | Autor (Sketchfab) | Licença |
+|---|---|---|---|
+| golf.glb | Golf GTI (é Mk7.5, apesar do título "2021") | ItsDiyor | CC BY 4.0 |
+| jetta.glb | Jetta GLI 2025 | geyges | Sketchfab Standard |
+| tiguan.glb | Tiguan R, simplificado de 2,1 mi pra 605 mil triângulos (original em tiguan-original.glb) | Nieve5677 | CC BY 4.0 |
+| a3.glb | Audi A3 2021 | WillisChiejina | CC BY 4.0 |
+| macan.glb | Macan Turbo 2019, com o "turbo" da tampa escondido | Ddiaz Design | **CC BY-NC-SA 4.0: não permite uso comercial** |
+
+- Som: `node tools/som_ea888.mjs`. **Faltam os sons do EA888** em `public/ea888/sons/`: `marcha-lenta`, `partida` e `aceleradas` (.wav ou .mp3). Hoje a cama é a marcha lenta do 911, provisória; partida e ronco estão mudos.
+- Falta: aprovar os testes, decidir a licença do Macan, sons, vídeo final, capas e descrição.

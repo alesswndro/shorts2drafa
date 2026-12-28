@@ -19,6 +19,9 @@ const LARG = 0.205, COMP = 4 * PASSO + 0.07;
 export const AZUL = '#7FB2FF';
 
 const Aco = <meshStandardMaterial color="#d3d9df" metalness={1} roughness={0.24} />;
+// aço forjado das bielas e contrapesos: fosco, pra não estourar no brilho da luz de cima
+const Forjado = <meshStandardMaterial color="#8e959c" metalness={0.8} roughness={0.5} />;
+const Escuro = <meshStandardMaterial color="#6a7178" metalness={0.85} roughness={0.45} />;
 const fio = (cor = AZUL, o = 1) => <lineBasicMaterial color={cor} transparent opacity={o} depthWrite={false} />;
 
 export const cinematica = (i: number, ang: number) => {
@@ -41,7 +44,16 @@ const usaGeo = () => useMemo(() => {
   [-2, -1, 0, 1, 2].forEach((k) => [-1, 1].forEach((l) => sb.holes.push(new THREE.Path().absarc(k * PASSO, l * 0.072, 0.0065, 0, Math.PI * 2, true))));
   const bloco = new THREE.ExtrudeGeometry(sb, {depth: DECK - BAIXO, bevelEnabled: false, curveSegments: 48}).rotateX(-Math.PI / 2).translate(0, BAIXO, 0);
   // y do shape vira −z depois do rotateX(−90°): como é simétrico em z, tanto faz
-  const blocoFio = new THREE.EdgesGeometry(bloco, 25);
+  // contorno só do topo e das quinas: os furos vistos no fundo poluíam o raio-x
+  const blocoFio = (() => {
+    const p = new THREE.EdgesGeometry(bloco, 25).attributes.position, v: number[] = [];
+    for (let i = 0; i < p.count; i += 2) {
+      const baixo = (k: number) => p.getY(k) < DECK - 0.01, fora = (k: number) => Math.abs(p.getZ(k)) > LARG / 2 - 0.025 || Math.abs(p.getX(k)) > COMP / 2 - 0.004;
+      if ((baixo(i) || baixo(i + 1)) && !(fora(i) && fora(i + 1))) continue;
+      v.push(p.getX(i), p.getY(i), p.getZ(i), p.getX(i + 1), p.getY(i + 1), p.getZ(i + 1));
+    }
+    return new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(v, 3));
+  })();
   // camisas (anéis dos cilindros no topo)
   const aro = new THREE.TorusGeometry(DIAM / 2, 0.0012, 8, 80).rotateX(Math.PI / 2);
   // pistão em pé
@@ -85,9 +97,18 @@ const usaGeo = () => useMemo(() => {
     const ch = lo.slice(0, -1).concat(hi.slice(0, -1));
     return new THREE.CatmullRomCurve3(ch.map((p) => new THREE.Vector3(0, p.y, p.x)), true, 'centripetal');
   })();
+  // volante de verdade: 125 mm de raio, cremalheira dentada, pista rebaixada, 8 furos e 6 parafusos no centro
+  const sv = new THREE.Shape(); const ND = 129;
+  for (let i = 0; i < ND; i++) [[0, 0.1225], [0.3, 0.1225], [0.42, 0.1265], [0.72, 0.1265], [0.84, 0.1225]].forEach(([f, R], j) => {const a = ((i + f) / ND) * Math.PI * 2; if (i + j) sv.lineTo(R * Math.cos(a), R * Math.sin(a)); else sv.moveTo(R, 0);});
+  sv.closePath(); sv.holes.push(new THREE.Path().absarc(0, 0, 0.1, 0, Math.PI * 2, true));
+  const dentes = new THREE.ExtrudeGeometry(sv, {depth: 0.012, bevelEnabled: false, curveSegments: 80}).translate(0, 0, -0.006).rotateY(Math.PI / 2);
+  const sd = new THREE.Shape().absarc(0, 0, 0.1, 0, Math.PI * 2, false);
+  for (let i = 0; i < 8; i++) {const a = (i / 8) * Math.PI * 2; sd.holes.push(new THREE.Path().absarc(0.062 * Math.cos(a), 0.062 * Math.sin(a), 0.0125, 0, Math.PI * 2, true));}
+  const disco = new THREE.ExtrudeGeometry(sd, {depth: 0.01, bevelEnabled: false, curveSegments: 64}).translate(0, 0, -0.007).rotateY(Math.PI / 2);
+  const pista = new THREE.LatheGeometry([[0.079, 0], [0.08, 0.006], [0.098, 0.006], [0.099, 0]].map(([x, y]) => new THREE.Vector2(x, y)), 96).rotateZ(-Math.PI / 2);
   const nervura = new RoundedBoxGeometry(0.014, DECK - BAIXO - 0.03, 0.012, 3, 0.005);
   const saia = new RoundedBoxGeometry(COMP + 0.012, 0.045, LARG + 0.03, 4, 0.012).translate(0, BAIXO + 0.0225, 0);
-  return {nervura, saia, bloco, blocoFio, aro, pistao, haste, pe, cabeca, braco, moente: eixoX(0.024, 0.024), munhao: eixoX(0.029, 0.026), ponta: eixoX(0.02, 0.06), volante: eixoX(0.14, 0.018, 80), coroa: new THREE.TorusGeometry(0.14, 0.006, 10, 100).rotateY(Math.PI / 2), pino: eixoX(0.01, 0.06),
+  return {nervura, saia, bloco, blocoFio, aro, pistao, haste, pe, cabeca, braco, moente: eixoX(0.024, 0.024), munhao: eixoX(0.029, 0.026), ponta: eixoX(0.02, 0.06), dentes, disco, pista, cubo: eixoX(0.036, 0.016, 48), paraf: eixoX(0.0055, 0.008, 6), pino: eixoX(0.01, 0.06),
     cabecote, cabFio, tampa, dutos, agua, saida, rodas, casca, comprCasca: casca.getLength()};
 }, []);
 type Geo = ReturnType<typeof usaGeo>;
@@ -98,7 +119,8 @@ export type Estado = {
   bloco: number; vira: number; pistoes: number; cab: number; coman: number; corrente: number; inj: number; turbo: number;
   blocoVidro: number; cabVidro: number; // 0 = sólido, 1 = raio-x
   quente: number; // brilho do coletor (escape) e fluxo da água
-  luzBloco?: number;
+  coletor?: number; // coletor e água dentro do cabeçote (0 = ainda não mostra)
+  longe?: number; // bicos e turbo fora de quadro até a hora deles
 };
 
 const Pistao = new THREE.MeshPhysicalMaterial({color: '#cfd4d9', metalness: 0.85, roughness: 0.32});
@@ -106,7 +128,7 @@ const Pistao = new THREE.MeshPhysicalMaterial({color: '#cfd4d9', metalness: 0.85
 export const EA888: React.FC<{e: Estado}> = ({e}) => {
   const g = usaGeo();
   const yVira = -0.34 * (1 - ease(e.vira)), yPist = 0.5 * (1 - ease(e.pistoes)), yCab = 0.78 * (1 - ease(e.cab)), yCom = 1.02 * (1 - ease(e.coman));
-  const giroCame = e.ang / 2;
+  const giroCame = e.ang / 2, col = e.coletor ?? 1, longe = e.longe ?? 0;
   const ferro = useMemo(() => new THREE.MeshStandardMaterial({color: '#5d636a', metalness: 0.75, roughness: 0.48, transparent: true, side: THREE.DoubleSide}), []);
   const alu = useMemo(() => new THREE.MeshStandardMaterial({color: '#b8bec5', metalness: 0.85, roughness: 0.38, transparent: true, side: THREE.DoubleSide}), []);
   ferro.opacity = 1 - 0.9 * e.blocoVidro; ferro.depthWrite = e.blocoVidro < 0.5;
@@ -128,11 +150,12 @@ export const EA888: React.FC<{e: Estado}> = ({e}) => {
         {XS.map((x, i) => {const th = e.ang + FASE[i]; return (
           <group key={x} position={[x, 0, 0]} rotation={[th, 0, 0]}>
             <mesh geometry={g.moente} position={[0, RM, 0]}>{Aco}</mesh>
-            {[-0.017, 0.017].map((d) => <mesh key={d} geometry={g.braco} position={[d, 0, 0]}>{Aco}</mesh>)}
+            {[-0.017, 0.017].map((d) => <mesh key={d} geometry={g.braco} position={[d, 0, 0]}>{Forjado}</mesh>)}
           </group>);})}
         <mesh geometry={g.ponta} position={[-2 * PASSO - 0.04, 0, 0]}>{Aco}</mesh>
         <group position={[2 * PASSO + 0.045, 0, 0]} rotation={[e.ang, 0, 0]}>
-          <mesh geometry={g.volante}><meshStandardMaterial color="#4b525a" metalness={0.9} roughness={0.42} /></mesh><mesh geometry={g.coroa}>{Aco}</mesh>
+          <mesh geometry={g.dentes}>{Forjado}</mesh><mesh geometry={g.disco}>{Escuro}</mesh><mesh geometry={g.pista} position={[0.002, 0, 0]}>{Forjado}</mesh><mesh geometry={g.cubo} position={[0.002, 0, 0]}>{Escuro}</mesh>
+          {Array.from({length: 6}, (_, k) => {const a = (k / 6) * Math.PI * 2; return <mesh key={k} geometry={g.paraf} position={[0.013, 0.025 * Math.cos(a), 0.025 * Math.sin(a)]}>{Forjado}</mesh>;})}
         </group>
       </group>}
       {/* pistões e bielas */}
@@ -140,7 +163,7 @@ export const EA888: React.FC<{e: Estado}> = ({e}) => {
         const {my, mz, py, phi} = cinematica(i, e.ang);
         return (
           <group key={x} position={[x, yPist, 0]}>
-            <group position={[0, my, mz]} rotation={[phi, 0, 0]}><mesh geometry={g.haste}>{Aco}</mesh><mesh geometry={g.pe}>{Aco}</mesh><mesh geometry={g.cabeca}>{Aco}</mesh></group>
+            <group position={[0, my, mz]} rotation={[phi, 0, 0]}><mesh geometry={g.haste}>{Forjado}</mesh><mesh geometry={g.pe}>{Forjado}</mesh><mesh geometry={g.cabeca}>{Forjado}</mesh></group>
             <mesh geometry={g.pino} position={[0, py, 0]}>{Aco}</mesh>
             <mesh geometry={g.pistao} position={[0, py, 0]} material={Pistao} />
           </group>
@@ -150,9 +173,9 @@ export const EA888: React.FC<{e: Estado}> = ({e}) => {
       {e.cab > 0 && <group position={[0, yCab, 0]}>
         <mesh geometry={g.cabecote} material={alu} renderOrder={e.cabVidro > 0.5 ? 6 : 0} />
         <lineSegments geometry={g.cabFio}>{fio(AZUL, 0.25 + 0.75 * e.cabVidro)}</lineSegments>
-        {e.cabVidro > 0.02 && <>
-          {g.dutos.map((d, k) => <mesh key={k} geometry={d}><meshStandardMaterial color="#c56a2c" emissive="#ff5a1e" emissiveIntensity={0.15 + 1.6 * e.quente} metalness={0.6} roughness={0.4} transparent opacity={Math.min(1, e.cabVidro * 1.4)} /></mesh>)}
-          {g.agua.map((d, k) => <mesh key={k} geometry={d}><meshStandardMaterial color="#2c6fd6" emissive="#4f9dff" emissiveIntensity={0.3 + (0.9 + 0.5 * Math.sin(fase + k)) * e.quente} transparent opacity={Math.min(1, e.cabVidro * 1.2) * 0.85} depthWrite={false} /></mesh>)}
+        {e.cabVidro > 0.02 && col > 0 && <>
+          {g.dutos.map((d, k) => <mesh key={k} geometry={d}><meshStandardMaterial color="#c56a2c" emissive="#ff5a1e" emissiveIntensity={0.15 + 1.6 * e.quente} metalness={0.6} roughness={0.4} transparent opacity={Math.min(1, e.cabVidro * 1.4) * col} /></mesh>)}
+          {g.agua.map((d, k) => <mesh key={k} geometry={d}><meshStandardMaterial color="#2c6fd6" emissive="#4f9dff" emissiveIntensity={0.3 + (0.9 + 0.5 * Math.sin(fase + k)) * e.quente} transparent opacity={Math.min(1, e.cabVidro * 1.2) * 0.85 * col} depthWrite={false} /></mesh>)}
         </>}
         {/* 16 válvulas: 2 de admissão (−Z) e 2 de escape (+Z) por cilindro */}
         {XS.flatMap((x, i) => [-1, 1].flatMap((lado) => [-0.017, 0.017].map((d) => {
@@ -175,6 +198,9 @@ export const EA888: React.FC<{e: Estado}> = ({e}) => {
           </group>
         ))}
         <mesh geometry={g.tampa}><meshStandardMaterial color="#1c1f23" metalness={0.4} roughness={0.55} transparent opacity={1 - 0.85 * e.cabVidro} depthWrite={e.cabVidro < 0.5} /></mesh>
+        {/* parafusos da tampa e bocal do óleo */}
+        {[-2, -1, 0, 1, 2].flatMap((k) => [-1, 1].map((l) => <mesh key={`${k}${l}`} position={[k * (PASSO - 0.004), TOPO_CAB + 0.05, l * 0.076]}><cylinderGeometry args={[0.0065, 0.0065, 0.008, 6]} /><meshStandardMaterial color="#9aa2aa" metalness={0.9} roughness={0.4} transparent opacity={1 - 0.85 * e.cabVidro} /></mesh>))}
+        <group position={[-1 * PASSO, TOPO_CAB + 0.058, 0.045]}><mesh><cylinderGeometry args={[0.021, 0.023, 0.018, 40]} /><meshStandardMaterial color="#0e1012" roughness={0.5} transparent opacity={1 - 0.8 * e.cabVidro} /></mesh><mesh position={[0, 0.012, 0]}><boxGeometry args={[0.034, 0.009, 0.007]} /><meshStandardMaterial color="#1b1e22" roughness={0.5} transparent opacity={1 - 0.8 * e.cabVidro} /></mesh></group>
         {/* bobinas de ignição, uma por cilindro */}
         {XS.map((x) => <group key={x} position={[x, TOPO_CAB + 0.05, 0]}>
           <mesh position={[0, 0.012, 0]}><cylinderGeometry args={[0.014, 0.014, 0.024, 24]} /><meshStandardMaterial color="#121417" roughness={0.5} transparent opacity={1 - 0.7 * e.cabVidro} /></mesh>
@@ -192,13 +218,13 @@ export const EA888: React.FC<{e: Estado}> = ({e}) => {
       })()}
       {/* bicos injetores (injeção direta): entram pelo lado de admissão, inclinados pra dentro da câmara */}
       {e.inj > 0 && XS.map((x) => (
-        <group key={x} position={[x, DECK + 0.018, -LARG / 2 - 0.03 - 0.3 * (1 - ease(e.inj))]} rotation={[-1.05, 0, 0]}>
-          <mesh position={[0, 0.03, 0]}><cylinderGeometry args={[0.0075, 0.005, 0.07, 20]} /><meshStandardMaterial color="#2a2e33" metalness={0.5} roughness={0.5} /></mesh>
-          <mesh position={[0, 0.075, 0]}><cylinderGeometry args={[0.011, 0.011, 0.025, 20]} /><meshStandardMaterial color="#13161a" roughness={0.6} /></mesh>
+        <group key={x} position={[x, DECK + 0.018, -LARG / 2 - 0.03 - (0.3 + 0.7 * longe) * (1 - ease(e.inj))]} rotation={[-1.05, 0, 0]}>
+          <mesh position={[0, 0.03, 0]}><cylinderGeometry args={[0.0075, 0.005, 0.07, 20]} /><meshStandardMaterial color="#d5dae0" metalness={0.8} roughness={0.3} /></mesh>
+          <mesh position={[0, 0.075, 0]}><cylinderGeometry args={[0.011, 0.011, 0.025, 20]} /><meshStandardMaterial color="#8f979f" metalness={0.6} roughness={0.45} /></mesh>
         </group>
       ))}
       {/* turbo colado na saída do coletor */}
-      {e.turbo > 0 && <group position={[0.02, g.saida.y + 0.01, g.saida.z + 0.055 + 0.42 * (1 - ease(e.turbo))]} rotation={[0, -Math.PI / 2, 0]} scale={1.25}>
+      {e.turbo > 0 && <group position={[0.02, g.saida.y - 0.035, g.saida.z + 0.05 + (0.3 + 1.7 * longe) * (1 - ease(e.turbo))]} rotation={[0, -Math.PI / 2, 0]} scale={0.95}>
         <Turbo p={[0, 0, 0]} giro={e.ang * 5} />
       </group>}
     </group>

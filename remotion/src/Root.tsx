@@ -27,6 +27,7 @@ import {P911Teste, P911_TESTE_DURATION} from './p911/Teste';
 import {P911, P911_DURATION} from './p911/P911';
 import {Cover911} from './p911/Cover';
 import {PreviaEA888} from './ea888/Previa';
+import {PreviaCarros} from './ea888/PreviaCarros';
 import {EA888Video, EA888_DURATION} from './ea888/Video';
 import {LogoPerfil, LogoPerfilBranco, LogoHorizontal, BannerYT, MarcaDagua, MarcaDaguaQuadrada} from './marca/Logo';
 import {CardR6, BannerR6, CardRafa, BannerRafa, ELENCO_R6, ELENCO_RAFA} from './curso/Personagens';
@@ -128,7 +129,9 @@ export const Root: React.FC = () => (
     <Composition id="REPARA" component={Repara} durationInFrames={REP_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="EA888" component={EA888Video} defaultProps={{de: 0, som: true}} durationInFrames={EA888_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="EA888-teste" component={EA888Video} defaultProps={{de: 4.6, som: true}} durationInFrames={180} fps={30} width={1080} height={1920} />
+    <Composition id="EA888-teste-carros" component={EA888Video} defaultProps={{de: 33.2, som: true}} durationInFrames={234} fps={30} width={1080} height={1920} />
     <Composition id="EA888-previa" component={PreviaEA888} durationInFrames={1} fps={30} width={2400} height={1200} />
+    <Composition id="EA888-carros" component={PreviaCarros} durationInFrames={1} fps={30} width={2400} height={2400} />
     <Composition id="P911-previa" component={Previa911} durationInFrames={1} fps={30} width={2000} height={1120} />
     <Composition id="P911" component={P911} defaultProps={{som: true}} durationInFrames={P911_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="P911-capa-9x16" component={Cover911} defaultProps={{h: 1920}} durationInFrames={1} fps={30} width={1080} height={1920} />
