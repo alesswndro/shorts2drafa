@@ -181,3 +181,7 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 
 ### Som dos comerciais por baixo da narração
 Só fica mudo o que tem locutor falando: Fusca (blocos 1 a 3) e a entrevista do Salão (bloco 7). Gol, Passat, Voyage e GT seguem baixinhos (medidos como música, sem ritmo de fala; o dono confirma de ouvido).
+
+### Bloco 9 (o reinado e o fim) montado
+`GOL-bloco9` → `remotion/out/gol-bloco9.mp4` (45,7 s), cenas em `remotion/src/longogol/Bloco9.tsx`. Só o comercial de 1994 toca baixinho (medido como música); CNN e 9r-ultimo ficam mudos. Placar de 2014: escala real que depois amplia a ponta das barras. As fotos de "Família/Autoescola/Firma/Pista" são ilustrativas (não são carros desses usos). Fotos novas `fotos/vw-{g4,novo,gti,last,obrigado}.jpg` tiradas do 9r-ultimo (Volkswagen, divulgação).
+CUIDADO: no 9r-ultimo, de 54 a 62 s o carro é o Polo Track, não o Gol. Últimos Gol: 0-51 s e 62-66 s.
