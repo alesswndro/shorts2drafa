@@ -138,3 +138,19 @@ Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.j
 - V1: youtu.be/Q47tKq1mgc8, 5RQ4gel4UQU · V2: 6ZZX5C2_KKA, SNs89USzkQ0 · V3: 78mMGG4F5xg, Ct-632RpRgM
 - V4: 5yy7S-mTWt8 (1983), IWgp8wBBal4 · V5: VlxJbUP-OGg, MqncU2xq1KY · V6: r8EO-WCyzfM, biI5maEpd2M (Salão 1988)
 - V7: falta achar · V8: yKavdnJr6TU, fX0KBRAYeGc · V9: gdh286_3wDc (CNN Brasil, escolhido pelo dono), reserva DEsot6Ojy2Y
+
+### Vídeos de arquivo recebidos (29/12/2026)
+Em `remotion/public/longogol/arquivo/` (fora do Git). Blocos 1 a 3 montados: `GOL-abertura` → `remotion/out/gol-blocos-1-3.mp4` (75 s, só voz e som baixo dos comerciais).
+| Arquivo | Usar |
+|---|---|
+| 1-gol1980 | 16-20 s Gol visto de cima; 29-33 s lateral; 36-39,6 s traseira com placa GOL; 53 s painel |
+| 2-fusca | 7,4-12 s os dois Fuscas |
+| 3-passat | 2,3-7 s emblema; 40-43,8 s rua à noite |
+| 4-voyage (1983) | 5-6,5 s passa na estrada; 19,5 s de cima; 24-25 s logo. Fita com defeito de cor |
+| 5-gt | 11,7-13 s lateral; 22-29 s frente e "Gol GT 1.8, isso diz tudo" (letreiro "Arquivo Marckezini" na imagem) |
+| 6-gti (Salão 1988) | 42-54 s traseira e roda; 72-77 s frente com placa Gol GTI |
+| 8-gol1994 | 2,5 s; 15 s; 52,5-55 s |
+| 9-cnn | É de novembro de 2022, anuncia o fim (não mostra o último carro). 72-80 s quadro com 8 milhões e 27 anos |
+| 9r-ultimo | Último Gol na fábrica (0-160 s), etiqueta "LOCALIZA" em 140 s; fotos de divulgação da VW em 163-245 s |
+Fotos tiradas daí: `fotos/vw-gol-frente.jpg`, `vw-gol-traseira.jpg` (Volkswagen, divulgação) e `com-*.jpg` (quadros dos comerciais).
+Faltam: V7 (Gol turbo), página da Quatro Rodas, drone, som de motor a ar.

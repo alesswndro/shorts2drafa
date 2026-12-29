@@ -19,9 +19,9 @@ export const Janela: React.FC<{dur: number; fonte: string; prop?: number; childr
   );
 };
 /** trecho de vídeo com o som acompanhando o fade; volume 0 = só imagem, com a narração por cima */
-export const Trecho: React.FC<{src: string; de: number; dur: number; volume?: number}> = ({src, de, dur, volume = 1}) => {
+export const Trecho: React.FC<{src: string; de: number; dur: number; volume?: number; corte?: number; ritmo?: number}> = ({src, de, dur, volume = 1, corte = 1, ritmo = 1}) => {
   const {fps} = useVideoConfig();
-  return <OffthreadVideo src={src} startFrom={Math.round(de * fps)} volume={(f) => volume * fade(f / fps, dur)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />;
+  return <OffthreadVideo src={src} startFrom={Math.round(de * fps)} playbackRate={ritmo} volume={(f) => volume * fade(f / fps, dur)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${corte})`}} />;
 };
 /** página rolando: paradas = [segundo, deslocamento em px]; o borrão vertical acompanha a velocidade da rolagem */
 export const Pagina: React.FC<{paradas: [number, number][]; children: React.ReactNode}> = ({paradas, children}) => {
