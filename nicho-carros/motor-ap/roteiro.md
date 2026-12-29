@@ -3,7 +3,7 @@
 Formato **adivinha o motor** (ver `CLAUDE.md`). O nome só aparece na revelação. Visual de referência: EA888 (`remotion/src/ea888/`).
 Carros (todos em raio-x): **Escort** no "até a Ford", **Voyage** e **Gol quadrado** na revelação. O Gol fica até o fim do ronco.
 
-## Narração (RASCUNHO v1, aguardando aprovação; não gerar a fala antes)
+## Narração (APROVADA; 2 versões geradas e aceleradas 1,15×: `remotion/public/ap/voz-1.mp3` 45,1 s e `voz-2.mp3` 44,9 s; falta o dono escolher)
 > Mano, esse motor saiu de linha faz mais de dez anos. E o Brasil se recusa a largar ele.
 > A receita é simples: bloco de ferro, quatro cilindros em linha e só oito válvulas.
 > Um comando só, puxado por correia. E de fábrica, nada de turbo.

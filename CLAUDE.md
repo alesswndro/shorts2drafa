@@ -34,6 +34,7 @@ O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só com
   → ronco → corte seco (loop). Durante o ronco fica escrito em cima, discreto: "Comenta qual carro você quer ver".
 - Números técnicos sempre certos. Duração ~45 s (explicação pode passar um pouco dos 40 s).
 - Voz: **Mateus - Brazilian Young Narrator** (ElevenLabs `JWL4Gsr1uBONNeQF3VsB`, eleven_v4). **Nunca sussurrado**: nada de `[softly]`/`[whispering]`; no fim usar tom confiante.
+- **Velocidade (regra): toda narração é acelerada 1,15×** depois de gerada, sem mudar o tom (`ffmpeg -af atempo=1.15`), com as pausas acelerando junto. Guardar o original como `voz-bruta.mp3` e usar `voz.mp3`; legenda e cenas seguem os tempos da versão acelerada.
 
 ## Visual (nada de cara de animação feita por IA)
 - Estúdio escuro (fundo `#07080B`), luz de cinema, reflexos, câmera lenta e suave. Sem adesivo, carimbo, balão, granulado, pulos ou personagem cartoon.
