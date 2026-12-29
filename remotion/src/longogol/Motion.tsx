@@ -55,22 +55,36 @@ export const LinhaDoTempo: React.FC<{dur: number; cursor: [number, number][]; ab
 };
 
 /** foto com borda branca que cai na mesa com um giro leve e assenta */
-export const Foto: React.FC<{src: string; em: number; x: number; y: number; giro: number; nome: string; nota?: string; notaEm?: number; cor?: string}> = ({src, em, x, y, giro, nome, nota, notaEm = 0, cor = '#fff'}) => {
+export const Foto: React.FC<{src: string; em: number; x: number; y: number; giro: number; nome: string; nota?: string; notaEm?: number; cor?: string; k0?: number}> = ({src, em, x, y, giro, nome, nota, notaEm = 0, cor = '#fff', k0 = 1}) => {
   const t = useT(), k = out(t, em, em + 0.55), n = out(t, notaEm, notaEm + 0.4);
   return (
-    <div style={{position: 'absolute', left: x, top: y, width: 760, opacity: Math.min(1, k * 2), transform: `translateY(${(1 - k) * -90}px) rotate(${giro + (1 - k) * giro * 2.5 + 0.12 * t}deg) scale(${1.18 - 0.18 * k})`, filter: `drop-shadow(0 ${14 + 40 * (1 - k)}px ${22 + 30 * (1 - k)}px rgba(0,0,0,.75))`}}>
-      <div style={{background: '#f1efea', padding: '20px 20px 0'}}><div style={{width: 720, height: 480, overflow: 'hidden'}}><Img src={staticFile(src)} style={{display: 'block', width: 720, height: 480, objectFit: 'cover', transform: 'translateX(3%) scale(1.27)', filter: 'brightness(1.55)'}} /></div><div style={{height: 84, display: 'flex', alignItems: 'center', fontFamily: SF, fontWeight: 700, fontSize: 32, color: '#16181b'}}>{nome}</div></div>
+    <div style={{position: 'absolute', left: x, top: y, width: 760, zoom: k0, opacity: Math.min(1, k * 2), transform: `translateY(${(1 - k) * -90}px) rotate(${giro + (1 - k) * giro * 2.5 + 0.12 * t}deg) scale(${1.18 - 0.18 * k})`, filter: `drop-shadow(0 ${14 + 40 * (1 - k)}px ${22 + 30 * (1 - k)}px rgba(0,0,0,.75))`}}>
+      <div style={{background: '#f1efea', padding: '20px 20px 0'}}><div style={{width: 720, height: 480, overflow: 'hidden'}}><Img src={staticFile(src)} style={{display: 'block', width: 720, height: 480, objectFit: 'cover'}} /></div><div style={{height: 84, display: 'flex', alignItems: 'center', fontFamily: SF, fontWeight: 700, fontSize: 32, color: '#16181b'}}>{nome}</div></div>
       {nota && <div style={{marginTop: 26, textAlign: 'center', fontFamily: SF, fontWeight: 700, fontSize: 44, color: cor, opacity: n}}>{nota}</div>}
     </div>
   );
 };
-const Mesa: React.FC<{dur: number}> = ({dur}) => {const t = useT(); return (
+/** fotos reais na mesa, com o crédito dos autores pequeno embaixo */
+export const Mesa: React.FC<{dur: number; credito: string; children: React.ReactNode}> = ({dur, credito, children}) => {const t = useT(); return (
   <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 45%, #15181d, #050608 75%)', opacity: fade(t, dur)}}>
-    <AbsoluteFill style={{transform: `scale(${1 + 0.008 * t})`}}>
-      <Foto src="longogol/gol.png" em={0.4} x={150} y={165} giro={-3} nome="Gol" nota="motor a ar" notaEm={2.2} cor={CINZA} />
-      <Foto src="longogol/voyage.png" em={1.1} x={1010} y={185} giro={2.5} nome="Voyage" nota="motor a água" notaEm={2.7} cor={LAR} />
-    </AbsoluteFill>
+    <AbsoluteFill style={{transform: `scale(${1 + 0.008 * t})`}}>{children}</AbsoluteFill>
+    <div style={{position: 'absolute', right: 80, bottom: 44, fontFamily: SF, fontWeight: 500, fontSize: 20, color: CINZA}}>{credito}</div>
   </AbsoluteFill>);};
+const F = 'longogol/fotos/';
+export const Irmaos: React.FC<{dur: number}> = ({dur}) => (
+  <Mesa dur={dur} credito="Fotos: 2(L.L.K.)2 · Py4nf (CC BY 4.0), Wikimedia Commons">
+    <Foto src={F + 'gol-antigo-ok.jpg'} em={0.4} x={150} y={165} giro={-3} nome="Gol" nota="motor a ar" notaEm={2.2} cor={CINZA} />
+    <Foto src={F + 'voyage-1982-ok.jpg'} em={1.1} x={1010} y={185} giro={2.5} nome="Voyage" nota="motor a água" notaEm={2.7} cor={LAR} />
+  </Mesa>);
+export const Fases: React.FC<{dur: number}> = ({dur}) => (
+  <Mesa dur={dur} credito="Fotos: 2(L.L.K.)2 · RL GNZLZ e order_242 (CC BY-SA 2.0), Wikimedia Commons">
+    <Foto src={F + 'gol-antigo-ok.jpg'} em={0.3} x={90} y={330} giro={-4} nome="Anos 80" k0={0.76} />
+    <Foto src={F + 'gol-gl-1992-ok.jpg'} em={1.1} x={870} y={410} giro={1.5} nome="1992" k0={0.76} />
+    <Foto src={F + 'gol-bolinha-ok.jpg'} em={1.9} x={1650} y={330} giro={3.5} nome="1998, o bolinha" k0={0.76} />
+  </Mesa>);
+export const TesteFotos: React.FC = () => {
+  useSF(); return <AbsoluteFill style={{background: '#000'}}><Sequence durationInFrames={150}><Irmaos dur={5} /></Sequence><Sequence from={150} durationInFrames={150}><Fases dur={5} /></Sequence></AbsoluteFill>;
+};
 
 export const MOTION_DUR = 17.5;
 export const TesteMotion: React.FC = () => {
@@ -78,7 +92,7 @@ export const TesteMotion: React.FC = () => {
   return (
     <AbsoluteFill style={{background: '#000'}}>
       <Sequence from={0} durationInFrames={s(4.5)}><Numero dur={4.5} ate={30.3} casas={1} rotulo="SEGUNDOS DE 0 A 100 KM/H" fonte="Quatro Rodas, maio de 1980" fundo="longogol/gol-raiox.png" /></Sequence>
-      <Sequence from={s(4.5)} durationInFrames={s(4.8)}><Mesa dur={4.8} /></Sequence>
+      <Sequence from={s(4.5)} durationInFrames={s(4.8)}><Irmaos dur={4.8} /></Sequence>
       <Sequence from={s(9.3)} durationInFrames={s(8.2)}>
         <LinhaDoTempo dur={8.2} abre={5.1} cursor={[[0.8, 1980], [1.9, 1984], [2.5, 1984], [3, 1985], [3.5, 1985], [4.1, 1987], [4.5, 1987], [5, 1988]]}
           faixas={[{de: 1980, ate: 1986.95, texto: 'MOTOR A AR', cor: '#5b6472', y: 690}, {de: 1984, ate: 1989, texto: 'MOTOR A ÁGUA', cor: LAR, y: 744}]}

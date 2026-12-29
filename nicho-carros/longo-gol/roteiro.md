@@ -107,17 +107,22 @@ Gol virando vidro com o boxer dentro (1) · boxer aberto com o ar nas aletas (4)
 Modelos: Fusca, Passat antigo, Gol com licença que permita uso comercial (o atual é CC BY-NC). Opcional: Gol bolinha. Passat e Fusca são opcionais se houver vídeo de arquivo bom. Sons: Fusca ou Gol a ar em marcha lenta e acelerando; drone (não achei nenhum no projeto nem nos Downloads).
 
 ## Fotos reais (pedido do dono: nas fotos com borda, carro de verdade, nunca 3D)
-| Uso | Arquivo no Wikimedia Commons | Autor | Licença | Tamanho |
-|---|---|---|---|---|
-| Voyage | Voyage1982.jpg | Py4nf | CC BY 4.0 (dar crédito) | 2048×1536 |
-| Gol | Golmk1.jpg (frente antiga, à noite; ano não informado) | 2(L.L.K.)2 | domínio público | 1280×1024 |
-| Gol, reserva | Volkswagen Gol 1981.jpeg (é um 1300 a ar) | Jack O'Neill | CC BY-SA 3.0 | 500×400, pequena |
+Em `remotion/public/longogol/fotos/`; as `-ok.jpg` são as cortadas e com placa borrada (`tools/fotos_gol.mjs`, precisa do sharp). Crédito pequeno na tela e na descrição.
+| Arquivo | Origem (Wikimedia Commons) | Autor | Licença |
+|---|---|---|---|
+| voyage-1982 | Voyage1982.jpg | Py4nf | CC BY 4.0 |
+| gol-antigo | Golmk1.jpg (ano não informado) | 2(L.L.K.)2 | domínio público |
+| fusca | Fusca (17773740223).jpg | M H Mathias | CC BY 2.0 |
+| gol-gl-1992 | Volkswagen Gol 1.8 GL 1992.jpg | RL GNZLZ | CC BY-SA 2.0 |
+| gol-bolinha | Volkswagen Gol 1.6 Mi 1998 (15845262769).jpg | order_242 | CC BY-SA 2.0 |
+| gol-gti | Vermelho2.jpg | Vfronza | CC BY-SA 4.0 |
+| (descartada) | VW AP 1.6 Mi engine in Gol G2.jpg | veio de site de classificados | origem duvidosa |
 
-Cobrir as placas. Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.json`.
+Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.json`. Mesas: `GOL-fotos`.
 
 ## Onde paramos (29/12/2026)
 - Motion aprovado pelo dono ("gostei"), trocando os carros 3D das fotos por fotos reais. Mapa feito, ainda sem retorno.
-- Aguardando ok: baixar Voyage1982.jpg e Golmk1.jpg; velocidade da voz (proposta 1,05×).
+- Velocidade da voz do longo: **1,05×** (aprovado). Usar `voz-01-03.mp3`, `voz-04-06.mp3`, `voz-10.mp3`.
 - Narração: ~4.220 créditos no ElevenLabs (1 por caractere, eleven_v4, Mateus `JWL4Gsr1uBONNeQF3VsB`). O dono vai trocar de conta: conferir saldo e se a voz existe na conta nova antes de gerar.
 - Com o dono: comerciais e reportagens (V1 a V9, com nome do canal), página da Quatro Rodas, drone, som de Gol ou Fusca a ar.
 - Short do AP: o Escort aparece só 1,3 s (25,8 a 27,1 s); oferecido esticar até ~28 s, sem resposta.
