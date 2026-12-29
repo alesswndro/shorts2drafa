@@ -6,6 +6,7 @@ Estado: **roteiro em revisão pelo dono**. Não gerar voz antes de aprovar.
 - Documentário: drone grave no fundo, voz mais séria e com pausa (proposta: menos que 1,15×, só nos longos; falta o dono confirmar).
 - Reportagem escrita no meio da tela, rolando enquanto a voz fala, com um pouco de motion blur; a frase citada acende em laranja.
 - Reportagem falada e comerciais da época (o dono procura no YouTube): numa janela no meio da tela, fundo escuro, trechos de 3 a 6 s.
+- **Reportagem e comercial entram em qualquer ponto do vídeo, não só na abertura**, sempre com fade in e fade out juntos na imagem e no áudio (~0,5 s). Dois usos: mudo ou bem baixo por baixo da voz, ou a narração para e o trecho fala sozinho (drone abaixa) e depois a voz volta.
 - **Fonte sempre embaixo da reportagem ou do vídeo, bem pequena** (nome do veículo e data). O dono vai mandar um desenho do layout: seguir o desenho.
 - 3D em raio-x só pra explicar mecânica. O drone some antes de cada ronco.
 - Nunca inventar página, manchete ou fala. Sem material, a frase vai escrita na tela com a fonte.
