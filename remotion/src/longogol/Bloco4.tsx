@@ -178,7 +178,7 @@ export const Bloco4: React.FC = () => {
       <Sequence from={s(POVO)}><Povo dur={BLOCO4_DUR - POVO} /></Sequence>
       <Sequence durationInFrames={s(28.9)}><Audio src={VOZ} /></Sequence>
       <Sequence from={s(RONCO[1])}><Audio src={VOZ} startFrom={s(RONCO[0])} volume={(f) => interpolate(f / fps, [3.4, 3.55], [1, 0], lim)} /></Sequence>
-      <Sequence from={s(RONCO[0] - 0.1)} durationInFrames={s(PULO + 0.2)}><Audio src={staticFile(SOM_AR.src)} startFrom={s(SOM_AR.de)} volume={(f) => janela(f / fps, 0, PULO + 0.2, 0.3)} /></Sequence>
+      <Sequence from={s(RONCO[0] - 0.1)} durationInFrames={s(PULO + 0.2)}><Audio src={staticFile(SOM_AR.src)} startFrom={s(SOM_AR.de)} volume={(f) => 0.55 * interpolate(f / fps, [0, 0.5, PULO - 1.1, PULO + 0.15], [0, 1, 1, 0], lim)} /></Sequence>
     </AbsoluteFill>
   );
 };

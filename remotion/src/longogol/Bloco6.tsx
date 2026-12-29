@@ -125,7 +125,7 @@ export const Bloco6: React.FC = () => {
       {seq(LINHA, MOTOR, (d) => <LinhaDoTempo dur={d} abre={9} cursor={[[0, 1984], [0.35, 1984], [1.2, 1985]]} faixas={[{de: 1980, ate: 1986.95, texto: 'MOTOR A AR', cor: '#5b6472', y: 690}, {de: 1984, ate: 1985.6, texto: 'MOTOR A ÁGUA', cor: LAR, y: 744}]}
         marcos={[{ano: 1984, em: 0, titulo: 'Gol GT', texto: '1.8 a água'}, {ano: 1985, em: 1.0, titulo: 'Gol 1.6', texto: 'a água', cor: LAR}]} />)}
       <Audio src={staticFile('longogol/voz/voz-04-06.mp3')} startFrom={s(INI)} />
-      <Sequence from={s(PEGA - 1.1 - INI)}><Audio src={staticFile('ap/sons/ap-partida.wav')} startFrom={s(0.5)} volume={(f) => {const x = f / fps, fim = FIM - PEGA + 1.1; return interpolate(x, [0, 0.1, fim - 0.8, fim - 0.05], [0, 0.8, 0.8, 0], lim);}} /></Sequence>
+      <Sequence from={s(PEGA - 1.1 - INI)}><Audio src={staticFile('ap/sons/ap-partida.wav')} startFrom={s(0.5)} volume={(f) => {const x = f / fps, fim = FIM - PEGA + 1.1; return interpolate(x, [0, 0.15, fim - 2.2, fim - 1, fim - 0.1], [0, 0.24, 0.24, 0.09, 0], lim);}} /></Sequence>
     </AbsoluteFill>
   );
 };

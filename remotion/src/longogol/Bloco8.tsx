@@ -133,7 +133,7 @@ export const Bloco8: React.FC = () => {
       <Sequence from={s(LENDA - INI)}><Lenda dur={FIM - LENDA} /></Sequence>
       <Sequence durationInFrames={s(RONCO - INI)}><Audio src={VOZ} startFrom={s(INI)} /></Sequence>
       <Sequence from={s(LENDA - INI)}><Audio src={VOZ} startFrom={s(RONCO)} volume={(f) => interpolate(f / fps, [1.68, 1.8], [1, 0], lim)} /></Sequence>
-      <Sequence from={s(RONCO - 0.1 - INI)} durationInFrames={s(PULO + 0.2)}><Audio src={staticFile('ap/sons/ap-aceleradas-4.wav')} startFrom={s(1.5)} volume={(f) => interpolate(f / fps, [0, 0.12, PULO - 0.1, PULO + 0.15], [0, 0.55, 0.55, 0], lim)} /></Sequence>
+      <Sequence from={s(RONCO - 0.1 - INI)} durationInFrames={s(PULO + 0.2)}><Audio src={staticFile('ap/sons/ap-aceleradas-4.wav')} startFrom={s(1.5)} volume={(f) => interpolate(f / fps, [0, 0.4, PULO - 1.8, PULO - 0.7, PULO + 0.1], [0, 0.3, 0.3, 0.1, 0], lim)} /></Sequence>
     </AbsoluteFill>
   );
 };

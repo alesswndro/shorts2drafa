@@ -195,3 +195,8 @@ Falta: som de motor a ar (blocos 4 e 10), drone, efeitos, mixagem final (média 
 
 ### Capas e descrição
 `gol-16x9.png` e `gol-3x4.png` (composições `GOL-capa-16x9` e `GOL-capa-3x4`, `remotion/src/longogol/Capa.tsx`; motor 28% maior que o real pra ler no celular). Textos em `descricao.md`.
+
+### Retorno do dono sobre o rascunho (29/12/2026)
+- Telas de tópico de 2,8 s (`Topico.tsx`), voz parada, drone em fade: 1 O herdeiro do Fusca (33,9 s da abertura) · 2 O motor errado (antes do bloco 4) · 3 A água muda tudo (antes do 6) · 4 A rua adota o Gol (antes do 8) · 5 O triste fim do Gol (dentro do 9, antes de "Vinte e três de dezembro"). Renderizar com `--enforce-audio-track`, senão a voz desencontra na junção.
+- Motores ~4 dB acima da voz (antes 8 a 19 dB) e com fade out longo.
+- Final com roncos e tela tremendo reprovado: trocar por fechamento + CTA + tela final (texto novo esperando aprovação).
