@@ -37,6 +37,7 @@ import {FotoCarro} from './longogol/Fotos';
 import {PreviaAr} from './longogol/PreviaAr';
 import {Bloco4, BLOCO4_DUR} from './longogol/Bloco4';
 import {Bloco5, BLOCO5_DUR} from './longogol/Bloco5';
+import {Bloco6, BLOCO6_DUR} from './longogol/Bloco6';
 import {TesteMapa} from './longogol/Mapa';
 import {PreviaRaioXAP} from './ap/PreviaRaioX';
 import {AP_DURATION, APVideo} from './ap/Video';
@@ -163,6 +164,7 @@ export const Root: React.FC = () => (
     <Composition id="GOL-previa-ar" component={PreviaAr} durationInFrames={1} fps={30} width={2400} height={1280} />
     <Composition id="GOL-bloco4" component={Bloco4} durationInFrames={Math.round(BLOCO4_DUR * 30)} fps={30} width={1920} height={1080} />
     <Composition id="GOL-bloco5" component={Bloco5} durationInFrames={Math.round(BLOCO5_DUR * 30)} fps={30} width={1920} height={1080} />
+    <Composition id="GOL-bloco6" component={Bloco6} durationInFrames={Math.round(BLOCO6_DUR * 30)} fps={30} width={1920} height={1080} />
     <Composition id="GOL-fotos" component={TesteFotos} durationInFrames={300} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-raiox" component={FotoCarro} defaultProps={{i: 2, raiox: true, w: 1920, h: 1080}} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-gol" component={FotoCarro} defaultProps={{i: 2, w: 1440, h: 960}} durationInFrames={1} fps={30} width={1440} height={960} />

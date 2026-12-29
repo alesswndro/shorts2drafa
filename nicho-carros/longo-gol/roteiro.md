@@ -169,3 +169,6 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 
 ### Bloco 5 (1600 e Voyage) montado
 `GOL-bloco5` → `remotion/out/gol-bloco5.mp4` (25,7 s), cenas em `remotion/src/longogol/Bloco5.tsx`. O 1600 cresce no diâmetro (77 → 85,5 mm, `diam` em `MotorAr`). Comercial do Voyage é de 1983 (o crédito diz). O motor do Voyage no raio-x é o AP modelado, sem injeção. Voz e som baixo do comercial; efeitos e drone no fim.
+
+### Bloco 6 (a virada) montado
+`GOL-bloco6` → `remotion/out/gol-bloco6.mp4` (41,8 s), cenas em `remotion/src/longogol/Bloco6.tsx`, água e radiador em `agua.tsx`. Já tem o som real da partida do AP (`ap/sons/ap-partida.wav`); nivelar na mixagem final. Radiador e mangueiras em posição esquemática (no Gol real ele fica deslocado pro lado). Curvas de temperatura ilustrativas. A barra além de 100 cv não tem número: a fonte é fraca ("dizem").
