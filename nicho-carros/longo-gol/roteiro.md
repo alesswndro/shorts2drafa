@@ -122,7 +122,7 @@ Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.j
 
 ## Onde paramos (29/12/2026)
 - Motion aprovado pelo dono ("gostei"), trocando os carros 3D das fotos por fotos reais. Mapa feito, ainda sem retorno.
-- Velocidade da voz do longo: **1,05×** (aprovado). Usar `voz-01-03.mp3`, `voz-04-06.mp3`, `voz-10.mp3`.
+- Velocidade da voz do longo: **1,05×** (aprovado). Usar `voz-01-03.mp3`, `voz-04-06.mp3`, `voz-07-09.mp3`, `voz-10.mp3`.
 - Narração: ~4.220 créditos no ElevenLabs (1 por caractere, eleven_v4, Mateus `JWL4Gsr1uBONNeQF3VsB`). O dono vai trocar de conta: conferir saldo e se a voz existe na conta nova antes de gerar.
 - Com o dono: comerciais e reportagens (V1 a V9, com nome do canal), página da Quatro Rodas, drone, som de Gol ou Fusca a ar.
 - Short do AP: o Escort aparece só 1,3 s (25,8 a 27,1 s); oferecido esticar até ~28 s, sem resposta.
@@ -132,4 +132,4 @@ Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.j
 - Bloco 10 gerado: `remotion/public/longogol/voz/bruta-10.mp3` e tempos das palavras em `bruta-10.json` (135 créditos, sem acelerar).
 - Blocos 1 a 3 gerados: `bruta-01-03.mp3` (78,6 s, 1.088 créditos; sem tempos por palavra, transcrever ou alinhar depois).
 - Blocos 4 a 6 gerados: `bruta-04-06.mp3` (100,4 s, 1.412 créditos; sem tempos por palavra). Conta antiga esgotada, pode trocar.
-- Na conta nova: blocos 7, 8 e 9 (~1.600). Escrever "um ponto oito" e "mil e seiscentos" por extenso.
+- Blocos 7 a 9 gerados na conta nova: `bruta-07-09.mp3` e `voz-07-09.mp3` (1.608 créditos; sobram uns 8.390). **Narração completa**, uns 4 min 46 s a 1,05× somando os quatro arquivos. No áudio, "1.0 básico" virou "um Gol um ponto zero, básico".
