@@ -192,3 +192,6 @@ CUIDADO: no 9r-ultimo, de 54 a 62 s o carro é o Polo Track, não o Gol. Último
 ### Vídeo inteiro (rascunho)
 `remotion/out/gol-completo-rascunho.mp4` (5 min 13 s): os dez blocos emendados sem mixagem.
 Falta: som de motor a ar (blocos 4 e 10), drone, efeitos, mixagem final (média -17 dB, pico -1,5 dB), V7 (opcional), capa 16:9, título, descrição e créditos.
+
+### Capas e descrição
+`gol-16x9.png` e `gol-3x4.png` (composições `GOL-capa-16x9` e `GOL-capa-3x4`, `remotion/src/longogol/Capa.tsx`; motor 28% maior que o real pra ler no celular). Textos em `descricao.md`.
