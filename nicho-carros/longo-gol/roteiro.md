@@ -114,3 +114,10 @@ Modelos: Fusca, Passat antigo, Gol com licença que permita uso comercial (o atu
 | Gol, reserva | Volkswagen Gol 1981.jpeg (é um 1300 a ar) | Jack O'Neill | CC BY-SA 3.0 | 500×400, pequena |
 
 Cobrir as placas. Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.json`.
+
+## Onde paramos (29/12/2026)
+- Motion aprovado pelo dono ("gostei"), trocando os carros 3D das fotos por fotos reais. Mapa feito, ainda sem retorno.
+- Aguardando ok: baixar Voyage1982.jpg e Golmk1.jpg; velocidade da voz (proposta 1,05×).
+- Narração: ~4.220 créditos no ElevenLabs (1 por caractere, eleven_v4, Mateus `JWL4Gsr1uBONNeQF3VsB`). O dono vai trocar de conta: conferir saldo e se a voz existe na conta nova antes de gerar.
+- Com o dono: comerciais e reportagens (V1 a V9, com nome do canal), página da Quatro Rodas, drone, som de Gol ou Fusca a ar.
+- Short do AP: o Escort aparece só 1,3 s (25,8 a 27,1 s); oferecido esticar até ~28 s, sem resposta.
