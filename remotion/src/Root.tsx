@@ -33,6 +33,7 @@ import {CoverAP} from './ap/Cover';
 import {DemoReportagem} from './longogol/Reportagem';
 import {MOTION_DUR, TesteMotion} from './longogol/Motion';
 import {FotoCarro} from './longogol/Fotos';
+import {TesteMapa} from './longogol/Mapa';
 import {PreviaRaioXAP} from './ap/PreviaRaioX';
 import {AP_DURATION, APVideo} from './ap/Video';
 import {PreviaAP} from './ap/Previa';
@@ -156,6 +157,7 @@ export const Root: React.FC = () => (
     <Composition id="GOL-foto-raiox" component={FotoCarro} defaultProps={{i: 2, raiox: true, w: 1920, h: 1080}} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-gol" component={FotoCarro} defaultProps={{i: 2, w: 1440, h: 960}} durationInFrames={1} fps={30} width={1440} height={960} />
     <Composition id="GOL-foto-voyage" component={FotoCarro} defaultProps={{i: 1, w: 1440, h: 960}} durationInFrames={1} fps={30} width={1440} height={960} />
+    <Composition id="GOL-mapa" component={TesteMapa} durationInFrames={165} fps={30} width={1920} height={1080} />
     <Composition id="GOL-reportagem" component={DemoReportagem} durationInFrames={390} fps={30} width={1920} height={1080} />
     <Composition id="AP-teste" component={APVideo} defaultProps={{de: 8.9, som: true}} durationInFrames={162} fps={30} width={1080} height={1920} />
     <Composition id="AP-raiox" component={PreviaRaioXAP} durationInFrames={1} fps={30} width={2400} height={1560} />

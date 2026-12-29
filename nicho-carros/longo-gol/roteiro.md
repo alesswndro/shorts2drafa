@@ -105,3 +105,12 @@ Gol virando vidro com o boxer dentro (1) · boxer aberto com o ar nas aletas (4)
 
 ## Materiais que faltam
 Modelos: Fusca, Passat antigo, Gol com licença que permita uso comercial (o atual é CC BY-NC). Opcional: Gol bolinha. Passat e Fusca são opcionais se houver vídeo de arquivo bom. Sons: Fusca ou Gol a ar em marcha lenta e acelerando; drone (não achei nenhum no projeto nem nos Downloads).
+
+## Fotos reais (pedido do dono: nas fotos com borda, carro de verdade, nunca 3D)
+| Uso | Arquivo no Wikimedia Commons | Autor | Licença | Tamanho |
+|---|---|---|---|---|
+| Voyage | Voyage1982.jpg | Py4nf | CC BY 4.0 (dar crédito) | 2048×1536 |
+| Gol | Golmk1.jpg (frente antiga, à noite; ano não informado) | 2(L.L.K.)2 | domínio público | 1280×1024 |
+| Gol, reserva | Volkswagen Gol 1981.jpeg (é um 1300 a ar) | Jack O'Neill | CC BY-SA 3.0 | 500×400, pequena |
+
+Cobrir as placas. Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.json`.
