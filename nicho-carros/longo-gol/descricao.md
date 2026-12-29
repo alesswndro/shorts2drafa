@@ -37,4 +37,4 @@ Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer v
 ## Conferir antes de publicar
 - Capítulos: conferidos com o rascunho 3, de 5 min 44 s. Se algum bloco mudar de duração, refazer.
 - O Gol 3D é CC BY-NC (não permite uso comercial) e aparece no vídeo e nas capas.
-- Crédito do drone: acrescentar quando chegar.
+- Som dos tópicos: "Suspense Movie Transition Sound FREE" (YouTube, ID qP_EjRt099E). Conferir na página do vídeo se o autor pede crédito e se libera o uso.

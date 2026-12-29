@@ -206,3 +206,6 @@ Ele nasceu errado. Com o motor de outro carro, e vendo o irmão sair na frente. 
 Talvez seja por isso que quase todo mundo tem uma história com um Gol. Me conta a sua: qual foi o Gol da sua família? Escreve o ano e a cor.
 E se você quer ver outro carro aberto desse jeito, se inscreve no 8 Mil Giros. Até o próximo.
 Tela final: últimos ~13 s; quadro 820×461 em (980, 300) pro vídeo e círculo de 190 em (150, 640) pra inscrição.
+
+### Mixagem final (29/12/2026)
+`node tools/som_gol.mjs` junta as partes, soma drone, cama e efeitos e gera `out/gol-final.mp4` (5:44). O drone e somado aqui, por isso `DRONE` em `Topico.tsx` fica null.
