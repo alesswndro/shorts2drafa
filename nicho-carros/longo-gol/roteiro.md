@@ -154,3 +154,9 @@ Em `remotion/public/longogol/arquivo/` (fora do Git). Blocos 1 a 3 montados: `GO
 | 9r-ultimo | Último Gol na fábrica (0-160 s), etiqueta "LOCALIZA" em 140 s; fotos de divulgação da VW em 163-245 s |
 Fotos tiradas daí: `fotos/vw-gol-frente.jpg`, `vw-gol-traseira.jpg` (Volkswagen, divulgação) e `com-*.jpg` (quadros dos comerciais).
 Faltam: V7 (Gol turbo), página da Quatro Rodas, drone, som de motor a ar.
+
+### Matérias escritas (rolando na janela)
+Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol/materias/`; componente `Materia` em `Reportagem.tsx`. Teste das duas do bloco 9: `GOL-materias`.
+- Abertura (9,45-13,75 s): AutoPapo, 14/12/2024, https://autopapo.com.br/noticia/o-primeiro-gol-1300/ . Trocar pela página da Quatro Rodas se o dono achar. A matéria fala em 50 cv (a voz diz 42); a legenda da foto não aparece.
+- Bloco 9, 2014: Motor Show, 06/01/2015, https://motorshow.com.br/fiat-palio-e-o-mais-vendido-de-2014 . Palio 183.741, Gol 183.356 = 385 (bate com a voz; outras fontes dão 378, 381 e 386).
+- Bloco 9, 2022: Vrum, 30/12/2022, https://www.vrum.com.br/mercado/volkswagen-gol-ultima-unidade/index.html . Último Gol básico, vendido à Localiza.

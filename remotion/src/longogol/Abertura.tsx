@@ -1,10 +1,10 @@
 // Blocos 1 a 3 do vídeo longo com a voz. Tempos medidos pelas pausas de voz-01-03.mp3 (1,05×).
-// Vídeos de arquivo em public/longogol/arquivo (fora do Git). A página da Quatro Rodas ainda não chegou: no lugar vai o comercial com o nome do teste escrito.
+// Vídeos de arquivo em public/longogol/arquivo (fora do Git). A página da Quatro Rodas ainda não chegou: no lugar vai a matéria do AutoPapo que cita o teste.
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {SF, useSF} from '../rx7/Cover';
 import {Foto, Mesa, Numero} from './Motion';
-import {fade, Janela, Trecho} from './Reportagem';
+import {fade, Janela, Materia, Trecho} from './Reportagem';
 
 const ARQ = 'longogol/arquivo/', VW = 'Foto: Volkswagen, divulgação', COM80 = 'Comercial Volkswagen, 1980 · AutoBR';
 const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const, LAR = '#FF5A36', CINZA = '#9AA3B2', FT = 'longogol/fotos/';
@@ -70,8 +70,6 @@ const Titulo: React.FC<{dur: number}> = ({dur}) => {
   );
 };
 
-const Some: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => <AbsoluteFill style={{opacity: fade(useT(), dur)}}>{children}</AbsoluteFill>;
-
 export const ABERTURA_DUR = 75.4;
 export const Abertura: React.FC = () => {
   useSF(); const {fps} = useVideoConfig();
@@ -82,7 +80,8 @@ export const Abertura: React.FC = () => {
       {cena(0, 2.2, (d) => <Data dur={d} />)}
       {cena(2.2, 5.85, (d) => <Janela dur={d} prop={4 / 3} fonte={COM80}><Trecho src={staticFile(ARQ + '1-gol1980.mp4')} de={36} dur={d} volume={0.12} corte={1.09} /></Janela>)}
       {cena(5.85, 9.45, (d) => <Mesa dur={d} credito={VW}><Foto src={FT + 'vw-gol-frente.jpg'} em={0.05} x={407} y={100} giro={-2} nome="Volkswagen Gol" k0={1.18} nota="tem um problema" notaEm={2.5} cor={LAR} /></Mesa>)}
-      {cena(9.45, 13.75, (d) => <><Janela dur={d} prop={4 / 3} fonte={COM80}><Trecho src={staticFile(ARQ + '1-gol1980.mp4')} de={16.1} dur={d} volume={0.1} corte={1.09} /></Janela><Some dur={d}><Entra em={0.9} style={{position: 'absolute', left: 80, bottom: 118, fontFamily: SF, fontWeight: 700, fontSize: 40, lineHeight: 1.2, color: '#fff'}}>Teste<br />Quatro Rodas<br /><span style={{fontWeight: 500, fontSize: 28, color: CINZA}}>maio de 1980</span></Entra></Some></>)}
+      {cena(9.45, 13.75, (d) => <Janela dur={d} fonte="AutoPapo, dezembro de 2024, sobre o teste da Quatro Rodas de maio de 1980"><Materia src="longogol/materias/autopapo-gol1300.jpg" quadros={[[0, 520, 850, 960], [0.75, 520, 860, 940], [2, 400, 5716, 760], [4.3, 400, 5716, 730]]}
+        marcas={[{em: 2, r: [[585, 5659, 113, 27], [78, 5691, 144, 27]]}, {em: 2.4, r: [[445, 5691, 136, 27]]}, {em: 2.8, r: [[78, 5755, 497, 27]]}]} /></Janela>)}
       {cena(13.75, 18.75, (d) => <Numero dur={d} ate={30.3} casas={1} conta={4} rotulo="SEGUNDOS DE 0 A 100 KM/H" fonte="Quatro Rodas, maio de 1980" fundo={FT + 'com-painel.jpg'} />)}
       {cena(18.75, 23.3, (d) => <Capo dur={d} troca={21.8 - 18.75} />)}
       {cena(23.3, 30.6, (d) => <Reinado dur={d} de={28.25 - 23.3} />)}
@@ -99,3 +98,10 @@ export const Abertura: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/** matérias do bloco 9 (ainda sem a voz): Palio passa o Gol e o último Gol vai pra locadora */
+export const TesteMaterias: React.FC = () => (
+  <AbsoluteFill style={{background: '#000'}}>
+    <Sequence durationInFrames={165}><Janela dur={5.5} fonte="Motor Show, janeiro de 2015"><Materia src="longogol/materias/motorshow-palio2014.jpg" quadros={[[0, 400, 600, 800], [1.3, 400, 610, 780], [2.7, 300, 2215, 600], [5.5, 300, 2215, 570]]} marcas={[{em: 2.7, r: [[48, 2141, 181, 20]]}, {em: 3.2, r: [[48, 2168, 157, 20]]}]} /></Janela></Sequence>
+    <Sequence from={165} durationInFrames={165}><Janela dur={5.5} fonte="Vrum, dezembro de 2022"><Materia src="longogol/materias/vrum-ultimogol.jpg" quadros={[[0, 520, 420, 1060], [1.3, 520, 430, 1030], [2.7, 390, 1700, 760], [5.5, 390, 1700, 730]]} marcas={[{em: 2.7, r: [[285, 1735, 248, 24]]}]} /></Janela></Sequence>
+  </AbsoluteFill>);
