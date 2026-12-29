@@ -185,3 +185,10 @@ Só fica mudo o que tem locutor falando: Fusca (blocos 1 a 3) e a entrevista do 
 ### Bloco 9 (o reinado e o fim) montado
 `GOL-bloco9` → `remotion/out/gol-bloco9.mp4` (45,7 s), cenas em `remotion/src/longogol/Bloco9.tsx`. Só o comercial de 1994 toca baixinho (medido como música); CNN e 9r-ultimo ficam mudos. Placar de 2014: escala real que depois amplia a ponta das barras. As fotos de "Família/Autoescola/Firma/Pista" são ilustrativas (não são carros desses usos). Fotos novas `fotos/vw-{g4,novo,gti,last,obrigado}.jpg` tiradas do 9r-ultimo (Volkswagen, divulgação).
 CUIDADO: no 9r-ultimo, de 54 a 62 s o carro é o Polo Track, não o Gol. Últimos Gol: 0-51 s e 62-66 s.
+
+### Bloco 10 (final) montado
+`GOL-bloco10` → `remotion/out/gol-bloco10.mp4` (20,6 s), cenas em `remotion/src/longogol/Bloco10.tsx`. Ronco a ar em 9,2-13,4 s ainda em silêncio: preencher `SOM_AR` (aqui e no `Bloco4.tsx`) e ajustar `FORCA_AR` às aceleradas do áudio. Ronco do AP: `ap-aceleradas-1.wav`, corte seco em 19,99 s.
+
+### Vídeo inteiro (rascunho)
+`remotion/out/gol-completo-rascunho.mp4` (5 min 13 s): os dez blocos emendados sem mixagem.
+Falta: som de motor a ar (blocos 4 e 10), drone, efeitos, mixagem final (média -17 dB, pico -1,5 dB), V7 (opcional), capa 16:9, título, descrição e créditos.
