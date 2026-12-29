@@ -11,13 +11,13 @@ import {abre, Carro, useCarros} from './carros';
 import {MotorNoCarro, PRONTO} from './Carros3D';
 import {EA888} from './motor';
 
-const Cam: React.FC<{alvo: [number, number, number]; az: number; el: number; d: number; env: number}> = ({alvo, az, el, d, env}) => {
+export const Cam: React.FC<{alvo: [number, number, number]; az: number; el: number; d: number; env: number}> = ({alvo, az, el, d, env}) => {
   const {camera, scene} = useThree(), k = camera as THREE.PerspectiveCamera;
   k.fov = 26; k.near = 0.05; k.far = 60; k.position.set(alvo[0] + Math.sin(az) * Math.cos(el) * d, alvo[1] + Math.sin(el) * d, alvo[2] + Math.cos(az) * Math.cos(el) * d); k.lookAt(...alvo); k.updateProjectionMatrix();
   scene.environmentIntensity = env; scene.environmentRotation.set(0, 0.9, 0); if (scene.fog) {(scene.fog as THREE.Fog).near = 24; (scene.fog as THREE.Fog).far = 46;}
   return null;
 };
-const Tela: React.FC<{w: number; h: number; top: number; children: React.ReactNode}> = ({w, h, top, children}) => (
+export const Tela: React.FC<{w: number; h: number; top: number; children: React.ReactNode}> = ({w, h, top, children}) => (
   <div style={{position: 'absolute', left: 0, top, width: w, height: h}}>
     <ThreeCanvas width={w} height={h} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.15}}>
       <Estudio />{children}

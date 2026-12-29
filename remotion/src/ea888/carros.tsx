@@ -6,9 +6,10 @@ import * as THREE from 'three';
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 
 type Caixa = [number, number, number, number, number, number]; // x0, x1, y0, y1, z0, z1
-type Def = {
+export type Def = {
   nome: string; arq: string; comp: number; // comprimento real (m)
   vira?: boolean; // modelo veio de costas
+  gira?: number; // modelo veio torto: ângulo (graus) que endireita
   lata: RegExp; cor: string; vidro: RegExp; some?: RegExp; // materiais: pintura, vidros e o que não aparece
   eixo: number; motor: [number, number, number]; longit?: boolean; // eixo da frente (z); centro do virabrequim; Macan = motor ao comprido
   apaga?: Caixa; // placa com nome do autor: vira preto liso
@@ -80,21 +81,21 @@ const monta = (cena: THREE.Group, d: Def) => {
 export type Carro = ReturnType<typeof monta>;
 
 /** carrega os carros pedidos; devolve null enquanto não chegaram */
-export const useCarros = (quais: number[]) => {
+export const useCarros = (quais: number[], lista: Def[] = CARROS, pasta = 'ea888/carros') => {
   const [cs, setC] = useState<(THREE.Group)[] | null>(null);
   const [h] = useState(() => (quais.length ? delayRender('carros do EA888', {timeoutInMilliseconds: 240000}) : null));
   useEffect(() => {
     if (h === null) return;
     Promise.all(quais.map(async (i) => {
-      const d = CARROS[i], r = (await new GLTFLoader().loadAsync(staticFile(`ea888/carros/${d.arq}.glb`))).scene as THREE.Group;
+      const d = lista[i], r = (await new GLTFLoader().loadAsync(staticFile(`${pasta}/${d.arq}.glb`))).scene as THREE.Group;
       r.traverse((o) => {const m = o as THREE.Mesh; if (m.isMesh && !m.geometry.attributes.normal) m.geometry.computeVertexNormals();});
-      const g = new THREE.Group(); if (d.vira) g.rotation.y = Math.PI; g.add(r); g.updateMatrixWorld(true);
+      const g = new THREE.Group(); g.rotation.y = (d.vira ? Math.PI : 0) + ((d.gira ?? 0) * Math.PI) / 180; g.add(r); g.updateMatrixWorld(true);
       let b = new THREE.Box3().setFromObject(g); g.scale.setScalar(d.comp / (b.max.z - b.min.z)); g.updateMatrixWorld(true);
       b = new THREE.Box3().setFromObject(g); const k = b.getCenter(V3(0, 0, 0)); g.position.set(-k.x, -b.min.y, -k.z);
       const raiz = new THREE.Group(); raiz.add(g); raiz.updateMatrixWorld(true); return raiz;
     })).then((v) => {setC(v); continueRender(h);});
   }, [h]);
-  return useMemo(() => cs && cs.map((c, k) => monta(c, CARROS[quais[k]])), [cs]);
+  return useMemo(() => cs && cs.map((c, k) => monta(c, lista[quais[k]])), [cs]);
 };
 /** 0 = pintura sólida, 1 = carro inteiro em vidro (no meio, a linha da varredura passa da traseira pra frente) */
 export const abre = (c: Carro, k: number, brilho = 1) => {

@@ -109,13 +109,13 @@ export const PADRAO = (ang: number, x: Partial<EstadoAP> = {}): EstadoAP => ({an
 const usaMat = () => useMemo(() => {
   const S = (color: string, metalness: number, roughness: number, x = {}) => new THREE.MeshStandardMaterial({color, metalness, roughness, side: THREE.DoubleSide, ...x});
   return {aco: S('#cdd3d9', 1, 0.27), forja: S('#8e959c', 0.8, 0.5), escuro: S('#6a7178', 0.85, 0.45), ferro: S('#3d4247', 0.7, 0.55, {transparent: true}), alu: S('#a9afb5', 0.8, 0.45, {transparent: true}), tampa: S('#15171a', 0.35, 0.42, {transparent: true}), chapa: S('#1c1f23', 0.6, 0.5, {transparent: true}),
-    borracha: S('#2b2d30', 0.05, 0.7), polia: S('#7d848b', 0.6, 0.6), preto: S('#0f1113', 0.2, 0.5), adm: S('#b4babf', 0.75, 0.42), fund: S('#5b4a40', 0.75, 0.6, {emissive: '#ff4a12', emissiveIntensity: 0}), pistao: S('#cfd4d9', 0.85, 0.32), adv: S('#a9c6f5', 0.9, 0.3), escv: S('#d99a72', 0.9, 0.35), mola: S('#dfe4e9', 1, 0.3), vela: S('#e9e6df', 0.05, 0.4), filtro: S('#23272c', 0.3, 0.4, {transparent: true}), acFe: S('#3d4247', 0.7, 0.55, {transparent: true}), acEs: S('#6a7178', 0.85, 0.45, {transparent: true}), acAl: S('#a9afb5', 0.8, 0.45, {transparent: true}), acPr: S('#0f1113', 0.2, 0.5, {transparent: true}), racha: new THREE.MeshBasicMaterial({color: '#000'}), fiapo: S('#4a4844', 0, 0.9)};
+    borracha: S('#2b2d30', 0.05, 0.7), polia: S('#7d848b', 0.6, 0.6), preto: S('#0f1113', 0.2, 0.5), adm: S('#b4babf', 0.75, 0.42, {transparent: true}), jato: new THREE.MeshBasicMaterial({color: '#ffb27a', transparent: true, opacity: 0.8, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide}), fund: S('#5b4a40', 0.75, 0.6, {emissive: '#ff4a12', emissiveIntensity: 0}), pistao: S('#cfd4d9', 0.85, 0.32), adv: S('#a9c6f5', 0.9, 0.3), escv: S('#d99a72', 0.9, 0.35), mola: S('#dfe4e9', 1, 0.3), vela: S('#e9e6df', 0.05, 0.4), filtro: S('#23272c', 0.3, 0.4, {transparent: true}), acFe: S('#3d4247', 0.7, 0.55, {transparent: true}), acEs: S('#6a7178', 0.85, 0.45, {transparent: true}), acAl: S('#a9afb5', 0.8, 0.45, {transparent: true}), acPr: S('#0f1113', 0.2, 0.5, {transparent: true}), racha: new THREE.MeshBasicMaterial({color: '#000'}), fiapo: S('#4a4844', 0, 0.9)};
 }, []);
 
 export const MotorAP: React.FC<{e: EstadoAP}> = ({e}) => {
   const g = usaAP(), m = usaMat(), vb = e.blocoVidro, vc = e.cabVidro, came = e.ang / 2;
   const vidro = (k: THREE.MeshStandardMaterial, v: number, q = 0.9) => {k.opacity = 1 - q * v; k.depthWrite = v < 0.5;};
-  vidro(m.ferro, vb); vidro(m.chapa, vb); [m.acFe, m.acEs, m.acAl, m.acPr, m.filtro].forEach((k) => {vidro(k, vb, 0.93); k.visible = vb < 0.98;}); vidro(m.alu, vc); vidro(m.tampa, vc, 0.88); m.fund.emissiveIntensity = 0.55 * e.quente;
+  vidro(m.ferro, vb); vidro(m.chapa, vb); [m.acFe, m.acEs, m.acAl, m.acPr, m.filtro].forEach((k) => {vidro(k, vb, 0.93); k.visible = vb < 0.98;}); vidro(m.alu, vc); vidro(m.tampa, vc, 0.88); vidro(m.adm, e.spray ?? 0, 0.8); m.fund.emissiveIntensity = 0.55 * e.quente;
   const kt = ease(e.turbo), ki = ease(e.inj), xs5 = [-2, -1, 0, 1, 2];
   const linha = (geo: THREE.BufferGeometry, v: number) => <lineSegments geometry={geo} visible={v > 0.02}><lineBasicMaterial color={AZUL} transparent opacity={0.85 * v} depthWrite={false} /></lineSegments>;
   const avanco = (e.ang * R_VIRA) / g.compr, nd = 118;
@@ -186,6 +186,7 @@ export const MotorAP: React.FC<{e: EstadoAP}> = ({e}) => {
         {g.bico.map((p, k) => <group key={k} position={p} rotation={[-0.5, 0, 0]}><mesh material={m.aco} position={[0, 0.006, 0]}><cylinderGeometry args={[0.006, 0.0045, 0.034, 20]} /></mesh><mesh material={m.preto} position={[0, 0.034, 0]}><cylinderGeometry args={[0.0105, 0.0105, 0.026, 24]} /></mesh></group>)}
         <mesh geometry={g.flauta} material={m.aco} position={[0, g.bico[0].y + 0.048, g.bico[0].z - 0.027]} />
       </group>}
+      {(e.spray ?? 0) > 0.3 && g.bico.map((p, k) => {const a = 0.25 + 0.75 * abertura(e.ang, k, false); return <mesh key={k} material={m.jato} position={[p.x, p.y - 0.022 * a - 0.008, p.z + 0.012 * a + 0.005]} rotation={[-0.5, 0, 0]} scale={[a, a, a]} renderOrder={8}><coneGeometry args={[0.011, 0.046, 24, 1, true]} /></mesh>;})}
       {/* velas, cabos e distribuidor, do outro lado */}
       {g.vela.map((p, k) => <group key={k} position={p} rotation={[1.16, 0, 0]}><mesh material={m.aco}><cylinderGeometry args={[0.0095, 0.0095, 0.012, 6]} /></mesh><mesh material={m.vela} position={[0, 0.016, 0]}><cylinderGeometry args={[0.005, 0.0065, 0.024, 20]} /></mesh><mesh material={m.preto} position={[0, 0.038, 0]}><cylinderGeometry args={[0.0075, 0.0085, 0.032, 20]} /></mesh></group>)}
       {g.cabos.map((t, k) => <mesh key={k} geometry={t} material={m.acPr} />)}

@@ -37,9 +37,6 @@ Carros (todos em raio-x): **Escort** no "até a Ford", **Voyage** e **Gol quadra
 | 43–50 s | "É o AP…" | Luz acende, título "AP" em laranja; Voyage em raio-x; Parati e Santana só no nome; Gol quadrado em raio-x em "e do Gol". Escrever só "VOLKSWAGEN GOL", nunca GTI (o modelo tem a frente antiga). | Partida |
 | 50 s–fim | "é ele!" | Gol em raio-x girando, pistões acompanhando o ronco até o áudio acabar. "Comenta qual motor você quer ver" no alto. | Ronco |
 
-## Materiais que faltam
-- **Sons de um AP**: partida, marcha lenta (~10 s) e aceleradas (~10 s).
-
 ## Aproveitado do EA888
 Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer: bloco mais alto e inclinado, cabeçote 8V de um comando, correia, tampa, motor **longitudinal** no cofre.
 
@@ -63,6 +60,8 @@ Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer:
 A aceleradas-2 foi reprovada e apagada.
 
 ## Estado
-- Motor modelado em `remotion/src/ap/motor.tsx` (referência: fotos de cofre mandadas pelo dono). Correia na frente (−X), admissão e escape em −Z (direita do carro), velas e distribuidor em +Z (esquerda). No carro vai ao comprido, com a correia pra frente.
-- Teste de 5,4 s: composição `AP-teste` (trecho 8,9–14,3 s) → `out/ap-teste.mp4`. Prévia do motor: `AP-previa`. Renderizar com `--gl=angle`.
-- Falta: aprovação do teste; resto das cenas em `Video.tsx` (abertura, turbo, injeção, Escort, correia gasta, CTA, revelação com Voyage e Gol, ronco); `tools/som_ap.mjs`; capas e descrição.
+- Vídeo inteiro: composição `AP` (53,7 s) → `remotion/out/motor-ap.mp4` (`--gl=angle --crf=17 --concurrency=3`). Rascunho com `--scale=0.5` (outras escalas dão altura quebrada e o render falha).
+- Motor: `remotion/src/ap/motor.tsx`. Correia na frente (−X), admissão e escape em −Z (direita do carro), velas em +Z. Carros em raio-x: `src/ap/carros.tsx` (conferência: `AP-raiox`).
+- Som: `node tools/som_ap.mjs` → `public/ap/mix.wav` (fora do Git; rodar antes de renderizar). Motor parado na cena da correia: ambiente real da garagem (`ap-ambiente.wav`), não silêncio.
+- Capas: `motor-ap-9x16.png`, `motor-ap-3x4.png` e versões `-misterio-` (composições `AP-capa*`).
+- Falta: aprovação do dono e publicar com os créditos dos modelos.
