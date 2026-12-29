@@ -24,7 +24,7 @@ Capítulos
 4:52 Escuta os dois
 
 Fontes: Quatro Rodas (maio de 1980), AutoPapo, Motor Show (janeiro de 2015), Vrum (dezembro de 2022), CNN Brasil (novembro de 2022). Mapa: IBGE.
-Vídeos de arquivo: comerciais Volkswagen, via AutoBR, Samuel Martins, Arquivo Marckezini e AjlGaSpAr; Salão do Automóvel de 1988, via Vander Luiz; último Gol, via Marcos Camargo (imagens Volkswagen, divulgação); CNN Brasil.
+Vídeos de arquivo: comerciais Volkswagen, via AutoBR, Samuel Martins, Arquivo Marckezini e AjlGaSpAr; Salão do Automóvel de 1988, via Vander Luiz; último Gol, via Marcos Camargo (imagens Volkswagen, divulgação); CNN Brasil; motor a ar do Gol BX 1981 (imagem e som), via Gustavo Brasil Antigos.
 Fotos (Wikimedia Commons, cortadas): Py4nf (CC BY 4.0), M H Mathias (CC BY 2.0), RL GNZLZ (CC BY-SA 2.0), order_242 (CC BY-SA 2.0), 2(L.L.K.)2 (domínio público). Volkswagen, divulgação.
 Modelos 3D (Sketchfab, modificados): "Volkswagen Gol", de marcianozx (CC BY-NC 4.0); "Voyage GL 1.8", de lael.eugenio (CC BY 4.0).
 
@@ -39,4 +39,4 @@ Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer v
 ## Conferir antes de publicar
 - Capítulos: conferidos com o rascunho de 5 min 13 s. Se algum bloco mudar de duração, refazer.
 - O Gol 3D é CC BY-NC (não permite uso comercial) e aparece no vídeo e nas capas.
-- Créditos dos sons do motor a ar e do drone: acrescentar quando chegarem.
+- Crédito do drone: acrescentar quando chegar.

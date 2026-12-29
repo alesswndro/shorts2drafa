@@ -20,9 +20,9 @@ const K = (ts: number[], vs: number[]) => (t: number) => interpolate(t, ts, vs, 
 
 const DOIS = 4.45, ANO = 7.6, AR = 9.2, DUR_AR = 4.2, VOLTA = AR + DUR_AR, AP = VOLTA + (10.54 - 9.3), RAP = VOLTA + (11.14 - 9.3), CORTE = RAP + 4.75;
 export const BLOCO10_DUR = CORTE + 0.6; // 0,6 s de preto depois do corte seco
-/** som real do motor a ar (Fusca ou Gol 1300/1600): preencher quando o dono mandar. forca: [segundo do trecho, 0–1] acompanha as aceleradas */
-const SOM_AR: {src: string; de: number; vol: number} | null = null as any;
-const FORCA_AR: [number, number][] = [[0, 0.12], [1.0, 0.12], [1.35, 0.8], [1.9, 0.2], [2.4, 0.2], [2.8, 1], [3.5, 0.3], [4.2, 0.12]];
+/** som real de um Gol BX 1981 a ar (Gustavo Brasil Antigos), no escapamento. forca: [segundo do trecho, 0–1] acompanha as aceleradas */
+const SOM_AR = {src: 'longogol/sons/ar-aceleradas.wav', de: 0, vol: 0.8};
+const FORCA_AR: [number, number][] = [[0, 0.12], [0.5, 0.12], [0.9, 0.85], [1.5, 0.8], [2.1, 0.25], [2.4, 0.5], [3.1, 1], [3.6, 0.6], [4.2, 0.25]];
 const FORCA_AP: [number, number][] = [[0, 0.17], [0.6, 0.53], [1.5, 0.8], [3.3, 1], [4.8, 1]]; // curva das aceleradas do ap-aceleradas-1.wav, medida no Short
 const val = (ps: [number, number][], x: number) => interpolate(x, ps.map((p) => p[0]), ps.map((p) => p[1]), lim);
 const fAr = (t: number) => (t < AR || t > VOLTA ? 0 : val(FORCA_AR, t - AR)), fAp = (t: number) => (t < RAP ? 0 : val(FORCA_AP, t - RAP));
@@ -78,13 +78,14 @@ export const Bloco10: React.FC = () => {
           <EffectComposer multisampling={8}><Bloom intensity={0.4} luminanceThreshold={0.95} luminanceSmoothing={0.2} mipmapBlur /><Vignette offset={0.25} darkness={0.6} /></EffectComposer>
         </ThreeCanvas>
         <Nome t={t} a={ANO} b={VOLTA} nome="1980" nota="motor a ar" /><Nome t={t} a={AP} b={99} nome="AP" cor={LAR} />
+        <div style={{position: 'absolute', right: 80, bottom: 44, fontFamily: SF, fontWeight: 500, fontSize: 20, color: '#c3cad5', opacity: io(t, AR, AR + 0.4) * io(t, VOLTA - 0.4, VOLTA, 1, 0)}}>Som: Gol BX 1981, motor a ar · Gustavo Brasil Antigos</div>
         <div style={{position: 'absolute', right: 130, bottom: 110, fontFamily: SF, fontWeight: 500, fontSize: 34, color: '#c3cad5', opacity: io(t, RAP + 0.6, RAP + 1)}}>Comenta o ano e a cor do Gol da sua família</div>
         <AbsoluteFill style={{background: '#000', opacity: io(t, DOIS, DOIS + 0.5, 1, 0)}} />
       </>}
       <Sequence durationInFrames={s(DOIS)}><Pergunta dur={DOIS} /></Sequence>
       <Sequence durationInFrames={s(AR)}><Audio src={VOZ} /></Sequence>
       <Sequence from={s(VOLTA)} durationInFrames={s(RAP - VOLTA)}><Audio src={VOZ} startFrom={s(9.3)} /></Sequence>
-      {SOM_AR && <Sequence from={s(AR)} durationInFrames={s(DUR_AR)}><Audio src={staticFile(SOM_AR.src)} startFrom={s(SOM_AR.de)} volume={(f) => SOM_AR.vol * interpolate(f / fps, [0, 0.12, DUR_AR - 0.4, DUR_AR], [0, 1, 1, 0], lim)} /></Sequence>}
+      {<Sequence from={s(AR)} durationInFrames={s(DUR_AR)}><Audio src={staticFile(SOM_AR.src)} startFrom={s(SOM_AR.de)} volume={(f) => SOM_AR.vol * interpolate(f / fps, [0, 0.12, DUR_AR - 0.4, DUR_AR], [0, 1, 1, 0], lim)} /></Sequence>}
       <Sequence from={s(RAP)} durationInFrames={s(CORTE) - s(RAP)}><Audio src={staticFile('ap/sons/ap-aceleradas-1.wav')} volume={(f) => interpolate(f / fps, [0, 0.1, 3, 4.7], [0, 0.6, 0.8, 0.9], lim)} /></Sequence>
     </AbsoluteFill>
   );

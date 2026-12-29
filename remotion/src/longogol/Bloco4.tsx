@@ -18,7 +18,7 @@ const io = (t: number, a: number, b: number, x = 0, y = 1) => interpolate(t, [a,
 const K = (ts: number[], vs: number[]) => (t: number) => interpolate(t, ts, vs, {...lim, easing: suave});
 const janela = (t: number, a: number, b: number, d = 0.35) => interpolate(t, [a, a + d, b - d, b], [0, 1, 1, 0], lim);
 /** arquivo do som real do motor a ar (Gol ou Fusca), quando o dono mandar */
-const SOM_AR: {src: string; de: number} | null = null as any;
+const SOM_AR = {src: 'longogol/sons/ar-lenta.wav', de: 0}; // Gol BX 1981 (Gustavo Brasil Antigos)
 
 export const RONCO: [number, number] = [28.95, 33.95];
 const PULO = RONCO[1] - RONCO[0], FUSCA = 24.25, GOL = 26.35, POVO = RONCO[1];
@@ -137,6 +137,16 @@ const Fusca: React.FC<{dur: number}> = ({dur}) => {
     </Janela>
   );
 };
+/** o motor de verdade funcionando: dois trechos limpos da gravação, com o som corrido por cima */
+const MotorReal: React.FC<{dur: number}> = ({dur}) => {
+  const {fps} = useVideoConfig(), c = Math.round(3 * fps), src = staticFile('longogol/arquivo/4-gol-bx-1981.mp4'), st = {width: '100%', height: '100%', objectFit: 'cover'} as const;
+  return (
+    <Janela dur={dur} fonte="Gol BX 1981, motor a ar · Gustavo Brasil Antigos">
+      <Sequence durationInFrames={c}><OffthreadVideo muted src={src} startFrom={Math.round(5.7 * fps)} style={st} /></Sequence>
+      <Sequence from={c}><OffthreadVideo muted src={src} startFrom={Math.round(12.5 * fps)} style={st} /></Sequence>
+    </Janela>
+  );
+};
 const Povo: React.FC<{dur: number}> = ({dur}) => {
   const {fps} = useVideoConfig(), s = useCurrentFrame() / fps, k = io(s, 2.35, 2.8);
   return (
@@ -164,10 +174,11 @@ export const Bloco4: React.FC = () => {
       <Texto t={t} a={RONCO[0] + 0.3} b={POVO - 0.1}><div style={{fontWeight: 700, fontSize: 84, letterSpacing: -2}}>Motor 1300 a ar</div><div style={{fontWeight: 500, fontSize: 34, letterSpacing: 5, color: CINZA, marginTop: 8}}>VOLKSWAGEN GOL, 1980</div></Texto>
       {tresD && <AbsoluteFill style={{background: '#000', opacity: corte}} />}
       <Sequence from={s(FUSCA)} durationInFrames={s(GOL - 0.1 - FUSCA)}><Fusca dur={GOL - 0.1 - FUSCA} /></Sequence>
+      <Sequence from={s(RONCO[0] - 0.1)} durationInFrames={s(PULO + 0.1)}><MotorReal dur={PULO + 0.1} /></Sequence>
       <Sequence from={s(POVO)}><Povo dur={BLOCO4_DUR - POVO} /></Sequence>
       <Sequence durationInFrames={s(28.9)}><Audio src={VOZ} /></Sequence>
       <Sequence from={s(RONCO[1])}><Audio src={VOZ} startFrom={s(RONCO[0])} volume={(f) => interpolate(f / fps, [3.4, 3.55], [1, 0], lim)} /></Sequence>
-      {SOM_AR && <Sequence from={s(RONCO[0] - 0.1)} durationInFrames={s(PULO + 0.2)}><Audio src={staticFile(SOM_AR.src)} startFrom={s(SOM_AR.de)} volume={(f) => janela(f / fps, 0, PULO + 0.2, 0.3)} /></Sequence>}
+      <Sequence from={s(RONCO[0] - 0.1)} durationInFrames={s(PULO + 0.2)}><Audio src={staticFile(SOM_AR.src)} startFrom={s(SOM_AR.de)} volume={(f) => janela(f / fps, 0, PULO + 0.2, 0.3)} /></Sequence>
     </AbsoluteFill>
   );
 };
