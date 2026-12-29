@@ -175,3 +175,9 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 
 ### Bloco 7 (o topo) montado
 `GOL-bloco7` → `remotion/out/gol-bloco7.mp4` (36 s), cenas em `remotion/src/longogol/Bloco7.tsx`, carburador e injeção em corte em `mistura.tsx`. Os dois são esquemas didáticos (proporções livres, movimento em câmera lenta). O motor de "1988" na comparação é o MotorAP do Short, não uma réplica do 2.0 do GTI.
+
+### Bloco 8 (a rua adotou) montado
+`GOL-bloco8` → `remotion/out/gol-bloco8.mp4` (30,3 s), cenas em `remotion/src/longogol/Bloco8.tsx`, turbo em corte em `turbo.tsx` (esquema didático). Pausa de 5 s na voz com o som real `ap-aceleradas-4.wav` e o Gol em raio-x; se o dono achar o V7 (Gol quadrado turbo), entra nesse trecho. Barras "fábrica pedia / aguentava" são ilustrativas; "+1.000 cv" sai como "segundo preparadores".
+
+### Som dos comerciais por baixo da narração
+Só fica mudo o que tem locutor falando: Fusca (blocos 1 a 3) e a entrevista do Salão (bloco 7). Gol, Passat, Voyage e GT seguem baixinhos (medidos como música, sem ritmo de fala; o dono confirma de ouvido).

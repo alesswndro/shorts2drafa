@@ -86,7 +86,7 @@ export const Abertura: React.FC = () => {
       {cena(18.75, 23.3, (d) => <Capo dur={d} troca={21.8 - 18.75} />)}
       {cena(23.3, 30.6, (d) => <Reinado dur={d} de={28.25 - 23.3} />)}
       {cena(30.6, 33.9, (d) => <Titulo dur={d} />)}
-      {cena(33.9, 38.7, (d) => <Janela dur={d} prop={4 / 3} fonte="Comercial Volkswagen, anos 70 · AutoBR"><Trecho src={staticFile(ARQ + '2-fusca.mp4')} de={7.4} dur={d} volume={0.12} /></Janela>)}
+      {cena(33.9, 38.7, (d) => <Janela dur={d} prop={4 / 3} fonte="Comercial Volkswagen, anos 70 · AutoBR"><Trecho src={staticFile(ARQ + '2-fusca.mp4')} de={7.4} dur={d} volume={0} /></Janela>)}
       {cena(38.7, 41.3, (d) => <Cheia dur={d} src="fusca-ok.jpg" luz={0.55} credito="Foto: M H Mathias (CC BY 2.0), Wikimedia Commons"><AbsoluteFill style={centro}><Entra em={1} style={{fontWeight: 700, fontSize: 130, letterSpacing: -4}}>Projeto dos anos 30</Entra></AbsoluteFill></Cheia>)}
       {cena(41.3, 43.95, (d) => <Rivais dur={d} />)}
       {cena(43.95, 49.6, (d) => <Cheia dur={d} src="vw-gol-traseira.jpg" luz={0.3} credito={VW}><AbsoluteFill style={centro}><Entra em={2.8} style={{fontWeight: 500, fontSize: 38, letterSpacing: 8, color: '#c3cad5'}}>CÓDIGO DO PROJETO</Entra><Entra em={4.4} style={{fontWeight: 700, fontSize: 380, lineHeight: 1.05, letterSpacing: -10, color: LAR}}>BX</Entra></AbsoluteFill></Cheia>)}
