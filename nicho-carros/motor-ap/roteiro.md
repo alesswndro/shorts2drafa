@@ -1,7 +1,7 @@
 # Motor AP: "o Brasil se recusa a largar ele"
 
 Formato **adivinha o motor** (ver `CLAUDE.md`). O nome só aparece na revelação. Visual de referência: EA888 (`remotion/src/ea888/`).
-Um carro só no vídeo: **Gol quadrado (GTI)**.
+Carros (todos em raio-x): **Escort** no "até a Ford", **Voyage** e **Gol quadrado** na revelação. O Gol fica até o fim do ronco.
 
 ## Narração (RASCUNHO v1, aguardando aprovação; não gerar a fala antes)
 > Mano, esse motor saiu de linha faz mais de dez anos. E o Brasil se recusa a largar ele.
@@ -11,7 +11,7 @@ Um carro só no vídeo: **Gol quadrado (GTI)**.
 > Foi com ele que o Brasil teve o primeiro carro nacional com injeção eletrônica. E até a Ford já usou.
 > Só que nem tudo são flores: a correia tem prazo. Esqueceu de trocar, ele te deixa na rua.
 > Mas antes de eu falar qual é: comenta aí qual motor você acha que é.
-> É o AP, da Volkswagen. O motor do Gol, da Parati, da Saveiro e do Santana.
+> É o AP, da Volkswagen. O motor do Voyage, da Parati, do Santana… e do Gol, inclusive o lendário GTI.
 > Agora escuta isso… é ele!
 
 ## Fatos para conferir
@@ -31,15 +31,21 @@ Um carro só no vídeo: **Gol quadrado (GTI)**.
 | 6–12 s | "bloco de ferro… oito válvulas" | Bloco vira vidro: 4 pistões trabalhando, 8 válvulas acendem. Rótulos "4 EM LINHA", "8V". | Abafada, cliques |
 | 12–17 s | "um comando só… correia… nada de turbo" | Câmera vai pra frente do motor: correia girando, comando em cima. Rótulo "1 COMANDO". | Metal girando |
 | 17–26 s | "bloco parrudo… mil cavalos" | O turbo encaixa e gira; dutos em laranja. Contador 120 → 1.000+ cv, rótulo "PREPARADO". | Clique, turbo enchendo |
-| 26–33 s | "injeção eletrônica… até a Ford" | Bicos encaixam e pulverizam; rótulo "1989 · INJEÇÃO ELETRÔNICA". | Cliques |
+| 26–33 s | "injeção eletrônica… até a Ford" | Bicos encaixam e pulverizam; rótulo "1989 · INJEÇÃO ELETRÔNICA". Em "até a Ford", Escort em raio-x em volta do motor. | Cliques |
 | 33–39 s | "a correia tem prazo" | Close na correia gasta; ela para e o motor apaga. | O motor morre |
 | 39–43 s | CTA | Motor parado no escuro, "Qual motor é esse?" no alto. | Drone ou ambiente bem baixo |
-| 43–50 s | "É o AP…" | Luz acende, título "AP" em laranja; Gol quadrado se forma em raio-x em volta do motor e vira pintura sólida. | Partida |
-| 50 s–fim | "é ele!" | Gol inteiro girando, pistões acompanhando o ronco até o áudio acabar. "Comenta qual motor você quer ver" no alto. | Ronco |
+| 43–50 s | "É o AP…" | Luz acende, título "AP" em laranja; Voyage em raio-x; Parati e Santana só no nome; Gol quadrado em raio-x em "e do Gol". Escrever só "VOLKSWAGEN GOL", nunca GTI (o modelo tem a frente antiga). | Partida |
+| 50 s–fim | "é ele!" | Gol em raio-x girando, pistões acompanhando o ronco até o áudio acabar. "Comenta qual motor você quer ver" no alto. | Ronco |
 
 ## Materiais que faltam
-- **Gol quadrado em GLB** (GTI de preferência), até ~300 mil triângulos, licença que permita uso comercial (CC BY). Não achei nenhum confirmado.
 - **Sons de um AP**: partida, marcha lenta (~10 s) e aceleradas (~10 s).
 
 ## Aproveitado do EA888
 Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer: bloco mais alto e inclinado, cabeçote 8V de um comando, correia, tampa, motor **longitudinal** no cofre.
+
+## Modelos (em `remotion/public/ap/carros/`, fora do Git; prévia: composição `AP-carros`)
+| Arquivo | Modelo | Autor (Sketchfab) | Licença | Triângulos | Observações |
+|---|---|---|---|---|---|
+| gol.glb | Volkswagen Gol | marcianozx | **CC BY-NC 4.0: não permite uso comercial** | 318 mil | vem de costas; sem placa; pneus com 110 mil triângulos (dá pra simplificar) |
+| voyage.glb | Voyage GL 1.8 | lael.eugenio | CC BY 4.0 | 247 mil | vem de costas; placa "LW3D MODS" pra apagar; rodas da frente viradas |
+| escort.glb | 1986 Ford Escort XR3 | EzoYEAHH | CC BY 4.0 | 37 mil | placa "EZO-0001" pra apagar; frente anterior à do XR3 com motor AP (1989) |
