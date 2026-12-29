@@ -1,6 +1,6 @@
 # Vídeo longo 1: O Gol nasceu errado (documentário, 16:9, ~6 min)
 
-Estado: **roteiro em revisão pelo dono**. Não gerar voz antes de aprovar.
+Estado: **roteiro aprovado pelo dono** (29/12/2026). Voz ainda não gerada: falta confirmar a velocidade. Teste de motion: composição `GOL-motion` → `remotion/out/gol-teste-motion.mp4`, sem som (peças em `remotion/src/longogol/Motion.tsx`; fotos geradas por `GOL-foto-*`).
 
 ## Estilo (pedido do dono)
 - Documentário: drone grave no fundo, voz mais séria e com pausa (proposta: menos que 1,15×, só nos longos; falta o dono confirmar).
@@ -50,7 +50,7 @@ O povo não perdoou. Apelidaram de batedeira.
 **5. A decepção**
 No ano seguinte, a Volkswagen tentou consertar. Motor maior, 1600. De quarenta e dois, foi pra cinquenta e um cavalos. Melhorou. Mas ainda era motor a ar.
 E o golpe veio de dentro de casa. Em 1981 nasceu o Voyage. [V4]
-Mesma base, mesma frente, mesma família. E motor a água. Imagina você, com o Gol novo na garagem, vendo o irmão dele chegar com o motor que era pra ser seu.
+Mesma base, mesma fábrica, mesma família. E motor a água. Imagina você, com o Gol novo na garagem, vendo o irmão dele chegar com o motor que era pra ser seu.
 
 **6. A virada**
 Demorou até 1984. Gol GT, motor 1.8, a água. [V5]
@@ -100,6 +100,7 @@ Gol virando vidro com o boxer dentro (1) · boxer aberto com o ar nas aletas (4)
 - Teste da Quatro Rodas, maio de 1980: 0 a 100 em 30,3 s (30,27) e 124,7 km/h (AutoPapo e Autoentusiastas). Conferir na página da revista antes de mostrar.
 - Fontes divergem: potência do 1300 (38, 42 ou 50 cv; 42 é a mais citada) e do 1600 (51 ou 56). Potência do GTI: não citar.
 - Fonte fraca: apelido "batedeira" (1 fonte); GT declarado abaixo de 100 cv por imposto (por isso "dizem"); último Gol a ar no fim de 1986 (1 fonte); "mais de mil cavalos" (relato de preparadores: mostrar "PREPARADO").
+- **Frentes diferentes:** o Gol de 1980 tinha faróis menores que os do Voyage de 1981 (não dizer "mesma frente"). O modelo 3D do Voyage tem a frente mais nova: não escrever 1981 nele.
 - Sem fonte: vendas ruins em 1980. **Não afirmar que vendeu mal.**
 
 ## Materiais que faltam
