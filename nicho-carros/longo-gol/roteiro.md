@@ -160,3 +160,9 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 - Abertura (9,45-13,75 s): AutoPapo, 14/12/2024, https://autopapo.com.br/noticia/o-primeiro-gol-1300/ . Trocar pela página da Quatro Rodas se o dono achar. A matéria fala em 50 cv (a voz diz 42); a legenda da foto não aparece.
 - Bloco 9, 2014: Motor Show, 06/01/2015, https://motorshow.com.br/fiat-palio-e-o-mais-vendido-de-2014 . Palio 183.741, Gol 183.356 = 385 (bate com a voz; outras fontes dão 378, 381 e 386).
 - Bloco 9, 2022: Vrum, 30/12/2022, https://www.vrum.com.br/mercado/volkswagen-gol-ultima-unidade/index.html . Último Gol básico, vendido à Localiza.
+
+### Bloco 4 (motor a ar) montado
+`GOL-bloco4` → `remotion/out/gol-bloco4.mp4` (37,75 s). Motor em `remotion/src/longogol/motorAr.tsx` (boxer 77 × 69 mm), cenas em `Bloco4.tsx`; conferência: `GOL-previa-ar`.
+- Falta o som real do motor a ar: preencher `SOM_AR` em `Bloco4.tsx` (silêncio de 28,95 a 33,95 s).
+- Ventoinha na frente, estilo 911: AutoPapo. Correia, dutos e posição exata são simplificação, sem foto conferida.
+- Curva de temperatura é ilustrativa (sem número). Raio-x usa o Gol 3D CC BY-NC.

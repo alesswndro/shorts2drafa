@@ -34,6 +34,8 @@ import {DemoReportagem} from './longogol/Reportagem';
 import {Abertura, ABERTURA_DUR, TesteMaterias} from './longogol/Abertura';
 import {MOTION_DUR, TesteFotos, TesteMotion} from './longogol/Motion';
 import {FotoCarro} from './longogol/Fotos';
+import {PreviaAr} from './longogol/PreviaAr';
+import {Bloco4, BLOCO4_DUR} from './longogol/Bloco4';
 import {TesteMapa} from './longogol/Mapa';
 import {PreviaRaioXAP} from './ap/PreviaRaioX';
 import {AP_DURATION, APVideo} from './ap/Video';
@@ -157,6 +159,8 @@ export const Root: React.FC = () => (
     <Composition id="GOL-motion" component={TesteMotion} durationInFrames={Math.round(MOTION_DUR * 30)} fps={30} width={1920} height={1080} />
     <Composition id="GOL-abertura" component={Abertura} durationInFrames={Math.round(ABERTURA_DUR * 30)} fps={30} width={1920} height={1080} />
     <Composition id="GOL-materias" component={TesteMaterias} durationInFrames={330} fps={30} width={1920} height={1080} />
+    <Composition id="GOL-previa-ar" component={PreviaAr} durationInFrames={1} fps={30} width={2400} height={1280} />
+    <Composition id="GOL-bloco4" component={Bloco4} durationInFrames={Math.round(BLOCO4_DUR * 30)} fps={30} width={1920} height={1080} />
     <Composition id="GOL-fotos" component={TesteFotos} durationInFrames={300} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-raiox" component={FotoCarro} defaultProps={{i: 2, raiox: true, w: 1920, h: 1080}} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-gol" component={FotoCarro} defaultProps={{i: 2, w: 1440, h: 960}} durationInFrames={1} fps={30} width={1440} height={960} />
