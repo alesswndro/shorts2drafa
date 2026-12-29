@@ -73,7 +73,7 @@ const Grande: React.FC<{t: number; a: number; b: number; texto: string; sub?: st
 const Ano: React.FC<{t: number; em: number; x: number; ano: string; nota: string; cor: string}> = ({t, em, x, ano, nota, cor}) => <div style={{position: 'absolute', left: x - 350, width: 700, bottom: 90, textAlign: 'center', fontFamily: SF, opacity: io(t, em, em + 0.4)}}><div style={{fontWeight: 700, fontSize: 92, letterSpacing: -3, color: '#fff'}}>{ano}</div><div style={{fontWeight: 500, fontSize: 38, color: cor}}>{nota}</div></div>;
 
 export const Bloco7: React.FC = () => {
-  useSF(); const {fps} = useVideoConfig(), t = useCurrentFrame() / fps, s = (x: number) => Math.round(x * fps), clip = (a: number, b: number, de: number) => <Sequence from={s(a)} durationInFrames={s(b) - s(a)}><Trecho src={staticFile(GTI)} de={de} dur={99} volume={0.09} corte={1.05} /></Sequence>;
+  useSF(); const {fps} = useVideoConfig(), t = useCurrentFrame() / fps, s = (x: number) => Math.round(x * fps), clip = (a: number, b: number, de: number) => <Sequence from={s(a)} durationInFrames={s(b) - s(a)}><Trecho src={staticFile(GTI)} de={de} dur={99} volume={0} corte={1.05} /></Sequence>;
   const corte = t < CARB ? 0 : Math.max(io(t, CARB, CARB + 0.4, 1, 0), t < INJ + 0.3 ? 1 - Math.min(1, Math.abs(t - INJ) / 0.25) : 0, 1 - Math.min(1, Math.abs(t - DOIS) / 0.25), io(t, FIM - 0.4, FIM - 0.03));
   return (
     <AbsoluteFill style={{background: '#050608'}}>
