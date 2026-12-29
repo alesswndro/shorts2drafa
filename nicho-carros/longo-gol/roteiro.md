@@ -5,7 +5,8 @@ Estado: **roteiro em revisão pelo dono**. Não gerar voz antes de aprovar.
 ## Estilo (pedido do dono)
 - Documentário: drone grave no fundo, voz mais séria e com pausa (proposta: menos que 1,15×, só nos longos; falta o dono confirmar).
 - Reportagem escrita no meio da tela, rolando enquanto a voz fala, com um pouco de motion blur; a frase citada acende em laranja.
-- Reportagem falada e comerciais da época (o dono procura no YouTube): numa janela no meio da tela, fundo escuro, ano e fonte pequenos no canto. Trechos de 3 a 6 s.
+- Reportagem falada e comerciais da época (o dono procura no YouTube): numa janela no meio da tela, fundo escuro, trechos de 3 a 6 s.
+- **Fonte sempre embaixo da reportagem ou do vídeo, bem pequena** (nome do veículo e data). O dono vai mandar um desenho do layout: seguir o desenho.
 - 3D em raio-x só pra explicar mecânica. O drone some antes de cada ronco.
 - Nunca inventar página, manchete ou fala. Sem material, a frase vai escrita na tela com a fonte.
 
