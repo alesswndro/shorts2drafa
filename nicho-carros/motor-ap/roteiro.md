@@ -48,4 +48,4 @@ Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer:
 |---|---|---|---|---|---|
 | gol.glb | Volkswagen Gol | marcianozx | **CC BY-NC 4.0: não permite uso comercial** | 318 mil | vem de costas; sem placa; pneus com 110 mil triângulos (dá pra simplificar) |
 | voyage.glb | Voyage GL 1.8 | lael.eugenio | CC BY 4.0 | 247 mil | vem de costas; placa "LW3D MODS" pra apagar; rodas da frente viradas |
-| escort.glb | 1986 Ford Escort XR3 | EzoYEAHH | CC BY 4.0 | 37 mil | placa "EZO-0001" pra apagar; frente anterior à do XR3 com motor AP (1989) |
+| escort.glb | Escort XR3 1989 (escort-1986.glb, do EzoYEAHH, ficou de reserva) | Betoejo | CC BY 4.0 | 267 mil | frente certa do XR3 com motor AP; vem torto (girado na diagonal), endireitar e refazer a escala; sem placa visível na prévia |
