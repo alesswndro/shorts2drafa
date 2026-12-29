@@ -30,6 +30,7 @@ import {PreviaEA888} from './ea888/Previa';
 import {PreviaCarros} from './ea888/PreviaCarros';
 import {PreviaCarrosAP} from './ap/PreviaCarros';
 import {CoverAP} from './ap/Cover';
+import {DemoReportagem} from './longogol/Reportagem';
 import {PreviaRaioXAP} from './ap/PreviaRaioX';
 import {AP_DURATION, APVideo} from './ap/Video';
 import {PreviaAP} from './ap/Previa';
@@ -149,6 +150,7 @@ export const Root: React.FC = () => (
     <Composition id="AP-capa-3x4" component={CoverAP} defaultProps={{h: 1440}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="AP-capa-misterio-9x16" component={CoverAP} defaultProps={{h: 1920, misterio: true}} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="AP-capa-misterio-3x4" component={CoverAP} defaultProps={{h: 1440, misterio: true}} durationInFrames={1} fps={30} width={1080} height={1440} />
+    <Composition id="GOL-reportagem" component={DemoReportagem} durationInFrames={390} fps={30} width={1920} height={1080} />
     <Composition id="AP-teste" component={APVideo} defaultProps={{de: 8.9, som: true}} durationInFrames={162} fps={30} width={1080} height={1920} />
     <Composition id="AP-raiox" component={PreviaRaioXAP} durationInFrames={1} fps={30} width={2400} height={1560} />
     <Composition id="AP-carros" component={PreviaCarrosAP} durationInFrames={1} fps={30} width={2560} height={1320} />

@@ -7,7 +7,8 @@ Estado: **roteiro em revisão pelo dono**. Não gerar voz antes de aprovar.
 - Reportagem escrita no meio da tela, rolando enquanto a voz fala, com um pouco de motion blur; a frase citada acende em laranja.
 - Reportagem falada e comerciais da época (o dono procura no YouTube): numa janela no meio da tela, fundo escuro, trechos de 3 a 6 s.
 - **Reportagem e comercial entram em qualquer ponto do vídeo, não só na abertura**, sempre com fade in e fade out juntos na imagem e no áudio (~0,5 s). Dois usos: mudo ou bem baixo por baixo da voz, ou a narração para e o trecho fala sozinho (drone abaixa) e depois a voz volta.
-- **Fonte sempre embaixo da reportagem ou do vídeo, bem pequena** (nome do veículo e data). O dono vai mandar um desenho do layout: seguir o desenho.
+- **Fonte sempre embaixo da reportagem ou do vídeo, bem pequena** (nome do veículo e data). Layout do desenho do dono: tela toda preta, janela no meio (~71% da tela), fonte embaixo à direita. Pronto em `remotion/src/longogol/Reportagem.tsx` (demonstração: `GOL-reportagem`); vídeo 4:3 usa janela mais estreita, sem cortar.
+- Bastante motion e B-roll, referência: canal Elementar (o dono vai mostrar exemplos). B-roll no lugar de 3D sempre que der, pra economizar animação.
 - 3D em raio-x só pra explicar mecânica. O drone some antes de cada ronco.
 - Nunca inventar página, manchete ou fala. Sem material, a frase vai escrita na tela com a fonte.
 
