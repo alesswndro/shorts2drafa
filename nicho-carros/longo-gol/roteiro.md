@@ -133,3 +133,8 @@ Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.j
 - Blocos 1 a 3 gerados: `bruta-01-03.mp3` (78,6 s, 1.088 créditos; sem tempos por palavra, transcrever ou alinhar depois).
 - Blocos 4 a 6 gerados: `bruta-04-06.mp3` (100,4 s, 1.412 créditos; sem tempos por palavra). Conta antiga esgotada, pode trocar.
 - Blocos 7 a 9 gerados na conta nova: `bruta-07-09.mp3` e `voz-07-09.mp3` (1.608 créditos; sobram uns 8.390). **Narração completa**, uns 4 min 46 s a 1,05× somando os quatro arquivos. No áudio, "1.0 básico" virou "um Gol um ponto zero, básico".
+
+### Links candidatos (achados por busca, ainda não assistidos)
+- V1: youtu.be/Q47tKq1mgc8, 5RQ4gel4UQU · V2: 6ZZX5C2_KKA, SNs89USzkQ0 · V3: 78mMGG4F5xg, Ct-632RpRgM
+- V4: 5yy7S-mTWt8 (1983), IWgp8wBBal4 · V5: VlxJbUP-OGg, MqncU2xq1KY · V6: r8EO-WCyzfM, biI5maEpd2M (Salão 1988)
+- V7: falta achar · V8: yKavdnJr6TU, fX0KBRAYeGc · V9: DEsot6Ojy2Y, gdh286_3wDc
