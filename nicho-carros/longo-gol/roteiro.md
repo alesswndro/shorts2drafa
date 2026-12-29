@@ -172,3 +172,6 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 
 ### Bloco 6 (a virada) montado
 `GOL-bloco6` → `remotion/out/gol-bloco6.mp4` (41,8 s), cenas em `remotion/src/longogol/Bloco6.tsx`, água e radiador em `agua.tsx`. Já tem o som real da partida do AP (`ap/sons/ap-partida.wav`); nivelar na mixagem final. Radiador e mangueiras em posição esquemática (no Gol real ele fica deslocado pro lado). Curvas de temperatura ilustrativas. A barra além de 100 cv não tem número: a fonte é fraca ("dizem").
+
+### Bloco 7 (o topo) montado
+`GOL-bloco7` → `remotion/out/gol-bloco7.mp4` (36 s), cenas em `remotion/src/longogol/Bloco7.tsx`, carburador e injeção em corte em `mistura.tsx`. Os dois são esquemas didáticos (proporções livres, movimento em câmera lenta). O motor de "1988" na comparação é o MotorAP do Short, não uma réplica do 2.0 do GTI.
