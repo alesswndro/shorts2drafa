@@ -126,5 +126,5 @@ Cobrir as placas. Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/publi
 - Autorizado pelo dono: gastar o saldo da conta atual (2.655 créditos) e depois trocar de conta.
 - Bloco 10 gerado: `remotion/public/longogol/voz/bruta-10.mp3` e tempos das palavras em `bruta-10.json` (135 créditos, sem acelerar).
 - Blocos 1 a 3 gerados: `bruta-01-03.mp3` (78,6 s, 1.088 créditos; sem tempos por palavra, transcrever ou alinhar depois).
-- Falta nesta conta: blocos 4 a 6 (~1.410), em uma geração. Recusada 2 vezes por fila cheia, sem cobrança.
+- Blocos 4 a 6 gerados: `bruta-04-06.mp3` (100,4 s, 1.412 créditos; sem tempos por palavra). Conta antiga esgotada, pode trocar.
 - Na conta nova: blocos 7, 8 e 9 (~1.600). Escrever "um ponto oito" e "mil e seiscentos" por extenso.
