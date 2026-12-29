@@ -121,3 +121,9 @@ Cobrir as placas. Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/publi
 - Narração: ~4.220 créditos no ElevenLabs (1 por caractere, eleven_v4, Mateus `JWL4Gsr1uBONNeQF3VsB`). O dono vai trocar de conta: conferir saldo e se a voz existe na conta nova antes de gerar.
 - Com o dono: comerciais e reportagens (V1 a V9, com nome do canal), página da Quatro Rodas, drone, som de Gol ou Fusca a ar.
 - Short do AP: o Escort aparece só 1,3 s (25,8 a 27,1 s); oferecido esticar até ~28 s, sem resposta.
+
+### Narração: andamento
+- Autorizado pelo dono: gastar o saldo da conta atual (2.655 créditos) e depois trocar de conta.
+- Bloco 10 gerado: `remotion/public/longogol/voz/bruta-10.mp3` e tempos das palavras em `bruta-10.json` (135 créditos, sem acelerar).
+- Falta nesta conta: blocos 1 a 3 (~1.090) e 4 a 6 (~1.410), em duas gerações. Recusadas em 29/12 por fila cheia, sem cobrança.
+- Na conta nova: blocos 7, 8 e 9 (~1.600). Escrever "um ponto oito" e "mil e seiscentos" por extenso.
