@@ -200,3 +200,9 @@ Falta: som de motor a ar (blocos 4 e 10), drone, efeitos, mixagem final (média 
 - Telas de tópico de 2,8 s (`Topico.tsx`), voz parada, drone em fade: 1 O herdeiro do Fusca (33,9 s da abertura) · 2 O motor errado (antes do bloco 4) · 3 A água muda tudo (antes do 6) · 4 A rua adota o Gol (antes do 8) · 5 O triste fim do Gol (dentro do 9, antes de "Vinte e três de dezembro"). Renderizar com `--enforce-audio-track`, senão a voz desencontra na junção.
 - Motores ~4 dB acima da voz (antes 8 a 19 dB) e com fade out longo.
 - Final com roncos e tela tremendo reprovado: trocar por fechamento + CTA + tela final (texto novo esperando aprovação).
+
+**10. Final (texto aprovado em 29/12/2026, voz `voz-final.mp3`, 1,05×; substitui o bloco dos roncos)**
+Ele nasceu errado. Com o motor de outro carro, e vendo o irmão sair na frente. Só que o Brasil consertou ele. Na fábrica, na oficina, na garagem de casa.
+Talvez seja por isso que quase todo mundo tem uma história com um Gol. Me conta a sua: qual foi o Gol da sua família? Escreve o ano e a cor.
+E se você quer ver outro carro aberto desse jeito, se inscreve no 8 Mil Giros. Até o próximo.
+Tela final: últimos ~13 s; quadro 820×461 em (980, 300) pro vídeo e círculo de 190 em (150, 640) pra inscrição.

@@ -13,15 +13,13 @@ Neste vídeo eu abro o Gol em raio-x e mostro como ele saiu de 42 cavalos em 198
 Qual foi o Gol da sua família? Comenta o ano e a cor.
 
 Capítulos
-0:00 O carro que nasceu errado
-0:34 O motor do Fusca
-1:15 Como funciona um motor a ar
-1:53 O 1600 e o irmão Voyage
-2:18 Gol GT, a água e o AP
-3:00 GTI: carburador contra injeção
-3:36 AP turbo
-4:06 385 carros e o último Gol
-4:52 Escuta os dois
+0:00 O Gol nasceu errado
+0:34 O herdeiro do Fusca
+1:18 O motor errado
+2:25 A água muda tudo
+3:45 A rua adota o Gol
+4:39 O triste fim do Gol
+5:07 Qual foi o Gol da sua família?
 
 Fontes: Quatro Rodas (maio de 1980), AutoPapo, Motor Show (janeiro de 2015), Vrum (dezembro de 2022), CNN Brasil (novembro de 2022). Mapa: IBGE.
 Vídeos de arquivo: comerciais Volkswagen, via AutoBR, Samuel Martins, Arquivo Marckezini e AjlGaSpAr; Salão do Automóvel de 1988, via Vander Luiz; último Gol, via Marcos Camargo (imagens Volkswagen, divulgação); CNN Brasil; motor a ar do Gol BX 1981 (imagem e som), via Gustavo Brasil Antigos.
@@ -37,6 +35,6 @@ O carro mais vendido do Brasil nasceu com motor de Fusca. Qual foi o Gol da sua 
 Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer ver no próximo vídeo longo?
 
 ## Conferir antes de publicar
-- Capítulos: conferidos com o rascunho de 5 min 13 s. Se algum bloco mudar de duração, refazer.
+- Capítulos: conferidos com o rascunho 3, de 5 min 44 s. Se algum bloco mudar de duração, refazer.
 - O Gol 3D é CC BY-NC (não permite uso comercial) e aparece no vídeo e nas capas.
 - Crédito do drone: acrescentar quando chegar.

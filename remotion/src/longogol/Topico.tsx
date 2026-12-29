@@ -6,7 +6,7 @@ import {SF, useSF} from '../rx7/Cover';
 const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const, LAR = '#FF5A36';
 export const TOPICO_DUR = 2.8;
 /** faixa escolhida pelo dono (Biblioteca de áudio do YouTube); enquanto for null a tela fica muda */
-const DRONE = null as {src: string; vol: number} | null;
+export const DRONE = null as {src: string; vol: number} | null;
 export const TOPICOS = [
   {nome: 'O herdeiro do Fusca', fundo: 'fotos/fusca-ok.jpg'},
   {nome: 'O motor errado', fundo: 'topicos/motor-ar.jpg'},
