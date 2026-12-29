@@ -71,10 +71,10 @@ export const Mesa: React.FC<{dur: number; credito: string; children: React.React
     <div style={{position: 'absolute', right: 80, bottom: 44, fontFamily: SF, fontWeight: 500, fontSize: 20, color: CINZA}}>{credito}</div>
   </AbsoluteFill>);};
 const F = 'longogol/fotos/';
-export const Irmaos: React.FC<{dur: number}> = ({dur}) => (
-  <Mesa dur={dur} credito="Fotos: 2(L.L.K.)2 · Py4nf (CC BY 4.0), Wikimedia Commons">
-    <Foto src={F + 'gol-antigo-ok.jpg'} em={0.4} x={150} y={165} giro={-3} nome="Gol" nota="motor a ar" notaEm={2.2} cor={CINZA} />
-    <Foto src={F + 'voyage-1982-ok.jpg'} em={1.1} x={1010} y={185} giro={2.5} nome="Voyage" nota="motor a água" notaEm={2.7} cor={LAR} />
+export const Irmaos: React.FC<{dur: number; notas?: number}> = ({dur, notas = 2.2}) => (
+  <Mesa dur={dur} credito="Fotos: Volkswagen, divulgação · Py4nf (CC BY 4.0), Wikimedia Commons">
+    <Foto src={F + 'vw-gol-frente.jpg'} em={0.05} x={150} y={165} giro={-3} nome="Gol" nota="motor a ar" notaEm={notas} cor={CINZA} />
+    <Foto src={F + 'voyage-1982-ok.jpg'} em={0.6} x={1010} y={185} giro={2.5} nome="Voyage" nota="motor a água" notaEm={notas + 0.4} cor={LAR} />
   </Mesa>);
 export const Fases: React.FC<{dur: number}> = ({dur}) => (
   <Mesa dur={dur} credito="Fotos: 2(L.L.K.)2 · RL GNZLZ e order_242 (CC BY-SA 2.0), Wikimedia Commons">

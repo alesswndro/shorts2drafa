@@ -67,10 +67,10 @@ const usaGeo = () => useMemo(() => {
     traco: new THREE.CapsuleGeometry(0.0021, 0.026, 4, 8), filtro: new THREE.CylinderGeometry(0.088, 0.088, 0.05, 72), filtroT: new THREE.CylinderGeometry(0.082, 0.09, 0.012, 72)};
 }, []);
 
-export type EstadoAr = {ang: number; vidro: number; capa: number; ar: number; quente: number; vento: number};
-/** vidro: raio-x da carcaça e dos cilindros; capa: 1 = chapa sólida, 0 = transparente; ar: 0–1 fluxo visível; quente: 0–1; vento: fase do fluxo */
+export type EstadoAr = {ang: number; vidro: number; capa: number; ar: number; quente: number; vento: number; diam?: number};
+/** vidro: raio-x da carcaça e dos cilindros; capa: 1 = chapa sólida, 0 = transparente; ar: 0–1 fluxo visível; quente: 0–1; vento: fase do fluxo; diam: diâmetro em relação ao 1300 (1600 = 85,5/77) */
 export const MotorAr: React.FC<{e: EstadoAr; so3d?: boolean}> = ({e}) => {
-  const g = usaGeo();
+  const g = usaGeo(), d = e.diam ?? 1;
   const m = useMemo(() => {
     const S = (color: string, metalness: number, roughness: number, x = {}) => new THREE.MeshStandardMaterial({color, metalness, roughness, side: THREE.DoubleSide, ...x});
     const frio = new THREE.Color('#7FB2FF'), quente = new THREE.Color('#FF5A36');
@@ -97,8 +97,8 @@ export const MotorAr: React.FC<{e: EstadoAr; so3d?: boolean}> = ({e}) => {
             <group rotation={[-th, 0, 0]}><mesh geometry={g.moente} material={m.aco} position={[0, 0, RM]} />{[-0.017, 0.017].map((d) => <mesh key={d} geometry={g.braco} material={m.forja} position={[d, 0, 0.004]} rotation={[Math.PI / 2, 0, 0]} />)}</group>
             <group position={[0, py, pz]} rotation={[a, 0, 0]}><mesh geometry={g.pe} material={m.forja} /><mesh geometry={g.haste} material={m.forja} /><mesh geometry={g.cab} material={m.forja} position={[0, 0, L]} /></group>
             <mesh geometry={g.pino} material={m.aco} position={[0, 0, zp]} />
-            <mesh geometry={g.pistao} material={m.pistao} position={[0, 0, zp + c.s * 0.034]} rotation={[c.s > 0 ? 0 : Math.PI, 0, 0]} />
-            <mesh geometry={g.cil} material={m.ferro} position={[0, 0, c.s * Z0]} rotation={[c.s > 0 ? 0 : Math.PI, 0, 0]} renderOrder={e.vidro > 0.5 ? 6 : 0} />
+            <mesh geometry={g.pistao} material={m.pistao} scale={[d, d, 1]} position={[0, 0, zp + c.s * 0.034]} rotation={[c.s > 0 ? 0 : Math.PI, 0, 0]} />
+            <mesh geometry={g.cil} material={m.ferro} scale={[d, d, 1]} position={[0, 0, c.s * Z0]} rotation={[c.s > 0 ? 0 : Math.PI, 0, 0]} renderOrder={e.vidro > 0.5 ? 6 : 0} />
           </group>
         );
       })}

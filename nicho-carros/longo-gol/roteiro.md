@@ -166,3 +166,6 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 - Falta o som real do motor a ar: preencher `SOM_AR` em `Bloco4.tsx` (silêncio de 28,95 a 33,95 s).
 - Ventoinha na frente, estilo 911: AutoPapo. Correia, dutos e posição exata são simplificação, sem foto conferida.
 - Curva de temperatura é ilustrativa (sem número). Raio-x usa o Gol 3D CC BY-NC.
+
+### Bloco 5 (1600 e Voyage) montado
+`GOL-bloco5` → `remotion/out/gol-bloco5.mp4` (25,7 s), cenas em `remotion/src/longogol/Bloco5.tsx`. O 1600 cresce no diâmetro (77 → 85,5 mm, `diam` em `MotorAr`). Comercial do Voyage é de 1983 (o crédito diz). O motor do Voyage no raio-x é o AP modelado, sem injeção. Voz e som baixo do comercial; efeitos e drone no fim.
