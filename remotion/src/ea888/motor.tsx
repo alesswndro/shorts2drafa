@@ -8,7 +8,7 @@ import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeomet
 import {Turbo} from '../rx7/motor';
 
 export const CURSO = 0.0928, DIAM = 0.0825; // 82,5 × 92,8 mm = 1984 cm³
-const RM = CURSO / 2, BIELA = 0.144, PASSO = 0.088, CH = 0.031;
+export const RM = CURSO / 2, BIELA = 0.144, PASSO = 0.088, CH = 0.031;
 export const DECK = RM + BIELA + CH + 0.002; // topo do bloco
 const BAIXO = -0.105; // fundo do bloco (sem cárter)
 const CAB = 0.125; // altura do cabeçote
@@ -31,7 +31,7 @@ export const cinematica = (i: number, ang: number) => {
 };
 const ease = (x: number) => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
 
-const usaGeo = () => useMemo(() => {
+export const usaGeo = () => useMemo(() => {
   const ret = (w: number, d: number, q: number) => {
     const s = new THREE.Shape(), x = w / 2, y = d / 2;
     s.moveTo(-x + q, -y); s.lineTo(x - q, -y); s.quadraticCurveTo(x, -y, x, -y + q); s.lineTo(x, y - q); s.quadraticCurveTo(x, y, x - q, y);

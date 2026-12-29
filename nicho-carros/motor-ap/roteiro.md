@@ -3,7 +3,7 @@
 Formato **adivinha o motor** (ver `CLAUDE.md`). O nome só aparece na revelação. Visual de referência: EA888 (`remotion/src/ea888/`).
 Carros (todos em raio-x): **Escort** no "até a Ford", **Voyage** e **Gol quadrado** na revelação. O Gol fica até o fim do ronco.
 
-## Narração (APROVADA; 2 versões geradas e aceleradas 1,15×: `remotion/public/ap/voz-1.mp3` 45,1 s e `voz-2.mp3` 44,9 s; falta o dono escolher)
+## Narração (APROVADA; versão 1, acelerada 1,15×: `remotion/public/ap/voz.mp3`, 45,1 s; tempos em `align.json`)
 > Mano, esse motor saiu de linha faz mais de dez anos. E o Brasil se recusa a largar ele.
 > A receita é simples: bloco de ferro, quatro cilindros em linha e só oito válvulas.
 > Um comando só, puxado por correia. E de fábrica, nada de turbo.
@@ -50,10 +50,19 @@ Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer:
 | voyage.glb | Voyage GL 1.8 | lael.eugenio | CC BY 4.0 | 247 mil | vem de costas; placa "LW3D MODS" pra apagar; rodas da frente viradas |
 | escort.glb | Escort XR3 1989 (escort-1986.glb, do EzoYEAHH, ficou de reserva) | Betoejo | CC BY 4.0 | 267 mil | frente certa do XR3 com motor AP; vem torto (girado na diagonal), endireitar e refazer a escala; sem placa visível na prévia |
 
-## Sons (cortados dos 5 vídeos do dono, tela preta: separados só pelo volume e pelo giro; **falta ele conferir de ouvido**)
-Em `remotion/public/ap/sons/`:
-- `ap-partida.wav` (4,5 s): arranque e pega por volta de 1,6 s.
-- `ap-marcha-lenta-1.wav` (9,5 s): mesmo carro da partida, giro estável. É a cama.
-- `ap-marcha-lenta-2.wav` (15,5 s): outra gravação, giro mais irregular.
-- `ap-aceleradas-1.wav` (9,2 s) e `ap-aceleradas-2.wav` (6,2 s): mesma gravação, as mais altas (~6 mil giros estimados).
-- `ap-aceleradas-3.wav` (7,2 s) e `ap-aceleradas-4.wav` (13,9 s): outras gravações.
+## Sons (em `remotion/public/ap/sons/`, conferidos de ouvido pelo dono)
+| Arquivo | O que é | Onde entra |
+|---|---|---|
+| ap-partida.wav (4,5 s) | arranque, pega por volta de 1,6 s | "É o AP" |
+| ap-marcha-lenta-2.wav (15,5 s) | marcha lenta aprovada | cama da explicação |
+| ap-marcha-lenta-1.wav (9,5 s) | mesma gravação da partida | reserva / logo depois da partida |
+| ap-aceleradas-1.wav (9,2 s) | aspirado acelerando | ronco final |
+| ap-aceleradas-3.wav (7,2 s) | AP turbo numa puxada na pista | "passando dos mil cavalos" |
+| ap-aceleradas-4.wav (13,9 s) | turbo espirrando | "coloca o turbo por conta própria" |
+
+A aceleradas-2 foi reprovada e apagada.
+
+## Estado
+- Motor modelado em `remotion/src/ap/motor.tsx` (referência: fotos de cofre mandadas pelo dono). Correia na frente (−X), admissão e escape em −Z (direita do carro), velas e distribuidor em +Z (esquerda). No carro vai ao comprido, com a correia pra frente.
+- Teste de 5,4 s: composição `AP-teste` (trecho 8,9–14,3 s) → `out/ap-teste.mp4`. Prévia do motor: `AP-previa`. Renderizar com `--gl=angle`.
+- Falta: aprovação do teste; resto das cenas em `Video.tsx` (abertura, turbo, injeção, Escort, correia gasta, CTA, revelação com Voyage e Gol, ronco); `tools/som_ap.mjs`; capas e descrição.

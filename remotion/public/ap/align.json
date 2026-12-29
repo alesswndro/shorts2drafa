@@ -1,0 +1,899 @@
+{
+ "duration": 45.113,
+ "words": [
+  {
+   "w": "Mano,",
+   "line": 0,
+   "start": 0,
+   "end": 0.487
+  },
+  {
+   "w": "esse",
+   "line": 0,
+   "start": 0.591,
+   "end": 0.696
+  },
+  {
+   "w": "motor",
+   "line": 0,
+   "start": 0.835,
+   "end": 0.974
+  },
+  {
+   "w": "saiu",
+   "line": 0,
+   "start": 1.009,
+   "end": 1.183
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 1.217,
+   "end": 1.252
+  },
+  {
+   "w": "linha",
+   "line": 0,
+   "start": 1.322,
+   "end": 1.461
+  },
+  {
+   "w": "faz",
+   "line": 0,
+   "start": 1.53,
+   "end": 1.739
+  },
+  {
+   "w": "mais",
+   "line": 0,
+   "start": 1.878,
+   "end": 2.087
+  },
+  {
+   "w": "de",
+   "line": 0,
+   "start": 2.157,
+   "end": 2.226
+  },
+  {
+   "w": "dez",
+   "line": 0,
+   "start": 2.365,
+   "end": 2.643
+  },
+  {
+   "w": "anos.",
+   "line": 0,
+   "start": 2.713,
+   "end": 3.13
+  },
+  {
+   "w": "E",
+   "line": 0,
+   "start": 3.409,
+   "end": 3.478
+  },
+  {
+   "w": "o",
+   "line": 0,
+   "start": 3.502,
+   "end": 3.524
+  },
+  {
+   "w": "Brasil",
+   "line": 0,
+   "start": 3.548,
+   "end": 3.826
+  },
+  {
+   "w": "se",
+   "line": 0,
+   "start": 3.896,
+   "end": 3.965
+  },
+  {
+   "w": "recusa",
+   "line": 0,
+   "start": 4.035,
+   "end": 4.522
+  },
+  {
+   "w": "a",
+   "line": 0,
+   "start": 4.545,
+   "end": 4.568
+  },
+  {
+   "w": "largar",
+   "line": 0,
+   "start": 4.591,
+   "end": 4.87
+  },
+  {
+   "w": "ele.",
+   "line": 0,
+   "start": 4.974,
+   "end": 5.148
+  },
+  {
+   "w": "A",
+   "line": 1,
+   "start": 5.496,
+   "end": 5.565
+  },
+  {
+   "w": "receita",
+   "line": 1,
+   "start": 5.67,
+   "end": 5.843
+  },
+  {
+   "w": "é",
+   "line": 1,
+   "start": 5.913,
+   "end": 5.983
+  },
+  {
+   "w": "simples:",
+   "line": 1,
+   "start": 6.087,
+   "end": 6.678
+  },
+  {
+   "w": "bloco",
+   "line": 1,
+   "start": 6.748,
+   "end": 6.957
+  },
+  {
+   "w": "de",
+   "line": 1,
+   "start": 7.026,
+   "end": 7.096
+  },
+  {
+   "w": "ferro,",
+   "line": 1,
+   "start": 7.165,
+   "end": 7.722
+  },
+  {
+   "w": "quatro",
+   "line": 1,
+   "start": 7.791,
+   "end": 8
+  },
+  {
+   "w": "cilindros",
+   "line": 1,
+   "start": 8.07,
+   "end": 8.417
+  },
+  {
+   "w": "em",
+   "line": 1,
+   "start": 8.487,
+   "end": 8.557
+  },
+  {
+   "w": "linha",
+   "line": 1,
+   "start": 8.626,
+   "end": 8.835
+  },
+  {
+   "w": "e",
+   "line": 1,
+   "start": 8.974,
+   "end": 9.043
+  },
+  {
+   "w": "só",
+   "line": 1,
+   "start": 9.113,
+   "end": 9.287
+  },
+  {
+   "w": "oito",
+   "line": 1,
+   "start": 9.391,
+   "end": 9.67
+  },
+  {
+   "w": "válvulas.",
+   "line": 1,
+   "start": 9.739,
+   "end": 10.226
+  },
+  {
+   "w": "Um",
+   "line": 2,
+   "start": 10.504,
+   "end": 10.574
+  },
+  {
+   "w": "comando",
+   "line": 2,
+   "start": 10.643,
+   "end": 10.991
+  },
+  {
+   "w": "só,",
+   "line": 2,
+   "start": 11.026,
+   "end": 11.339
+  },
+  {
+   "w": "puxado",
+   "line": 2,
+   "start": 11.385,
+   "end": 11.617
+  },
+  {
+   "w": "por",
+   "line": 2,
+   "start": 11.687,
+   "end": 11.757
+  },
+  {
+   "w": "correia.",
+   "line": 2,
+   "start": 11.826,
+   "end": 12.243
+  },
+  {
+   "w": "E",
+   "line": 2,
+   "start": 12.522,
+   "end": 12.557
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 12.591,
+   "end": 12.661
+  },
+  {
+   "w": "fábrica,",
+   "line": 2,
+   "start": 12.73,
+   "end": 13.287
+  },
+  {
+   "w": "nada",
+   "line": 2,
+   "start": 13.426,
+   "end": 13.635
+  },
+  {
+   "w": "de",
+   "line": 2,
+   "start": 13.704,
+   "end": 13.774
+  },
+  {
+   "w": "turbo.",
+   "line": 2,
+   "start": 13.843,
+   "end": 14.191
+  },
+  {
+   "w": "E",
+   "line": 3,
+   "start": 14.609,
+   "end": 14.643
+  },
+  {
+   "w": "olha",
+   "line": 3,
+   "start": 14.678,
+   "end": 14.771
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 14.794,
+   "end": 14.817
+  },
+  {
+   "w": "esperto:",
+   "line": 3,
+   "start": 14.887,
+   "end": 15.583
+  },
+  {
+   "w": "o",
+   "line": 3,
+   "start": 15.652,
+   "end": 15.687
+  },
+  {
+   "w": "bloco",
+   "line": 3,
+   "start": 15.722,
+   "end": 15.93
+  },
+  {
+   "w": "é",
+   "line": 3,
+   "start": 16,
+   "end": 16.07
+  },
+  {
+   "w": "tão",
+   "line": 3,
+   "start": 16.139,
+   "end": 16.278
+  },
+  {
+   "w": "parrudo",
+   "line": 3,
+   "start": 16.348,
+   "end": 16.765
+  },
+  {
+   "w": "que",
+   "line": 3,
+   "start": 16.8,
+   "end": 16.835
+  },
+  {
+   "w": "a",
+   "line": 3,
+   "start": 16.87,
+   "end": 16.904
+  },
+  {
+   "w": "galera",
+   "line": 3,
+   "start": 16.974,
+   "end": 17.113
+  },
+  {
+   "w": "coloca",
+   "line": 3,
+   "start": 17.183,
+   "end": 17.461
+  },
+  {
+   "w": "o",
+   "line": 3,
+   "start": 17.484,
+   "end": 17.507
+  },
+  {
+   "w": "turbo",
+   "line": 3,
+   "start": 17.53,
+   "end": 17.739
+  },
+  {
+   "w": "por",
+   "line": 3,
+   "start": 17.809,
+   "end": 17.878
+  },
+  {
+   "w": "conta",
+   "line": 3,
+   "start": 17.948,
+   "end": 18.157
+  },
+  {
+   "w": "própria.",
+   "line": 3,
+   "start": 18.296,
+   "end": 18.817
+  },
+  {
+   "w": "Resultado?",
+   "line": 3,
+   "start": 18.991,
+   "end": 19.548
+  },
+  {
+   "w": "Tem",
+   "line": 3,
+   "start": 19.826,
+   "end": 19.965
+  },
+  {
+   "w": "preparado",
+   "line": 3,
+   "start": 20.035,
+   "end": 20.383
+  },
+  {
+   "w": "passando",
+   "line": 3,
+   "start": 20.522,
+   "end": 20.87
+  },
+  {
+   "w": "dos",
+   "line": 3,
+   "start": 20.939,
+   "end": 21.009
+  },
+  {
+   "w": "mil",
+   "line": 3,
+   "start": 21.148,
+   "end": 21.287
+  },
+  {
+   "w": "cavalos.",
+   "line": 3,
+   "start": 21.357,
+   "end": 21.913
+  },
+  {
+   "w": "Foi",
+   "line": 4,
+   "start": 22.191,
+   "end": 22.33
+  },
+  {
+   "w": "com",
+   "line": 4,
+   "start": 22.4,
+   "end": 22.47
+  },
+  {
+   "w": "ele",
+   "line": 4,
+   "start": 22.539,
+   "end": 22.678
+  },
+  {
+   "w": "que",
+   "line": 4,
+   "start": 22.713,
+   "end": 22.748
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 22.783,
+   "end": 22.817
+  },
+  {
+   "w": "Brasil",
+   "line": 4,
+   "start": 22.852,
+   "end": 23.096
+  },
+  {
+   "w": "teve",
+   "line": 4,
+   "start": 23.13,
+   "end": 23.235
+  },
+  {
+   "w": "o",
+   "line": 4,
+   "start": 23.27,
+   "end": 23.304
+  },
+  {
+   "w": "primeiro",
+   "line": 4,
+   "start": 23.443,
+   "end": 23.652
+  },
+  {
+   "w": "carro",
+   "line": 4,
+   "start": 23.791,
+   "end": 23.93
+  },
+  {
+   "w": "nacional",
+   "line": 4,
+   "start": 24,
+   "end": 24.348
+  },
+  {
+   "w": "com",
+   "line": 4,
+   "start": 24.383,
+   "end": 24.417
+  },
+  {
+   "w": "injeção",
+   "line": 4,
+   "start": 24.487,
+   "end": 24.765
+  },
+  {
+   "w": "eletrônica.",
+   "line": 4,
+   "start": 24.87,
+   "end": 25.391
+  },
+  {
+   "w": "E",
+   "line": 4,
+   "start": 25.6,
+   "end": 25.635
+  },
+  {
+   "w": "até",
+   "line": 4,
+   "start": 25.67,
+   "end": 25.832
+  },
+  {
+   "w": "a",
+   "line": 4,
+   "start": 25.855,
+   "end": 25.878
+  },
+  {
+   "w": "Ford",
+   "line": 4,
+   "start": 26.017,
+   "end": 26.296
+  },
+  {
+   "w": "já",
+   "line": 4,
+   "start": 26.33,
+   "end": 26.4
+  },
+  {
+   "w": "usou.",
+   "line": 4,
+   "start": 26.435,
+   "end": 26.713
+  },
+  {
+   "w": "Só",
+   "line": 5,
+   "start": 27.2,
+   "end": 27.27
+  },
+  {
+   "w": "que",
+   "line": 5,
+   "start": 27.339,
+   "end": 27.478
+  },
+  {
+   "w": "nem",
+   "line": 5,
+   "start": 27.617,
+   "end": 27.757
+  },
+  {
+   "w": "tudo",
+   "line": 5,
+   "start": 27.896,
+   "end": 28.104
+  },
+  {
+   "w": "são",
+   "line": 5,
+   "start": 28.174,
+   "end": 28.243
+  },
+  {
+   "w": "flores:",
+   "line": 5,
+   "start": 28.313,
+   "end": 28.939
+  },
+  {
+   "w": "a",
+   "line": 5,
+   "start": 28.974,
+   "end": 29.009
+  },
+  {
+   "w": "correia",
+   "line": 5,
+   "start": 29.078,
+   "end": 29.426
+  },
+  {
+   "w": "tem",
+   "line": 5,
+   "start": 29.53,
+   "end": 29.635
+  },
+  {
+   "w": "prazo.",
+   "line": 5,
+   "start": 29.67,
+   "end": 30.052
+  },
+  {
+   "w": "Esqueceu",
+   "line": 5,
+   "start": 30.261,
+   "end": 30.609
+  },
+  {
+   "w": "de",
+   "line": 5,
+   "start": 30.678,
+   "end": 30.748
+  },
+  {
+   "w": "trocar,",
+   "line": 5,
+   "start": 30.817,
+   "end": 31.304
+  },
+  {
+   "w": "ele",
+   "line": 5,
+   "start": 31.374,
+   "end": 31.443
+  },
+  {
+   "w": "te",
+   "line": 5,
+   "start": 31.513,
+   "end": 31.583
+  },
+  {
+   "w": "deixa",
+   "line": 5,
+   "start": 31.617,
+   "end": 31.791
+  },
+  {
+   "w": "na",
+   "line": 5,
+   "start": 31.826,
+   "end": 31.861
+  },
+  {
+   "w": "rua.",
+   "line": 5,
+   "start": 31.93,
+   "end": 32.557
+  },
+  {
+   "w": "Mas",
+   "line": 6,
+   "start": 32.626,
+   "end": 32.696
+  },
+  {
+   "w": "antes",
+   "line": 6,
+   "start": 32.765,
+   "end": 32.835
+  },
+  {
+   "w": "de",
+   "line": 6,
+   "start": 32.87,
+   "end": 32.904
+  },
+  {
+   "w": "eu",
+   "line": 6,
+   "start": 32.939,
+   "end": 32.974
+  },
+  {
+   "w": "falar",
+   "line": 6,
+   "start": 33.02,
+   "end": 33.113
+  },
+  {
+   "w": "qual",
+   "line": 6,
+   "start": 33.183,
+   "end": 33.322
+  },
+  {
+   "w": "é:",
+   "line": 6,
+   "start": 33.391,
+   "end": 33.739
+  },
+  {
+   "w": "comenta",
+   "line": 6,
+   "start": 33.809,
+   "end": 34.087
+  },
+  {
+   "w": "aí",
+   "line": 6,
+   "start": 34.122,
+   "end": 34.226
+  },
+  {
+   "w": "qual",
+   "line": 6,
+   "start": 34.296,
+   "end": 34.435
+  },
+  {
+   "w": "motor",
+   "line": 6,
+   "start": 34.574,
+   "end": 34.713
+  },
+  {
+   "w": "você",
+   "line": 6,
+   "start": 34.783,
+   "end": 34.922
+  },
+  {
+   "w": "acha",
+   "line": 6,
+   "start": 34.991,
+   "end": 35.13
+  },
+  {
+   "w": "que",
+   "line": 6,
+   "start": 35.2,
+   "end": 35.27
+  },
+  {
+   "w": "é.",
+   "line": 6,
+   "start": 35.339,
+   "end": 35.791
+  },
+  {
+   "w": "É",
+   "line": 7,
+   "start": 36.174,
+   "end": 36.209
+  },
+  {
+   "w": "o",
+   "line": 7,
+   "start": 36.243,
+   "end": 36.313
+  },
+  {
+   "w": "AP,",
+   "line": 7,
+   "start": 36.348,
+   "end": 36.8
+  },
+  {
+   "w": "da",
+   "line": 7,
+   "start": 36.835,
+   "end": 36.87
+  },
+  {
+   "w": "Volkswagen.",
+   "line": 7,
+   "start": 36.939,
+   "end": 37.565
+  },
+  {
+   "w": "O",
+   "line": 7,
+   "start": 37.843,
+   "end": 37.913
+  },
+  {
+   "w": "motor",
+   "line": 7,
+   "start": 38.017,
+   "end": 38.122
+  },
+  {
+   "w": "do",
+   "line": 7,
+   "start": 38.157,
+   "end": 38.191
+  },
+  {
+   "w": "Voyage,",
+   "line": 7,
+   "start": 38.261,
+   "end": 38.817
+  },
+  {
+   "w": "da",
+   "line": 7,
+   "start": 38.852,
+   "end": 38.887
+  },
+  {
+   "w": "Parati,",
+   "line": 7,
+   "start": 38.957,
+   "end": 39.583
+  },
+  {
+   "w": "do",
+   "line": 7,
+   "start": 39.617,
+   "end": 39.652
+  },
+  {
+   "w": "Santana…",
+   "line": 7,
+   "start": 39.722,
+   "end": 40.557
+  },
+  {
+   "w": "e",
+   "line": 7,
+   "start": 40.591,
+   "end": 40.626
+  },
+  {
+   "w": "do",
+   "line": 7,
+   "start": 40.661,
+   "end": 40.696
+  },
+  {
+   "w": "Gol,",
+   "line": 7,
+   "start": 40.765,
+   "end": 41.113
+  },
+  {
+   "w": "inclusive",
+   "line": 7,
+   "start": 41.357,
+   "end": 41.6
+  },
+  {
+   "w": "o",
+   "line": 7,
+   "start": 41.635,
+   "end": 41.67
+  },
+  {
+   "w": "lendário",
+   "line": 7,
+   "start": 41.704,
+   "end": 42.226
+  },
+  {
+   "w": "GTI.",
+   "line": 7,
+   "start": 42.296,
+   "end": 42.783
+  },
+  {
+   "w": "Agora",
+   "line": 8,
+   "start": 43.258,
+   "end": 43.478
+  },
+  {
+   "w": "escuta",
+   "line": 8,
+   "start": 43.548,
+   "end": 43.826
+  },
+  {
+   "w": "isso…",
+   "line": 8,
+   "start": 43.896,
+   "end": 44.452
+  },
+  {
+   "w": "é",
+   "line": 8,
+   "start": 44.522,
+   "end": 44.591
+  },
+  {
+   "w": "ele!",
+   "line": 8,
+   "start": 44.765,
+   "end": 45.148
+  }
+ ]
+}
