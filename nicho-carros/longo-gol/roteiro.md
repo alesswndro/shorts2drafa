@@ -137,4 +137,4 @@ Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.j
 ### Links candidatos (achados por busca, ainda não assistidos)
 - V1: youtu.be/Q47tKq1mgc8, 5RQ4gel4UQU · V2: 6ZZX5C2_KKA, SNs89USzkQ0 · V3: 78mMGG4F5xg, Ct-632RpRgM
 - V4: 5yy7S-mTWt8 (1983), IWgp8wBBal4 · V5: VlxJbUP-OGg, MqncU2xq1KY · V6: r8EO-WCyzfM, biI5maEpd2M (Salão 1988)
-- V7: falta achar · V8: yKavdnJr6TU, fX0KBRAYeGc · V9: DEsot6Ojy2Y, gdh286_3wDc
+- V7: falta achar · V8: yKavdnJr6TU, fX0KBRAYeGc · V9: gdh286_3wDc (CNN Brasil, escolhido pelo dono), reserva DEsot6Ojy2Y
