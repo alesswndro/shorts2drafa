@@ -12,6 +12,21 @@ Estado: **roteiro em revisão pelo dono**. Não gerar voz antes de aprovar.
 - 3D em raio-x só pra explicar mecânica. O drone some antes de cada ronco.
 - Nunca inventar página, manchete ou fala. Sem material, a frase vai escrita na tela com a fonte.
 
+## Motion (referência: gravação do Elementar, acelerada em 2x e 3x; só inspiração, não copiar)
+| Recurso | Onde no nosso vídeo |
+|---|---|
+| Foto ou vídeo de arquivo escurecido, com zoom lento e legenda pequena (o quê, ano) | Todo o B-roll |
+| Página da matéria rola, escurece e só a frase citada fica acesa | Teste da Quatro Rodas (bloco 1) |
+| Frase grande na tela preta, com o trecho importante grifado | Só citação real e com fonte |
+| Fotos com borda branca caindo na mesa | Gol e Voyage, os dois irmãos (bloco 5) |
+| Linha do tempo com faixas | 1980 ar, 1984 GT, 1985 água, 1987 líder, 1988 GTI (bloco 7) |
+| Gráfico de barras crescendo sobre foto escurecida | Diferença de 385 carros em 2014 (bloco 9; buscar os números de vendas antes) |
+| Mapa com ponto aceso | Taubaté (SP), último Gol (bloco 9) |
+| Vídeo antigo passando dentro de uma TV de tubo | Um comercial só, o do lançamento (o resto na janela do desenho) |
+| Número gigante com a explicação embaixo | "30,3 s", "27 anos", "8 milhões" |
+
+Nosso: laranja #FF5A36 no lugar do amarelo e do vermelho, SF Pro, raio-x 3D. Ritmo da referência não medido (gravação acelerada).
+
 ## Narração
 **1. Abertura**
 Maio de 1980. A Volkswagen apresenta o carro que vai substituir o Fusca. [V1]
