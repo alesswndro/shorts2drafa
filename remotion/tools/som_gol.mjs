@@ -17,6 +17,8 @@ const probe = ff.replace(/ffmpeg(\.exe)?$/, 'ffprobe$1'), num = (...x) => Number
 const ini = {}; {let t = 0; for (const p of PARTES) {ini[p] = t; t += num('-show_entries', 'format=duration', `out/gol-${p}.mp4`);} ini.fim = t;}
 const DUR = ini.fim, N = Math.round(DUR * SR), base = new Float32Array(N * 2);
 for (const p of PARTES) {const x = le(`out/gol-${p}.mp4`), o = Math.round(ini[p] * SR) * 2, n = Math.min(x.length, Math.round(num('-select_streams', 'v', '-show_entries', 'stream=duration', `out/gol-${p}.mp4`) * SR) * 2, base.length - o); for (let i = 0; i < n; i++) base[o + i] = x[i];}
+// respirações do narrador que ficaram soltas ao lado dos tópicos: [parte, de, até] em segundos da parte, com 30 ms de fade
+for (const [p, de, ate] of [['p9a', 19.95, 20.6], ['p9b', 0, 0.13], ['bloco8', 0, 0.3]]) for (let i = Math.round(de * SR); i < Math.round(ate * SR); i++) {const t = i / SR, g = Math.max(0, de ? 1 - (t - de) / 0.03 : 0, 1 - (ate - t) / 0.03), k = (Math.round(ini[p] * SR) + i) * 2; base[k] *= g; base[k + 1] *= g;}
 const bus = () => new Float32Array(N * 2), db = (x) => 10 ** (x / 20);
 const curva = (ps) => (t) => {if (t <= ps[0][0]) return ps[0][1]; for (let i = 1; i < ps.length; i++) if (t <= ps[i][0]) {const [a, x] = ps[i - 1], [b, y] = ps[i]; return x + (y - x) * (t - a) / (b - a);} return ps.at(-1)[1];};
 const poe = (d, s, em, de, dur, g) => {const i0 = Math.round(em * SR), j0 = Math.round(de * SR), n = Math.round(dur * SR), f = 0.01 * SR; for (let i = 0; i < n; i++) {if (i0 + i >= N || (j0 + i) * 2 + 1 >= s.length) break; const w = Math.min(1, i / f, (n - i) / f) * g(em + i / SR); d[(i0 + i) * 2] += s[(j0 + i) * 2] * w; d[(i0 + i) * 2 + 1] += s[(j0 + i) * 2 + 1] * w;}};
