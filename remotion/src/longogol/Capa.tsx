@@ -48,10 +48,10 @@ export const CapaGol: React.FC = () => {
 };
 
 // ── versão 2: oficina iluminada ao fundo, texto pesado em caixa alta e carro maior
-const pintaOficina = (w: number, h: number, chao: number) => {
+const pintaOficina = (w: number, h: number, chao: number, vid = false, cor2 = false) => {
   const pinta = (g: CanvasRenderingContext2D) => {
     const gr = (y0: number, y1: number, ...cs: string[]) => {const q = g.createLinearGradient(0, y0, 0, y1); cs.forEach((c, i) => q.addColorStop(i / (cs.length - 1), c)); return q;};
-    g.fillStyle = gr(0, chao, '#1b3a44', '#2f626c', '#234c56'); g.fillRect(0, 0, w, chao);
+    g.fillStyle = gr(0, chao, ...(cor2 ? ['#12606f', '#1f93a3', '#177585'] : ['#1b3a44', '#2f626c', '#234c56'])); g.fillRect(0, 0, w, chao);
     g.fillStyle = 'rgba(8,22,28,.55)'; for (let x = 0; x < w; x += w / 9) g.fillRect(x, 0, 7, chao);
     // portão aberto com fim de tarde
     const px = w * 0.6, pw = w * 0.34; g.fillStyle = gr(chao * 0.16, chao, '#ffb765', '#ff8b45', '#c8502c'); g.fillRect(px, chao * 0.16, pw, chao * 0.84);
@@ -62,22 +62,22 @@ const pintaOficina = (w: number, h: number, chao: number) => {
     // luminárias
     g.fillStyle = '#fff3d8'; for (const x of [0.06, 0.36, 0.66]) g.fillRect(w * x, chao * 0.1, w * 0.2, 16);
     // piso com o reflexo do portão
-    g.fillStyle = gr(chao, h, '#6b5f57', '#4a4442', '#26262a'); g.fillRect(0, chao, w, h - chao);
+    g.fillStyle = gr(chao, h, ...(cor2 ? ['#d98a4e', '#a35f38', '#5a3528'] : ['#6b5f57', '#4a4442', '#26262a'])); g.fillRect(0, chao, w, h - chao);
     const q = g.createLinearGradient(0, chao, 0, chao + h * 0.42); q.addColorStop(0, 'rgba(255,150,80,.55)'); q.addColorStop(1, 'rgba(255,150,80,0)'); g.fillStyle = q; g.fillRect(px - 60, chao, pw + 120, h * 0.42);
   };
   const a = document.createElement('canvas'), b = document.createElement('canvas'); a.width = b.width = w; a.height = b.height = h; pinta(a.getContext('2d')!);
-  const g = b.getContext('2d')!; g.filter = 'blur(13px)'; g.drawImage(a, -30, -30, w + 60, h + 60);
+  const g = b.getContext('2d')!; g.filter = vid ? 'blur(34px) saturate(.3) brightness(.5)' : 'blur(13px)'; g.drawImage(a, -30, -30, w + 60, h + 60);
   const t = new THREE.CanvasTexture(b); t.colorSpace = THREE.SRGBColorSpace; return t;
 };
 const pintaSombra = () => {
   const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d')!, q = g.createRadialGradient(128, 128, 20, 128, 128, 128);
   q.addColorStop(0, 'rgba(0,0,0,.95)'); q.addColorStop(0.55, 'rgba(0,0,0,.75)'); q.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = q; g.fillRect(0, 0, 256, 256); return new THREE.CanvasTexture(c);
 };
-const Cena2: React.FC<{gol: Carro; c: C; w: number; h: number; chao: number}> = ({gol, c, w, h, chao}) => {
+const Cena2: React.FC<{gol: Carro; c: C; w: number; h: number; chao: number; vid?: boolean; cor2?: boolean}> = ({gol, c, w, h, chao, vid, cor2}) => {
   const {scene, camera} = useThree(), k = camera as THREE.PerspectiveCamera, a = new THREE.Vector3(...c.alvo);
-  const fundo = React.useMemo(() => pintaOficina(w, h, chao), [w, h, chao]), sombra = React.useMemo(pintaSombra, []);
+  const fundo = React.useMemo(() => pintaOficina(w, h, chao, vid, cor2), [w, h, chao, vid, cor2]), sombra = React.useMemo(pintaSombra, []);
   k.fov = c.fov; k.near = 0.05; k.far = 60; k.position.set(a.x + Math.sin(c.az) * Math.cos(c.el) * c.d, a.y + Math.sin(c.el) * c.d, a.z + Math.cos(c.az) * Math.cos(c.el) * c.d); k.lookAt(a); k.updateProjectionMatrix(); k.updateMatrixWorld();
-  abre(gol, 0.29, 1.1); scene.background = fundo; scene.fog = null; scene.environmentRotation.set(0, 1.5, 0); scene.environmentIntensity = 1.5;
+  abre(gol, 0.29, 1.1); scene.background = fundo; scene.fog = null; scene.environmentRotation.set(0, 1.5, 0); scene.environmentIntensity = cor2 ? 1.9 : 1.5;
   return (
     <>
       <primitive object={gol.solido} dispose={null} /><primitive object={gol.vidro} dispose={null} />
@@ -88,17 +88,18 @@ const Cena2: React.FC<{gol: Carro; c: C; w: number; h: number; chao: number}> = 
     </>
   );
 };
-export const CapaGol2: React.FC<{l1: string; l2: string; selo?: string}> = ({l1, l2, selo}) => {
+export const CapaGol2: React.FC<{l1: string; l2: string; selo?: string; vid?: boolean; cor2?: boolean}> = ({l1, l2, selo, vid, cor2}) => {
   useSF(); const {width: w, height: h} = useVideoConfig(), cs = useCarrosAP(), deitada = w > h, chao = h * (deitada ? 0.43 : 0.5);
-  const c: C = deitada ? {az: 0.72, el: 0.17, d: 6.7, alvo: [-0.5, 0.86, 1.0], fov: 24} : {az: 0.66, el: 0.2, d: 9.1, alvo: [0.1, selo ? 1.45 : 1.24, 0.48], fov: 28};
+  const c: C = vid ? {az: 0.72, el: 0.17, d: 5.3, alvo: [-0.72, 0.93, 1.2], fov: 24} : deitada ? {az: 0.72, el: 0.17, d: 6.7, alvo: [-0.5, 0.86, 1.0], fov: 24} : {az: 0.66, el: 0.2, d: 9.1, alvo: [0.1, selo ? 1.45 : 1.24, 0.48], fov: 28};
   const linha = (t: string, tam: number, cor: string) => <div style={{fontSize: tam, lineHeight: 0.98, letterSpacing: -tam * 0.035, color: cor, WebkitTextStroke: `${tam * 0.035}px ${cor}`, textShadow: '0 8px 0 rgba(0,0,0,.55), 0 10px 34px rgba(0,0,0,.75)', whiteSpace: 'nowrap'}}>{t}</div>;
   return (
     <AbsoluteFill style={{background: '#07080B'}}>
-      {cs && <ThreeCanvas width={w} height={h} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.2}}><Estudio /><Cena2 gol={cs[2]} c={c} w={w} h={h} chao={chao} /><EffectComposer multisampling={8}><Bloom intensity={0.45} luminanceThreshold={0.95} luminanceSmoothing={0.2} mipmapBlur /></EffectComposer></ThreeCanvas>}
-      <AbsoluteFill style={{background: deitada ? 'linear-gradient(90deg, rgba(5,8,12,.72), rgba(5,8,12,.35) 38%, transparent 58%)' : 'linear-gradient(rgba(5,8,12,.7), transparent 48%)'}} />
+      {cs && <ThreeCanvas width={w} height={h} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.2}}><Estudio /><Cena2 gol={cs[2]} c={c} w={w} h={h} chao={chao} vid={vid} cor2={cor2} /><EffectComposer multisampling={8}><Bloom intensity={0.45} luminanceThreshold={0.95} luminanceSmoothing={0.2} mipmapBlur /></EffectComposer></ThreeCanvas>}
+      <AbsoluteFill style={{background: cor2 ? (deitada ? 'linear-gradient(100deg, rgba(3,14,20,.62), rgba(3,14,20,.25) 38%, transparent 55%)' : 'linear-gradient(rgba(3,14,20,.6), transparent 46%)') : deitada ? 'linear-gradient(90deg, rgba(5,8,12,.72), rgba(5,8,12,.35) 38%, transparent 58%)' : 'linear-gradient(rgba(5,8,12,.7), transparent 48%)'}} />
       <div style={{position: 'absolute', left: deitada ? 70 : 60, top: deitada ? 100 : 110, fontFamily: SF, fontWeight: 700}}>
         {linha(l1, deitada ? 168 : 176, '#fff')}
         {linha(l2, deitada ? 262 : 266, LAR)}
+        {vid && <svg width={1100} height={620} viewBox="0 0 1100 620" style={{position: 'absolute', left: 0, top: 440, overflow: 'visible', filter: 'drop-shadow(0 8px 14px rgba(0,0,0,.7))'}}><path d="M130 60 C130 290 300 345 560 300" fill="none" stroke="#fff" strokeWidth={34} strokeLinecap="round" /><path d="M500 215 L600 292 L520 392" fill="none" stroke="#fff" strokeWidth={34} strokeLinecap="round" strokeLinejoin="round" /></svg>}
         {selo && <div style={{display: 'inline-block', marginTop: 34, padding: '10px 28px 12px', borderRadius: 14, background: '#fff', color: '#0b0d12', fontSize: deitada ? 66 : 64, letterSpacing: -1.5, boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>{selo}</div>}
       </div>
     </AbsoluteFill>

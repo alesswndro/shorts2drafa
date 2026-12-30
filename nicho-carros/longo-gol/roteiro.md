@@ -210,3 +210,7 @@ Tela final: últimos ~13 s; quadro 820×461 em (980, 300) pro vídeo e círculo 
 ### Mixagem final (29/12/2026)
 `node tools/som_gol.mjs` junta as partes, soma drone, cama e efeitos e gera `out/longo-gol/gol-final.mp4` (5:44). O drone e somado aqui, por isso `DRONE` em `Topico.tsx` fica null.
 - Antes de cada topico: ~1,3 s sem voz (`RESPIRO` em `Topico.tsx` + cena segurada nos blocos 5 e 7). Versao final com 5:49; a mixagem encaixa o som parte por parte pra nao atrasar nas emendas.
+
+### Capas finais e TikTok (30/12/2026)
+- Capas: `gol-16x9.png` e `gol-3x4.png` = composicoes `GOL-capa2-*` (as `GOL-capa-*` sao a versao antiga, escura).
+- TikTok em 5 partes 9:16: composicoes `GOL-tiktok-1..5` (`TikTok.tsx`) em `out/longo-gol/tiktok-partes/`. Precisa de `public/longogol/gol-final.mp4` (copia do final) e de `legendas.json` (`node tools/legenda_gol.mjs`).
