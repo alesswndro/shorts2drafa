@@ -69,4 +69,6 @@ O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só com
 - **Título dos vídeos longos (regra):** curto, com 1 ou 2 palavras em MAIÚSCULO pra dar contraste, **sem emoji** (emoji só no título do Shorts).
   Formato preferido: "NOME: explicação curta". Exemplo: "GOL: o ERRO que virou o carro do BRASIL". Não repetir a frase da capa.
 - Dar crédito do modelo 3D na descrição quando a licença pedir (CC BY).
+- **Pasta `remotion/out/`: uma pasta por vídeo**, com o mesmo nome da pasta em `nicho-carros/`. Na raiz dela fica só o vídeo final (e capas);
+  pedaços em `partes/`, testes e versões antigas em `rascunhos/`. Nada solto em `out/`.
 - Commit e push no branch de trabalho; `*.mp4` não vai pro Git.

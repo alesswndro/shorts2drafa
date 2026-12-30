@@ -60,7 +60,7 @@ Pistões, bielas, virabrequim, turbo, raio-x e sincronismo com o ronco. Refazer:
 A aceleradas-2 foi reprovada e apagada.
 
 ## Estado
-- Vídeo inteiro: composição `AP` (53,7 s) → `remotion/out/motor-ap.mp4` (`--gl=angle --crf=17 --concurrency=3`). Rascunho com `--scale=0.5` (outras escalas dão altura quebrada e o render falha).
+- Vídeo inteiro: composição `AP` (53,7 s) → `remotion/out/motor-ap/motor-ap.mp4` (`--gl=angle --crf=17 --concurrency=3`). Rascunho com `--scale=0.5` (outras escalas dão altura quebrada e o render falha).
 - Motor: `remotion/src/ap/motor.tsx`. Correia na frente (−X), admissão e escape em −Z (direita do carro), velas em +Z. Carros em raio-x: `src/ap/carros.tsx` (conferência: `AP-raiox`).
 - Som: `node tools/som_ap.mjs` → `public/ap/mix.wav` (fora do Git; rodar antes de renderizar). Motor parado na cena da correia: ambiente real da garagem (`ap-ambiente.wav`), não silêncio.
 - Capas: `motor-ap-9x16.png`, `motor-ap-3x4.png` e versões `-misterio-` (composições `AP-capa*`).

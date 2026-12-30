@@ -1,7 +1,7 @@
-// Som do vídeo longo do Gol: node tools/som_gol.mjs → public/longogol/mix.wav e out/gol-final.mp4.
+// Som do vídeo longo do Gol: node tools/som_gol.mjs → public/longogol/mix.wav e out/longo-gol/gol-final.mp4.
 // Parte do áudio do vídeo já montado (voz, comerciais e motores, com os volumes e fades dos blocos) e soma drone, cama e efeitos.
 import {execFileSync} from 'child_process'; import fs from 'fs'; import os from 'os'; import path from 'path';
-const PARTES = ['p1', 'topico1', 'p2', 'topico2', 'bloco4', 'bloco5', 'topico3', 'bloco6', 'bloco7', 'topico4', 'bloco8', 'p9a', 'topico5', 'p9b', 'bloco10'], VIDEO = 'out/gol-sem-mix.mp4', SAIDA = 'out/gol-final.mp4';
+const PARTES = ['p1', 'topico1', 'p2', 'topico2', 'bloco4', 'bloco5', 'topico3', 'bloco6', 'bloco7', 'topico4', 'bloco8', 'p9a', 'topico5', 'p9b', 'bloco10'], VIDEO = 'out/longo-gol/partes/gol-sem-mix.mp4', SAIDA = 'out/longo-gol/gol-final.mp4';
 const SR = 48000, tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'gol-')), P = 'public/longogol/sons/';
 const bin = fs.readdirSync('node_modules/@remotion').filter((d) => d.startsWith('compositor-')).map((d) => `node_modules/@remotion/${d}`)[0];
 const ff = fs.existsSync(`${bin}/ffmpeg.exe`) ? `${bin}/ffmpeg.exe` : `${bin}/ffmpeg`;
@@ -10,13 +10,13 @@ const le = (f) => { // estéreo intercalado
   const b = fs.readFileSync(o); let p = 12; while (b.toString('latin1', p, p + 4) !== 'data') p += 8 + b.readUInt32LE(p + 4) + (b.readUInt32LE(p + 4) & 1);
   const n = Math.min(b.readUInt32LE(p + 4), b.length - p - 8) >> 1, a = new Float32Array(n); for (let i = 0; i < n; i++) a[i] = b.readInt16LE(p + 8 + i * 2) / 32768; return a;
 };
-const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, PARTES.map((p) => `file '${path.resolve('out/gol-' + p + '.mp4').replace(/\\/g, '/')}'`).join('\n'));
+const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, PARTES.map((p) => `file '${path.resolve('out/longo-gol/partes/gol-' + p + '.mp4').replace(/\\/g, '/')}'`).join('\n'));
 execFileSync(ff, ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', VIDEO]);
 // cada parte tem um resto de codificação (AAC) no áudio: decodificar o vídeo já juntado atrasa o som a cada emenda. Aqui cada parte entra no tempo da própria imagem.
 const probe = ff.replace(/ffmpeg(\.exe)?$/, 'ffprobe$1'), num = (...x) => Number(execFileSync(probe, ['-v', 'error', ...x, '-of', 'csv=p=0']).toString().replace(/[^0-9.]/g, ''));
-const ini = {}; {let t = 0; for (const p of PARTES) {ini[p] = t; t += num('-show_entries', 'format=duration', `out/gol-${p}.mp4`);} ini.fim = t;}
+const ini = {}; {let t = 0; for (const p of PARTES) {ini[p] = t; t += num('-show_entries', 'format=duration', `out/longo-gol/partes/gol-${p}.mp4`);} ini.fim = t;}
 const DUR = ini.fim, N = Math.round(DUR * SR), base = new Float32Array(N * 2);
-for (const p of PARTES) {const x = le(`out/gol-${p}.mp4`), o = Math.round(ini[p] * SR) * 2, n = Math.min(x.length, Math.round(num('-select_streams', 'v', '-show_entries', 'stream=duration', `out/gol-${p}.mp4`) * SR) * 2, base.length - o); for (let i = 0; i < n; i++) base[o + i] = x[i];}
+for (const p of PARTES) {const x = le(`out/longo-gol/partes/gol-${p}.mp4`), o = Math.round(ini[p] * SR) * 2, n = Math.min(x.length, Math.round(num('-select_streams', 'v', '-show_entries', 'stream=duration', `out/longo-gol/partes/gol-${p}.mp4`) * SR) * 2, base.length - o); for (let i = 0; i < n; i++) base[o + i] = x[i];}
 // respirações do narrador que ficaram soltas ao lado dos tópicos: [parte, de, até] em segundos da parte, com 30 ms de fade
 for (const [p, de, ate] of [['p9a', 19.95, 20.6], ['p9b', 0, 0.13], ['bloco8', 0, 0.3]]) for (let i = Math.round(de * SR); i < Math.round(ate * SR); i++) {const t = i / SR, g = Math.max(0, de ? 1 - (t - de) / 0.03 : 0, 1 - (ate - t) / 0.03), k = (Math.round(ini[p] * SR) + i) * 2; base[k] *= g; base[k + 1] *= g;}
 const bus = () => new Float32Array(N * 2), db = (x) => 10 ** (x / 20);

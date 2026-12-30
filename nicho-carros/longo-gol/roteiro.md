@@ -1,6 +1,6 @@
 # Vídeo longo 1: O Gol nasceu errado (documentário, 16:9, ~6 min)
 
-Estado: **roteiro aprovado pelo dono** (29/12/2026). Voz ainda não gerada: falta confirmar a velocidade. Teste de motion: composição `GOL-motion` → `remotion/out/gol-teste-motion.mp4`, sem som (peças em `remotion/src/longogol/Motion.tsx`; fotos geradas por `GOL-foto-*`).
+Estado: **roteiro aprovado pelo dono** (29/12/2026). Voz ainda não gerada: falta confirmar a velocidade. Teste de motion: composição `GOL-motion` → `remotion/out/longo-gol/rascunhos/gol-teste-motion.mp4`, sem som (peças em `remotion/src/longogol/Motion.tsx`; fotos geradas por `GOL-foto-*`).
 
 ## Estilo (pedido do dono)
 - Documentário: drone grave no fundo, voz mais séria e com pausa (proposta: menos que 1,15×, só nos longos; falta o dono confirmar).
@@ -140,7 +140,7 @@ Mapa: `GOL-mapa`, malha dos estados do IBGE em `remotion/public/longogol/br-uf.j
 - V7: falta achar · V8: yKavdnJr6TU, fX0KBRAYeGc · V9: gdh286_3wDc (CNN Brasil, escolhido pelo dono), reserva DEsot6Ojy2Y
 
 ### Vídeos de arquivo recebidos (29/12/2026)
-Em `remotion/public/longogol/arquivo/` (fora do Git). Blocos 1 a 3 montados: `GOL-abertura` → `remotion/out/gol-blocos-1-3.mp4` (75 s, só voz e som baixo dos comerciais).
+Em `remotion/public/longogol/arquivo/` (fora do Git). Blocos 1 a 3 montados: `GOL-abertura` → `remotion/out/longo-gol/rascunhos/gol-blocos-1-3.mp4` (75 s, só voz e som baixo dos comerciais).
 | Arquivo | Usar |
 |---|---|
 | 1-gol1980 | 16-20 s Gol visto de cima; 29-33 s lateral; 36-39,6 s traseira com placa GOL; 53 s painel |
@@ -162,35 +162,35 @@ Capturadas com `remotion/tools/captura_materia.mjs` em `remotion/public/longogol
 - Bloco 9, 2022: Vrum, 30/12/2022, https://www.vrum.com.br/mercado/volkswagen-gol-ultima-unidade/index.html . Último Gol básico, vendido à Localiza.
 
 ### Bloco 4 (motor a ar) montado
-`GOL-bloco4` → `remotion/out/gol-bloco4.mp4` (37,75 s). Motor em `remotion/src/longogol/motorAr.tsx` (boxer 77 × 69 mm), cenas em `Bloco4.tsx`; conferência: `GOL-previa-ar`.
+`GOL-bloco4` → `remotion/out/longo-gol/partes/gol-bloco4.mp4` (37,75 s). Motor em `remotion/src/longogol/motorAr.tsx` (boxer 77 × 69 mm), cenas em `Bloco4.tsx`; conferência: `GOL-previa-ar`.
 - Falta o som real do motor a ar: preencher `SOM_AR` em `Bloco4.tsx` (silêncio de 28,95 a 33,95 s).
 - Ventoinha na frente, estilo 911: AutoPapo. Correia, dutos e posição exata são simplificação, sem foto conferida.
 - Curva de temperatura é ilustrativa (sem número). Raio-x usa o Gol 3D CC BY-NC.
 
 ### Bloco 5 (1600 e Voyage) montado
-`GOL-bloco5` → `remotion/out/gol-bloco5.mp4` (25,7 s), cenas em `remotion/src/longogol/Bloco5.tsx`. O 1600 cresce no diâmetro (77 → 85,5 mm, `diam` em `MotorAr`). Comercial do Voyage é de 1983 (o crédito diz). O motor do Voyage no raio-x é o AP modelado, sem injeção. Voz e som baixo do comercial; efeitos e drone no fim.
+`GOL-bloco5` → `remotion/out/longo-gol/partes/gol-bloco5.mp4` (25,7 s), cenas em `remotion/src/longogol/Bloco5.tsx`. O 1600 cresce no diâmetro (77 → 85,5 mm, `diam` em `MotorAr`). Comercial do Voyage é de 1983 (o crédito diz). O motor do Voyage no raio-x é o AP modelado, sem injeção. Voz e som baixo do comercial; efeitos e drone no fim.
 
 ### Bloco 6 (a virada) montado
-`GOL-bloco6` → `remotion/out/gol-bloco6.mp4` (41,8 s), cenas em `remotion/src/longogol/Bloco6.tsx`, água e radiador em `agua.tsx`. Já tem o som real da partida do AP (`ap/sons/ap-partida.wav`); nivelar na mixagem final. Radiador e mangueiras em posição esquemática (no Gol real ele fica deslocado pro lado). Curvas de temperatura ilustrativas. A barra além de 100 cv não tem número: a fonte é fraca ("dizem").
+`GOL-bloco6` → `remotion/out/longo-gol/partes/gol-bloco6.mp4` (41,8 s), cenas em `remotion/src/longogol/Bloco6.tsx`, água e radiador em `agua.tsx`. Já tem o som real da partida do AP (`ap/sons/ap-partida.wav`); nivelar na mixagem final. Radiador e mangueiras em posição esquemática (no Gol real ele fica deslocado pro lado). Curvas de temperatura ilustrativas. A barra além de 100 cv não tem número: a fonte é fraca ("dizem").
 
 ### Bloco 7 (o topo) montado
-`GOL-bloco7` → `remotion/out/gol-bloco7.mp4` (36 s), cenas em `remotion/src/longogol/Bloco7.tsx`, carburador e injeção em corte em `mistura.tsx`. Os dois são esquemas didáticos (proporções livres, movimento em câmera lenta). O motor de "1988" na comparação é o MotorAP do Short, não uma réplica do 2.0 do GTI.
+`GOL-bloco7` → `remotion/out/longo-gol/partes/gol-bloco7.mp4` (36 s), cenas em `remotion/src/longogol/Bloco7.tsx`, carburador e injeção em corte em `mistura.tsx`. Os dois são esquemas didáticos (proporções livres, movimento em câmera lenta). O motor de "1988" na comparação é o MotorAP do Short, não uma réplica do 2.0 do GTI.
 
 ### Bloco 8 (a rua adotou) montado
-`GOL-bloco8` → `remotion/out/gol-bloco8.mp4` (30,3 s), cenas em `remotion/src/longogol/Bloco8.tsx`, turbo em corte em `turbo.tsx` (esquema didático). Pausa de 5 s na voz com o som real `ap-aceleradas-4.wav` e o Gol em raio-x; se o dono achar o V7 (Gol quadrado turbo), entra nesse trecho. Barras "fábrica pedia / aguentava" são ilustrativas; "+1.000 cv" sai como "segundo preparadores".
+`GOL-bloco8` → `remotion/out/longo-gol/partes/gol-bloco8.mp4` (30,3 s), cenas em `remotion/src/longogol/Bloco8.tsx`, turbo em corte em `turbo.tsx` (esquema didático). Pausa de 5 s na voz com o som real `ap-aceleradas-4.wav` e o Gol em raio-x; se o dono achar o V7 (Gol quadrado turbo), entra nesse trecho. Barras "fábrica pedia / aguentava" são ilustrativas; "+1.000 cv" sai como "segundo preparadores".
 
 ### Som dos comerciais por baixo da narração
 Só fica mudo o que tem locutor falando: Fusca (blocos 1 a 3) e a entrevista do Salão (bloco 7). Gol, Passat, Voyage e GT seguem baixinhos (medidos como música, sem ritmo de fala; o dono confirma de ouvido).
 
 ### Bloco 9 (o reinado e o fim) montado
-`GOL-bloco9` → `remotion/out/gol-bloco9.mp4` (45,7 s), cenas em `remotion/src/longogol/Bloco9.tsx`. Só o comercial de 1994 toca baixinho (medido como música); CNN e 9r-ultimo ficam mudos. Placar de 2014: escala real que depois amplia a ponta das barras. As fotos de "Família/Autoescola/Firma/Pista" são ilustrativas (não são carros desses usos). Fotos novas `fotos/vw-{g4,novo,gti,last,obrigado}.jpg` tiradas do 9r-ultimo (Volkswagen, divulgação).
+`GOL-bloco9` → `remotion/out/longo-gol/partes/gol-bloco9.mp4` (45,7 s), cenas em `remotion/src/longogol/Bloco9.tsx`. Só o comercial de 1994 toca baixinho (medido como música); CNN e 9r-ultimo ficam mudos. Placar de 2014: escala real que depois amplia a ponta das barras. As fotos de "Família/Autoescola/Firma/Pista" são ilustrativas (não são carros desses usos). Fotos novas `fotos/vw-{g4,novo,gti,last,obrigado}.jpg` tiradas do 9r-ultimo (Volkswagen, divulgação).
 CUIDADO: no 9r-ultimo, de 54 a 62 s o carro é o Polo Track, não o Gol. Últimos Gol: 0-51 s e 62-66 s.
 
 ### Bloco 10 (final) montado
-`GOL-bloco10` → `remotion/out/gol-bloco10.mp4` (20,6 s), cenas em `remotion/src/longogol/Bloco10.tsx`. Ronco a ar em 9,2-13,4 s ainda em silêncio: preencher `SOM_AR` (aqui e no `Bloco4.tsx`) e ajustar `FORCA_AR` às aceleradas do áudio. Ronco do AP: `ap-aceleradas-1.wav`, corte seco em 19,99 s.
+`GOL-bloco10` → `remotion/out/longo-gol/partes/gol-bloco10.mp4` (20,6 s), cenas em `remotion/src/longogol/Bloco10.tsx`. Ronco a ar em 9,2-13,4 s ainda em silêncio: preencher `SOM_AR` (aqui e no `Bloco4.tsx`) e ajustar `FORCA_AR` às aceleradas do áudio. Ronco do AP: `ap-aceleradas-1.wav`, corte seco em 19,99 s.
 
 ### Vídeo inteiro (rascunho)
-`remotion/out/gol-completo-rascunho.mp4` (5 min 13 s): os dez blocos emendados sem mixagem.
+`remotion/out/longo-gol/rascunhos/gol-completo-rascunho.mp4` (5 min 13 s): os dez blocos emendados sem mixagem.
 Falta: som de motor a ar (blocos 4 e 10), drone, efeitos, mixagem final (média -17 dB, pico -1,5 dB), V7 (opcional), capa 16:9, título, descrição e créditos.
 
 ### Capas e descrição
@@ -208,5 +208,5 @@ E se você quer ver outro carro aberto desse jeito, se inscreve no 8 Mil Giros. 
 Tela final: últimos ~13 s; quadro 820×461 em (980, 300) pro vídeo e círculo de 190 em (150, 640) pra inscrição.
 
 ### Mixagem final (29/12/2026)
-`node tools/som_gol.mjs` junta as partes, soma drone, cama e efeitos e gera `out/gol-final.mp4` (5:44). O drone e somado aqui, por isso `DRONE` em `Topico.tsx` fica null.
+`node tools/som_gol.mjs` junta as partes, soma drone, cama e efeitos e gera `out/longo-gol/gol-final.mp4` (5:44). O drone e somado aqui, por isso `DRONE` em `Topico.tsx` fica null.
 - Antes de cada topico: ~1,3 s sem voz (`RESPIRO` em `Topico.tsx` + cena segurada nos blocos 5 e 7). Versao final com 5:49; a mixagem encaixa o som parte por parte pra nao atrasar nas emendas.
