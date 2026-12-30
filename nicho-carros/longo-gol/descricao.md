@@ -28,8 +28,16 @@ Modelos 3D (Sketchfab, modificados): "Volkswagen Gol", de marcianozx (CC BY-NC 4
 
 #gol #volkswagen #motorap #golquadrado #carrosantigos
 
-## Descrição do TikTok
-O carro mais vendido do Brasil nasceu com motor de Fusca. Qual foi o Gol da sua família? Comenta o ano e a cor 👇 #gol #golquadrado #motorap #volkswagen #carrosantigos
+## Descrições do TikTok (5 partes)
+**Parte 1:** O carro mais vendido do Brasil nasceu com motor de FUSCA 😳 Parte 1 de 5. Segue pra não perder a 2 👀 #gol #golquadrado #fusca #volkswagen #carrosantigos
+
+**Parte 2:** O Gol era tão barulhento que ganhou o apelido de BATEDEIRA 😂 Parte 2 de 5. Teu pai ou teu avô teve um desses? #gol #golquadrado #motoraar #volkswagen #carrosantigos
+
+**Parte 3:** Foi a ÁGUA que mudou a história do Gol 💧 Parte 3 de 5. AP ou motor a ar: qual tu escolhe? #gol #motorap #golgti #golquadrado #volkswagen
+
+**Parte 4:** De 42 cavalos pra mais de MIL no motor preparado 🔥 Parte 4 de 5. Marca aquele amigo que é doido por AP 👇 #motorap #golturbo #golquadrado #turbo #volkswagen
+
+**Parte 5:** O último Gol do Brasil teve um fim que ninguém esperava 💔 Parte 5 de 5. Qual foi o Gol da tua família? Comenta o ano e a cor 👇 #gol #golquadrado #volkswagen #carrosantigos #nostalgia
 
 ## Comentário fixado
 Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer ver no próximo vídeo longo?
