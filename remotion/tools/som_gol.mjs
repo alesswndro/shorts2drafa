@@ -12,8 +12,11 @@ const le = (f) => { // estéreo intercalado
 };
 const lista = path.join(tmp, 'lista.txt'); fs.writeFileSync(lista, PARTES.map((p) => `file '${path.resolve('out/gol-' + p + '.mp4').replace(/\\/g, '/')}'`).join('\n'));
 execFileSync(ff, ['-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', VIDEO]);
-const base = le(VIDEO), N = base.length >> 1, DUR = N / SR, probe = ff.replace(/ffmpeg(\.exe)?$/, 'ffprobe$1');
-const ini = {}; {let t = 0; for (const p of PARTES) {ini[p] = t; t += Number(execFileSync(probe, ['-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=duration', '-of', 'csv=p=0', `out/gol-${p}.mp4`]).toString().replace(/[^0-9.]/g, ''));}}
+// cada parte tem um resto de codificação (AAC) no áudio: decodificar o vídeo já juntado atrasa o som a cada emenda. Aqui cada parte entra no tempo da própria imagem.
+const probe = ff.replace(/ffmpeg(\.exe)?$/, 'ffprobe$1'), num = (...x) => Number(execFileSync(probe, ['-v', 'error', ...x, '-of', 'csv=p=0']).toString().replace(/[^0-9.]/g, ''));
+const ini = {}; {let t = 0; for (const p of PARTES) {ini[p] = t; t += num('-show_entries', 'format=duration', `out/gol-${p}.mp4`);} ini.fim = t;}
+const DUR = ini.fim, N = Math.round(DUR * SR), base = new Float32Array(N * 2);
+for (const p of PARTES) {const x = le(`out/gol-${p}.mp4`), o = Math.round(ini[p] * SR) * 2, n = Math.min(x.length, Math.round(num('-select_streams', 'v', '-show_entries', 'stream=duration', `out/gol-${p}.mp4`) * SR) * 2, base.length - o); for (let i = 0; i < n; i++) base[o + i] = x[i];}
 const bus = () => new Float32Array(N * 2), db = (x) => 10 ** (x / 20);
 const curva = (ps) => (t) => {if (t <= ps[0][0]) return ps[0][1]; for (let i = 1; i < ps.length; i++) if (t <= ps[i][0]) {const [a, x] = ps[i - 1], [b, y] = ps[i]; return x + (y - x) * (t - a) / (b - a);} return ps.at(-1)[1];};
 const poe = (d, s, em, de, dur, g) => {const i0 = Math.round(em * SR), j0 = Math.round(de * SR), n = Math.round(dur * SR), f = 0.01 * SR; for (let i = 0; i < n; i++) {if (i0 + i >= N || (j0 + i) * 2 + 1 >= s.length) break; const w = Math.min(1, i / f, (n - i) / f) * g(em + i / SR); d[(i0 + i) * 2] += s[(j0 + i) * 2] * w; d[(i0 + i) * 2 + 1] += s[(j0 + i) * 2 + 1] * w;}};
@@ -29,9 +32,10 @@ const clique = (em, p = 0) => {const b = banda(() => 3200, 3); gera(sfx, em, 0.0
   const b2 = banda(() => 1400, 3); gera(sfx, em + 0.035, 0.05, (t) => b2(t) * 0.5 * Math.exp(-t * 110));
   if (p) {const b3 = banda(() => 260, 1.2); gera(sfx, em, 0.35, (t) => p * (0.8 * Math.sin(2 * Math.PI * 78 * t) + b3(t) * 0.6) * Math.exp(-t * 14));}};
 const whoosh = (em, d, g, f0 = 300, f1 = 2600) => {const b = banda((t) => f0 + (f1 - f0) * t / d, 2); gera(sfx, em, d, (t) => b(t) * g * Math.sin(Math.PI * t / d));};
+const RESPIRO = JSON.parse(fs.readFileSync('src/longogol/Topico.tsx', 'utf8').match(/RESPIRO = (\[.*?\])/)[1]);
 // drone (efeito enviado pelo dono, 5,4 s, cresce e corta): nos tópicos só o miolo, com fade dos dois lados; na tela final ele sobe e volta de trás pra frente
 const som = le(P + 'drone-original.mp3'), CORTE = 5.15;
-for (const p of PARTES.filter((x) => x.startsWith('topico'))) {const a = ini[p]; poe(drone, som, a - 0.1, 1.5, 3.2, curva([[a - 0.1, 0], [a + 0.7, 1], [a + 1.7, 0.95], [a + 3.05, 0]]));}
+for (const p of PARTES.filter((x) => x.startsWith('topico'))) {const a = ini[p] + RESPIRO[p.slice(-1) - 1]; poe(drone, som, a - 0.1, 1.5, 3.2, curva([[a - 0.1, 0], [a + 0.7, 1], [a + 1.7, 0.95], [a + 3.05, 0]]));}
 const m = Math.round(CORTE * SR), onda = new Float32Array(m * 4); for (let i = 0; i < m; i++) for (let c = 0; c < 2; c++) {onda[i * 2 + c] = som[i * 2 + c]; onda[(2 * m - 1 - i) * 2 + c] = som[i * 2 + c];}
 const F = ini.bloco10 + 26; poe(drone, onda, F, 0, 2 * CORTE, curva([[F, 0.8], [F + 4, 0.5], [F + 6.5, 0.45], [F + 10.3, 0.3]]));
 // cama: marcha lenta do próprio motor, abafada, só nas cenas de mecânica; sai antes do motor de verdade tocar
@@ -54,6 +58,6 @@ for (let k = 0; k < 6; k++) { // limitador com antecipação de 2 ms
 }
 const b = Buffer.alloc(44 + out.length * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + out.length * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(2, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 4, 28); b.writeUInt16LE(4, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(out.length * 2, 40);
 out.forEach((x, i) => b.writeInt16LE(Math.max(-32767, Math.min(32767, Math.round(x * 32767))), 44 + i * 2)); fs.writeFileSync('public/longogol/mix.wav', b); fs.rmSync(tmp, {recursive: true});
-execFileSync(ff, ['-loglevel', 'error', '-y', '-i', VIDEO, '-i', 'public/longogol/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-t', '344.2', SAIDA]);
+execFileSync(ff, ['-loglevel', 'error', '-y', '-i', VIDEO, '-i', 'public/longogol/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', '-t', String(ini.fim), SAIDA]);
 const d = (x) => (20 * Math.log10(x)).toFixed(1);
 console.log(Object.entries(ini).map(([k, v]) => k + ' ' + v.toFixed(1)).join(' | ')); console.log(`voz ${d(vr)} | cama ${d(rms(cama) / vr)} | sfx ${d(rms(sfx) / vr)} | drone ${d(rms(drone) / vr)} | média ${media(out).toFixed(1)} dB | pico ${d(out.reduce((a, x) => Math.max(a, Math.abs(x)), 0))}`);

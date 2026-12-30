@@ -15,11 +15,11 @@ Qual foi o Gol da sua família? Comenta o ano e a cor.
 Capítulos
 0:00 O Gol nasceu errado
 0:34 O herdeiro do Fusca
-1:18 O motor errado
-2:25 A água muda tudo
-3:45 A rua adota o Gol
-4:39 O triste fim do Gol
-5:07 Qual foi o Gol da sua família?
+1:19 O motor errado
+2:27 A água muda tudo
+3:48 A rua adota o Gol
+4:42 O triste fim do Gol
+5:11 Qual foi o Gol da sua família?
 
 Fontes: Quatro Rodas (maio de 1980), AutoPapo, Motor Show (janeiro de 2015), Vrum (dezembro de 2022), CNN Brasil (novembro de 2022). Mapa: IBGE.
 Vídeos de arquivo: comerciais Volkswagen, via AutoBR, Samuel Martins, Arquivo Marckezini e AjlGaSpAr; Salão do Automóvel de 1988, via Vander Luiz; último Gol, via Marcos Camargo (imagens Volkswagen, divulgação); CNN Brasil; motor a ar do Gol BX 1981 (imagem e som), via Gustavo Brasil Antigos.
@@ -35,6 +35,6 @@ O carro mais vendido do Brasil nasceu com motor de Fusca. Qual foi o Gol da sua 
 Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer ver no próximo vídeo longo?
 
 ## Conferir antes de publicar
-- Capítulos: conferidos com o rascunho 3, de 5 min 44 s. Se algum bloco mudar de duração, refazer.
+- Capítulos: conferidos com o versão final de 5 min 49 s. Se algum bloco mudar de duração, refazer.
 - O Gol 3D é CC BY-NC (não permite uso comercial) e aparece no vídeo e nas capas.
 - Som dos tópicos: "Suspense Movie Transition Sound FREE" (YouTube, ID qP_EjRt099E). Conferir na página do vídeo se o autor pede crédito e se libera o uso.

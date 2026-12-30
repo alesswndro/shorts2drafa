@@ -18,7 +18,7 @@ const suave = Easing.inOut(Easing.cubic), V = (x: number, y: number, z: number) 
 const io = (t: number, a: number, b: number, x = 0, y = 1) => interpolate(t, [a, b], [x, y], {...lim, easing: suave});
 const K = (ts: number[], vs: number[]) => (t: number) => interpolate(t, ts, vs, {...lim, easing: suave});
 
-const SALAO = 8.05, CARB = 17.8, INJ = 23.35, DOIS = 31.95, FIM = 35.95;
+const SALAO = 8.05, CARB = 17.8, INJ = 23.35, DOIS = 31.95, FIM = 36.45; // a voz acaba em 35,74; a cena segura mais um pouco antes do tópico
 export const BLOCO7_DUR = FIM;
 // a injeção trabalha devagar pra dar pra ver, e dispara em "várias vezes por segundo"
 const ciclo = (t: number) => {const r = (x: number) => interpolate(x, [30.2, 30.9], [0.9, 2.6], lim); let v = 0.1; for (let x = INJ; x < t; x += 1 / 60) v += r(x) / 60; return v;};
@@ -91,7 +91,7 @@ export const Bloco7: React.FC = () => {
       <Sequence durationInFrames={s(SALAO)}><LinhaDoTempo dur={SALAO} abre={4.5} cursor={[[0, 1985], [0.5, 1985], [1.9, 1987], [4.4, 1987]]} faixas={[{de: 1980, ate: 1986.95, texto: 'MOTOR A AR', cor: '#5b6472', y: 690}, {de: 1984, ate: 1987.9, texto: 'MOTOR A ÁGUA', cor: LAR, y: 744}]}
         marcos={[{ano: 1980, em: 0, titulo: 'Lançamento', texto: 'motor do Fusca'}, {ano: 1984, em: 0, titulo: 'Gol GT', texto: '1.8 a água'}, {ano: 1985, em: 0, titulo: 'Gol 1.6', texto: 'a água', baixo: true}, {ano: 1987, em: 1.8, titulo: 'Mais vendido', texto: 'do Brasil', cor: LAR}]} /></Sequence>
       <Sequence from={s(SALAO)} durationInFrames={s(CARB) - s(SALAO)}><Janela dur={CARB - SALAO} prop={4 / 3} fonte="Salão do Automóvel, 1988 · Vander Luiz">{clip(0, 2.65, 56.3)}{clip(2.65, 5.6, 43.9)}{clip(5.6, 8.75, 69.5)}{clip(8.75, 9.8, 53.6)}</Janela></Sequence>
-      <Audio src={staticFile('longogol/voz/voz-07-09.mp3')} volume={(f) => interpolate(f / fps, [FIM - 0.15, FIM - 0.03], [1, 0], lim)} />
+      <Audio src={staticFile('longogol/voz/voz-07-09.mp3')} volume={(f) => interpolate(f / fps, [35.8, 35.92], [1, 0], lim)} />
     </AbsoluteFill>
   );
 };

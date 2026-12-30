@@ -209,3 +209,4 @@ Tela final: últimos ~13 s; quadro 820×461 em (980, 300) pro vídeo e círculo 
 
 ### Mixagem final (29/12/2026)
 `node tools/som_gol.mjs` junta as partes, soma drone, cama e efeitos e gera `out/gol-final.mp4` (5:44). O drone e somado aqui, por isso `DRONE` em `Topico.tsx` fica null.
+- Antes de cada topico: ~1,3 s sem voz (`RESPIRO` em `Topico.tsx` + cena segurada nos blocos 5 e 7). Versao final com 5:49; a mixagem encaixa o som parte por parte pra nao atrasar nas emendas.

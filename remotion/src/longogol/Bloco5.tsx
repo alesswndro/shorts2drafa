@@ -19,7 +19,7 @@ const suave = Easing.inOut(Easing.cubic), V = (x: number, y: number, z: number) 
 const io = (t: number, a: number, b: number, x = 0, y = 1) => interpolate(t, [a, b], [x, y], {...lim, easing: suave});
 const K = (ts: number[], vs: number[]) => (t: number) => interpolate(t, ts, vs, {...lim, easing: suave});
 
-const INI = 32.6, COMERCIAL = 42.6, MESA = 48, GARAGEM = 52.4, FIM = 58.3;
+const INI = 32.6, COMERCIAL = 42.6, MESA = 48, GARAGEM = 52.4, FIM = 58.8; // a voz acaba em 57,9; a cena segura mais um pouco antes do tópico
 export const BLOCO5_DUR = FIM - INI;
 const CRESCE = 36.05;
 const estado = (t: number): EstadoAr => ({ang: Math.PI * 2 * 0.6 * t, vidro: interpolate(t, [34.6, 35.4, 37.2, 37.9], [0, 1, 1, 0], lim), capa: 0, ar: interpolate(t, [40.9, 41.5], [0, 1], lim), vento: 0.24 * t, quente: 0.45 * io(t, 41, 42), diam: 1 + (85.5 / 77 - 1) * io(t, CRESCE, CRESCE + 0.7)});
@@ -85,7 +85,7 @@ export const Bloco5: React.FC = () => {
       {gar && <div style={{opacity: 1 - corte}}><Etiqueta t={t} em={52.9} x={960 - 440 * io(t, CHEGA[0] - 0.6, CHEGA[1])} nome="Gol" nota="motor a ar" cor={CINZA} /><Etiqueta t={t} em={56.6} x={1290} nome="Voyage" nota="motor a água" cor={LAR} /></div>}
       {seq(COMERCIAL, MESA, (d) => <Janela dur={d} prop={4 / 3} fonte="Comercial Volkswagen, 1983 · Samuel Martins"><Trecho src={staticFile('longogol/arquivo/4-voyage.mp4')} de={4.95} dur={d} volume={0.1} ritmo={0.88} corte={1.04} /></Janela>)}
       {seq(MESA, GARAGEM, (d) => <Irmaos dur={d} notas={2.95} />)}
-      <Audio src={staticFile('longogol/voz/voz-04-06.mp3')} startFrom={s(INI)} volume={(f) => interpolate(f / fps, [BLOCO5_DUR - 0.25, BLOCO5_DUR - 0.05], [1, 0], lim)} />
+      <Audio src={staticFile('longogol/voz/voz-04-06.mp3')} startFrom={s(INI)} volume={(f) => interpolate(f / fps, [58.05 - INI, 58.25 - INI], [1, 0], lim)} />
     </AbsoluteFill>
   );
 };

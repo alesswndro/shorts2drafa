@@ -1,10 +1,12 @@
 // Telas de tópico do vídeo longo: a voz para, o drone entra e sai em fade, aparece o nome da parte e a narração volta.
 import React from 'react';
-import {AbsoluteFill, Audio, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {SF, useSF} from '../rx7/Cover';
 
 const lim = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const, LAR = '#FF5A36';
 export const TOPICO_DUR = 2.8;
+/** respiro no preto antes de cada tópico; somado ao fim da cena anterior dá ~1,3 s sem voz. som_gol.mjs lê esta linha */
+export const RESPIRO = [0.8, 0.6, 0.5, 0.6, 0.9];
 /** faixa escolhida pelo dono (Biblioteca de áudio do YouTube); enquanto for null a tela fica muda */
 export const DRONE = null as {src: string; vol: number} | null;
 export const TOPICOS = [
@@ -14,7 +16,8 @@ export const TOPICOS = [
   {nome: 'A rua adota o Gol', fundo: 'fotos/gol-antigo-ok.jpg'},
   {nome: 'O triste fim do Gol', fundo: 'fotos/vw-last.jpg'},
 ];
-export const Topico: React.FC<{i: number}> = ({i}) => {
+export const Topico: React.FC<{i: number}> = ({i}) => {const {fps} = useVideoConfig(); return <AbsoluteFill style={{background: '#000'}}><Sequence from={Math.round(RESPIRO[i] * fps)}><Tela i={i} /></Sequence></AbsoluteFill>;};
+const Tela: React.FC<{i: number}> = ({i}) => {
   useSF(); const {fps} = useVideoConfig(), t = useCurrentFrame() / fps, d = TOPICO_DUR, p = TOPICOS[i];
   const io = (a: number, b: number, x = 0, y = 1) => interpolate(t, [a, b], [x, y], {...lim, easing: Easing.inOut(Easing.cubic)}), sai = io(d - 0.65, d - 0.05, 1, 0);
   return (
