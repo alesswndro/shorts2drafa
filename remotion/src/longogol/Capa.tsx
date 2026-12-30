@@ -97,8 +97,8 @@ export const CapaGol2: React.FC<{l1: string; l2: string; selo?: string; vid?: bo
       {cs && <ThreeCanvas width={w} height={h} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.2}}><Estudio /><Cena2 gol={cs[2]} c={c} w={w} h={h} chao={chao} vid={vid} cor2={cor2} /><EffectComposer multisampling={8}><Bloom intensity={0.45} luminanceThreshold={0.95} luminanceSmoothing={0.2} mipmapBlur /></EffectComposer></ThreeCanvas>}
       <AbsoluteFill style={{background: cor2 ? (deitada ? 'linear-gradient(100deg, rgba(3,14,20,.62), rgba(3,14,20,.25) 38%, transparent 55%)' : 'linear-gradient(rgba(3,14,20,.6), transparent 46%)') : deitada ? 'linear-gradient(90deg, rgba(5,8,12,.72), rgba(5,8,12,.35) 38%, transparent 58%)' : 'linear-gradient(rgba(5,8,12,.7), transparent 48%)'}} />
       <div style={{position: 'absolute', left: deitada ? 70 : 60, top: deitada ? 100 : 110, fontFamily: SF, fontWeight: 700}}>
-        {linha(l1, deitada ? 168 : 176, '#fff')}
-        {linha(l2, deitada ? 262 : 266, LAR)}
+        {linha(l1, deitada ? 168 : Math.min(176, 1480 / l1.length), '#fff')}
+        {linha(l2, deitada ? 262 : Math.min(266, 1560 / l2.length), LAR)}
         {vid && <svg width={1100} height={620} viewBox="0 0 1100 620" style={{position: 'absolute', left: 0, top: 440, overflow: 'visible', filter: 'drop-shadow(0 8px 14px rgba(0,0,0,.7))'}}><path d="M130 60 C130 290 300 345 560 300" fill="none" stroke="#fff" strokeWidth={34} strokeLinecap="round" /><path d="M500 215 L600 292 L520 392" fill="none" stroke="#fff" strokeWidth={34} strokeLinecap="round" strokeLinejoin="round" /></svg>}
         {selo && <div style={{display: 'inline-block', marginTop: 34, padding: '10px 28px 12px', borderRadius: 14, background: '#fff', color: '#0b0d12', fontSize: deitada ? 66 : 64, letterSpacing: -1.5, boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>{selo}</div>}
       </div>
