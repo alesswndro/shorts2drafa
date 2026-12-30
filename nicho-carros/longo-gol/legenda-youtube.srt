@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:02,240
+Maio de 1980.
+
+2
+00:00:02,330 --> 00:00:05,870
+A Volkswagen apresenta o carro que vai substituir o Fusca.
+
+3
+00:00:05,990 --> 00:00:06,870
+Ele é novo.
+
+4
+00:00:06,890 --> 00:00:07,840
+É bonito.
+
+5
+00:00:08,110 --> 00:00:09,360
+E tem um problema.
+
+6
+00:00:09,600 --> 00:00:12,660
+A revista Quatro Rodas leva ele pra pista e mede o tempo
+
+7
+00:00:12,680 --> 00:00:13,710
+de zero a cem.
+
+8
+00:00:13,970 --> 00:00:15,230
+Trinta segundos.
+
+9
+00:00:15,410 --> 00:00:16,090
+Conta aí.
+
+10
+00:00:16,210 --> 00:00:18,720
+Quando você chegar no trinta, ele chegou nos cem.
+
+11
+00:00:18,970 --> 00:00:21,410
+Porque debaixo do capô desse carro novo...
+
+12
+00:00:21,810 --> 00:00:23,150
+ainda é um Fusca.
+
+13
+00:00:23,490 --> 00:00:26,540
+E mesmo assim, sete anos depois, ele era o carro
+
+14
+00:00:26,560 --> 00:00:28,130
+mais vendido do Brasil.
+
+15
+00:00:28,230 --> 00:00:30,570
+E ficou lá por vinte e sete anos.
+
+16
+00:00:30,880 --> 00:00:33,630
+Essa é a história do carro que nasceu errado.
+
+17
+00:00:37,590 --> 00:00:40,580
+Nos anos setenta, a Volkswagen mandava no Brasil.
+
+18
+00:00:40,610 --> 00:00:42,220
+E mandava com um carro só.
+
+19
+00:00:42,470 --> 00:00:45,840
+Mas o Fusca era um projeto dos anos trinta, e a concorrência
+
+20
+00:00:45,860 --> 00:00:47,610
+já chegava com carro moderno.
+
+21
+00:00:47,790 --> 00:00:50,160
+A fábrica precisava de um substituto.
+
+22
+00:00:50,440 --> 00:00:52,000
+O projeto ganhou um código:
+
+23
+00:00:52,020 --> 00:00:52,400
+BX.
+
+24
+00:00:52,420 --> 00:00:55,450
+No comando da engenharia, um alemão:
+
+25
+00:00:55,580 --> 00:00:56,540
+Philipp Schmidt.
+
+26
+00:00:56,770 --> 00:00:58,060
+E o desenho saiu bom.
+
+27
+00:00:58,130 --> 00:00:59,680
+Reto, baixo, tração na frente.
+
+28
+00:00:59,700 --> 00:01:01,810
+No papel, era o carro certo.
+
+29
+00:01:01,830 --> 00:01:04,110
+Faltava escolher o motor.
+
+30
+00:01:04,390 --> 00:01:06,200
+E aqui vem a parte estranha.
+
+31
+00:01:06,350 --> 00:01:09,100
+A Volkswagen já tinha um motor moderno no Brasil.
+
+32
+00:01:09,120 --> 00:01:13,320
+Tava no Passat desde 1974, refrigerado a água.
+
+33
+00:01:13,510 --> 00:01:14,970
+Só que ele custava mais.
+
+34
+00:01:15,060 --> 00:01:18,550
+Então a fábrica foi na prateleira, e pegou o motor do Fusca.
+
+35
+00:01:22,450 --> 00:01:23,420
+É esse aqui.
+
+36
+00:01:23,590 --> 00:01:26,450
+Quatro cilindros deitados, dois pra cada lado.
+
+37
+00:01:26,690 --> 00:01:29,100
+Repara que não tem radiador nem mangueira.
+
+38
+00:01:29,120 --> 00:01:30,620
+Quem esfria é o vento.
+
+39
+00:01:30,930 --> 00:01:34,210
+Uma ventoinha sopra ar nessas aletas, e o calor vai embora.
+
+40
+00:01:34,380 --> 00:01:36,750
+É simples, é barato e aguenta desaforo.
+
+41
+00:01:36,770 --> 00:01:38,600
+Só que tem um preço.
+
+42
+00:01:38,700 --> 00:01:41,230
+A temperatura sobe e desce o tempo todo,
+
+43
+00:01:41,340 --> 00:01:43,340
+e motor que não controla o calor não pode
+
+44
+00:01:43,360 --> 00:01:44,590
+ser muito apertado.
+
+45
+00:01:44,640 --> 00:01:46,620
+Sobra barulho e falta força.
+
+46
+00:01:46,950 --> 00:01:48,970
+No Fusca, ele ficava lá atrás.
+
+47
+00:01:48,990 --> 00:01:50,520
+No Gol, veio pra frente.
+
+48
+00:01:50,730 --> 00:01:51,370
+Escuta.
+
+49
+00:01:56,610 --> 00:01:58,150
+O povo não perdoou.
+
+50
+00:01:58,190 --> 00:01:59,910
+Apelidaram de batedeira.
+
+51
+00:02:00,420 --> 00:02:03,000
+No ano seguinte, a Volkswagen tentou consertar.
+
+52
+00:02:03,020 --> 00:02:05,050
+Motor maior, 1600.
+
+53
+00:02:05,130 --> 00:02:07,720
+De quarenta e dois, foi pra cinquenta e um cavalos.
+
+54
+00:02:07,750 --> 00:02:08,440
+Melhorou.
+
+55
+00:02:08,660 --> 00:02:10,180
+Mas ainda era motor a ar.
+
+56
+00:02:10,400 --> 00:02:12,560
+E o golpe veio de dentro de casa.
+
+57
+00:02:12,750 --> 00:02:15,520
+Em 1981 nasceu o Voyage.
+
+58
+00:02:15,670 --> 00:02:18,780
+Mesma base, mesma fábrica, mesma família.
+
+59
+00:02:18,890 --> 00:02:20,020
+E motor a água.
+
+60
+00:02:20,200 --> 00:02:23,570
+Imagina você, com o Gol novo na garagem, vendo o irmão dele
+
+61
+00:02:23,590 --> 00:02:25,800
+chegar com o motor que era pra ser seu.
+
+62
+00:02:29,920 --> 00:02:32,180
+Demorou até 1984.
+
+63
+00:02:32,800 --> 00:02:35,960
+Gol GT, motor 1.8, a água.
+
+64
+00:02:36,190 --> 00:02:38,440
+Na ficha, noventa e nove cavalos.
+
+65
+00:02:38,650 --> 00:02:41,550
+Dizem que tinha mais, e que a fábrica declarou menos porque
+
+66
+00:02:41,570 --> 00:02:43,520
+acima de cem o imposto subia.
+
+67
+00:02:43,910 --> 00:02:46,310
+No ano seguinte, a água chegou no Gol comum.
+
+68
+00:02:46,360 --> 00:02:47,640
+E olha a diferença.
+
+69
+00:02:47,670 --> 00:02:50,390
+Agora os cilindros ficam em pé, em linha.
+
+70
+00:02:50,540 --> 00:02:53,280
+Em volta deles, dentro do bloco, corre água.
+
+71
+00:02:53,420 --> 00:02:57,120
+Ela pega o calor, vai até o radiador, esfria e volta.
+
+72
+00:02:57,550 --> 00:02:58,490
+O tempo todo.
+
+73
+00:02:58,760 --> 00:03:00,880
+Com a temperatura na mão, dá pra tirar muito
+
+74
+00:03:00,900 --> 00:03:03,010
+mais força do mesmo tamanho de motor.
+
+75
+00:03:03,260 --> 00:03:05,820
+Esse motor evoluiu, e ganhou um nome que você conhece.
+
+76
+00:03:05,840 --> 00:03:06,360
+AP.
+
+77
+00:03:11,570 --> 00:03:16,040
+Em 1987, o Gol virou o carro mais vendido do Brasil.
+
+78
+00:03:16,270 --> 00:03:18,130
+O motor não fez tudo sozinho.
+
+79
+00:03:18,230 --> 00:03:19,720
+Mas repara na data.
+
+80
+00:03:19,750 --> 00:03:23,350
+E no fim de 1988, no Salão do Automóvel,
+
+81
+00:03:23,370 --> 00:03:25,610
+a Volkswagen mostrou isso aqui.
+
+82
+00:03:25,630 --> 00:03:26,640
+Gol GTI.
+
+83
+00:03:26,710 --> 00:03:29,510
+O primeiro carro nacional com injeção eletrônica.
+
+84
+00:03:29,670 --> 00:03:33,050
+Até ali, quem misturava ar e combustível era o carburador.
+
+85
+00:03:33,220 --> 00:03:35,040
+Funciona, mas é no olho.
+
+86
+00:03:35,250 --> 00:03:38,650
+Na injeção, um sensor mede o ar que entra, uma central faz
+
+87
+00:03:38,670 --> 00:03:41,950
+a conta, e o bico solta só o combustível que precisa.
+
+88
+00:03:41,970 --> 00:03:43,600
+Várias vezes por segundo.
+
+89
+00:03:43,680 --> 00:03:47,380
+Em oito anos, o mesmo carro foi do motor do Fusca até aqui.
+
+90
+00:03:51,630 --> 00:03:54,240
+Só que o melhor desse motor não tava no manual.
+
+91
+00:03:54,420 --> 00:03:56,700
+O bloco é de ferro, grosso, simples de mexer.
+
+92
+00:03:56,720 --> 00:03:59,880
+E o brasileiro descobriu que ele aguentava muito mais do
+
+93
+00:03:59,900 --> 00:04:01,210
+que a fábrica pedia.
+
+94
+00:04:01,400 --> 00:04:02,570
+Aí veio o turbo.
+
+95
+00:04:02,630 --> 00:04:05,380
+Ele usa o próprio escape pra girar uma turbina e empurrar
+
+96
+00:04:05,400 --> 00:04:06,610
+mais ar pra dentro.
+
+97
+00:04:06,780 --> 00:04:09,420
+Mais ar, mais combustível, mais força.
+
+98
+00:04:09,460 --> 00:04:12,410
+O carro que nasceu com quarenta e dois cavalos hoje tem
+
+99
+00:04:12,430 --> 00:04:14,360
+motor preparado passando dos mil.
+
+100
+00:04:19,510 --> 00:04:21,170
+A batedeira virou lenda.
+
+101
+00:04:21,900 --> 00:04:26,410
+Em 1994, ele ficou redondo, e o povo chamou de bolinha.
+
+102
+00:04:26,440 --> 00:04:29,790
+Mudou de cara, mudou de motor, e continuou em primeiro.
+
+103
+00:04:29,970 --> 00:04:33,500
+Foi carro de família, de autoescola, de firma, de pista.
+
+104
+00:04:33,580 --> 00:04:34,970
+Até 2014.
+
+105
+00:04:35,110 --> 00:04:37,350
+Naquele ano, o Palio vendeu mais.
+
+106
+00:04:37,470 --> 00:04:38,420
+Quanto a mais?
+
+107
+00:04:38,520 --> 00:04:40,570
+Trezentos e oitenta e cinco carros.
+
+108
+00:04:40,770 --> 00:04:41,820
+No ano inteiro.
+
+109
+00:04:45,920 --> 00:04:48,540
+Vinte e três de dezembro de 2022.
+
+110
+00:04:48,630 --> 00:04:49,790
+Fábrica de Taubaté.
+
+111
+00:04:50,010 --> 00:04:53,030
+Depois de quarenta e dois anos e uns oito milhões de carros,
+
+112
+00:04:53,050 --> 00:04:54,350
+sai o último Gol.
+
+113
+00:04:54,450 --> 00:04:57,360
+A Volkswagen tinha feito uma série especial de despedida,
+
+114
+00:04:57,380 --> 00:04:58,550
+com mil unidades.
+
+115
+00:04:58,620 --> 00:05:00,730
+Mas o último de todos não era dela.
+
+116
+00:05:00,850 --> 00:05:03,010
+Era um Gol 1.0, básico.
+
+117
+00:05:03,080 --> 00:05:04,720
+E foi vendido pra uma locadora.
+
+118
+00:05:04,960 --> 00:05:07,370
+O carro mais importante do Brasil se despediu
+
+119
+00:05:07,390 --> 00:05:08,680
+do jeito que viveu.
+
+120
+00:05:08,820 --> 00:05:09,660
+Trabalhando.
+
+121
+00:05:11,820 --> 00:05:13,180
+Ele nasceu errado.
+
+122
+00:05:13,340 --> 00:05:16,590
+Com o motor de outro carro, e vendo o irmão sair na frente.
+
+123
+00:05:16,810 --> 00:05:18,620
+Só que o Brasil consertou ele.
+
+124
+00:05:18,710 --> 00:05:21,100
+Na fábrica, na oficina, na garagem de casa.
+
+125
+00:05:21,120 --> 00:05:25,780
+Talvez seja por isso que quase todo mundo tem uma história
+
+126
+00:05:25,800 --> 00:05:26,680
+com um Gol.
+
+127
+00:05:26,850 --> 00:05:27,810
+Me conta a sua:
+
+128
+00:05:27,960 --> 00:05:29,740
+qual foi o Gol da sua família?
+
+129
+00:05:29,830 --> 00:05:31,390
+Escreve o ano e a cor.
+
+130
+00:05:32,050 --> 00:05:34,860
+E se você quer ver outro carro aberto desse jeito,
+
+131
+00:05:34,880 --> 00:05:36,540
+se inscreve no 8 Mil Giros.
+
+132
+00:05:36,570 --> 00:05:37,680
+Até o próximo.
