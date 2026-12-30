@@ -177,8 +177,8 @@ export const Root: React.FC = () => (
     <Composition id="GOL-bloco10" component={Bloco10} durationInFrames={Math.round(BLOCO10_DUR * 30)} fps={30} width={1920} height={1080} />
     {TOPICOS.map((_, i) => <Composition key={i} id={`GOL-topico${i + 1}`} component={Topico} defaultProps={{i}} durationInFrames={Math.round((TOPICO_DUR + RESPIRO[i]) * 30)} fps={30} width={1920} height={1080} />)}
     <Composition id="GOL-capa-16x9" component={CapaGol} durationInFrames={1} fps={30} width={1920} height={1080} />
-    <Composition id="GOL-capa2-16x9" component={CapaGol2} defaultProps={{l1: 'MOTOR DE', l2: 'FUSCA?', selo: 'Gol 1980 · 42 cv'}} durationInFrames={1} fps={30} width={1920} height={1080} />
-    <Composition id="GOL-capa2-3x4" component={CapaGol2} defaultProps={{l1: 'MOTOR DE', l2: 'FUSCA?', selo: 'Gol 1980 · 42 cv'}} durationInFrames={1} fps={30} width={1080} height={1440} />
+    <Composition id="GOL-capa2-16x9" component={CapaGol2} defaultProps={{l1: 'MOTOR DE', l2: 'FUSCA?', selo: 'Nasceu errado'}} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="GOL-capa2-3x4" component={CapaGol2} defaultProps={{l1: 'MOTOR DE', l2: 'FUSCA?', selo: 'Nasceu errado'}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="GOL-capa-3x4" component={CapaGol} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="GOL-fotos" component={TesteFotos} durationInFrames={300} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-raiox" component={FotoCarro} defaultProps={{i: 2, raiox: true, w: 1920, h: 1080}} durationInFrames={1} fps={30} width={1920} height={1080} />

@@ -88,18 +88,18 @@ const Cena2: React.FC<{gol: Carro; c: C; w: number; h: number; chao: number}> = 
     </>
   );
 };
-export const CapaGol2: React.FC<{l1: string; l2: string; selo: string}> = ({l1, l2, selo}) => {
+export const CapaGol2: React.FC<{l1: string; l2: string; selo?: string}> = ({l1, l2, selo}) => {
   useSF(); const {width: w, height: h} = useVideoConfig(), cs = useCarrosAP(), deitada = w > h, chao = h * (deitada ? 0.43 : 0.5);
-  const c: C = deitada ? {az: 0.72, el: 0.17, d: 6.7, alvo: [-0.5, 0.86, 1.0], fov: 24} : {az: 0.66, el: 0.2, d: 9.2, alvo: [0.1, 1.42, 0.48], fov: 28};
+  const c: C = deitada ? {az: 0.72, el: 0.17, d: 6.7, alvo: [-0.5, 0.86, 1.0], fov: 24} : {az: 0.66, el: 0.2, d: 9.1, alvo: [0.1, selo ? 1.45 : 1.24, 0.48], fov: 28};
   const linha = (t: string, tam: number, cor: string) => <div style={{fontSize: tam, lineHeight: 0.98, letterSpacing: -tam * 0.035, color: cor, WebkitTextStroke: `${tam * 0.035}px ${cor}`, textShadow: '0 8px 0 rgba(0,0,0,.55), 0 10px 34px rgba(0,0,0,.75)', whiteSpace: 'nowrap'}}>{t}</div>;
   return (
     <AbsoluteFill style={{background: '#07080B'}}>
       {cs && <ThreeCanvas width={w} height={h} gl={{antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.2}}><Estudio /><Cena2 gol={cs[2]} c={c} w={w} h={h} chao={chao} /><EffectComposer multisampling={8}><Bloom intensity={0.45} luminanceThreshold={0.95} luminanceSmoothing={0.2} mipmapBlur /></EffectComposer></ThreeCanvas>}
       <AbsoluteFill style={{background: deitada ? 'linear-gradient(90deg, rgba(5,8,12,.72), rgba(5,8,12,.35) 38%, transparent 58%)' : 'linear-gradient(rgba(5,8,12,.7), transparent 48%)'}} />
-      <div style={{position: 'absolute', left: deitada ? 70 : 60, top: deitada ? 80 : 90, fontFamily: SF, fontWeight: 700}}>
+      <div style={{position: 'absolute', left: deitada ? 70 : 60, top: deitada ? 100 : 110, fontFamily: SF, fontWeight: 700}}>
         {linha(l1, deitada ? 168 : 176, '#fff')}
         {linha(l2, deitada ? 262 : 266, LAR)}
-        <div style={{display: 'inline-block', marginTop: 34, padding: '10px 28px 12px', borderRadius: 14, background: '#fff', color: '#0b0d12', fontSize: deitada ? 66 : 64, letterSpacing: -1.5, boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>{selo}</div>
+        {selo && <div style={{display: 'inline-block', marginTop: 34, padding: '10px 28px 12px', borderRadius: 14, background: '#fff', color: '#0b0d12', fontSize: deitada ? 66 : 64, letterSpacing: -1.5, boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>{selo}</div>}
       </div>
     </AbsoluteFill>
   );
