@@ -66,5 +66,7 @@ O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só com
 
 ## Entrega
 - Descrição no chat, separada em: título do Shorts, descrição do Shorts, descrição do TikTok. O comentário fixado repete o CTA ("Qual carro você quer ver por aqui?").
+- **Título dos vídeos longos (regra):** curto, com 1 ou 2 palavras em MAIÚSCULO pra dar contraste, **sem emoji** (emoji só no título do Shorts).
+  Formato preferido: "NOME: explicação curta". Exemplo: "GOL: o ERRO que virou o carro do BRASIL". Não repetir a frase da capa.
 - Dar crédito do modelo 3D na descrição quando a licença pedir (CC BY).
 - Commit e push no branch de trabalho; `*.mp4` não vai pro Git.

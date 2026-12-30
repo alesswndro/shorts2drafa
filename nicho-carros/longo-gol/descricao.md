@@ -1,9 +1,9 @@
 # Publicação: O Gol nasceu errado
 
 ## Título do YouTube
-O Gol nasceu errado (e virou o carro do Brasil)
+GOL: o ERRO que virou o carro do BRASIL
 
-Reservas: "O carro mais vendido do Brasil tinha motor de Fusca" · "Como o Gol saiu do motor do Fusca e virou lenda"
+Reservas: "GOL: o carro que nasceu ERRADO" · "GOL: 27 anos no TOPO com um começo ERRADO"
 
 ## Descrição do YouTube
 O Gol foi o carro mais vendido do Brasil por 27 anos seguidos. Só que ele nasceu com um problema debaixo do capô: um motor a ar, herdado do Fusca.
@@ -35,6 +35,6 @@ O carro mais vendido do Brasil nasceu com motor de Fusca. Qual foi o Gol da sua 
 Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer ver no próximo vídeo longo?
 
 ## Conferir antes de publicar
-- Capítulos: conferidos com o versão final de 5 min 49 s. Se algum bloco mudar de duração, refazer.
+- Capítulos: conferidos com a versão final de 5 min 49 s. Se algum bloco mudar de duração, refazer.
 - O Gol 3D é CC BY-NC (não permite uso comercial) e aparece no vídeo e nas capas.
 - Som dos tópicos: "Suspense Movie Transition Sound FREE" (YouTube, ID qP_EjRt099E). Conferir na página do vídeo se o autor pede crédito e se libera o uso.
