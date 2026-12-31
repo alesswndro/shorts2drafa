@@ -46,3 +46,12 @@ Qual foi o Gol da sua família? Escreve o ano e a cor. E qual carro você quer v
 - Capítulos: conferidos com a versão final de 5 min 49 s. Se algum bloco mudar de duração, refazer.
 - O Gol 3D é CC BY-NC (não permite uso comercial) e aparece no vídeo e nas capas.
 - Som dos tópicos: "Suspense Movie Transition Sound FREE" (YouTube, ID qP_EjRt099E). Conferir na página do vídeo se o autor pede crédito e se libera o uso.
+
+## Short do AP (leva pro vídeo completo)
+Arquivo: `remotion/out/longo-gol/short-ap/gol-short-ap.mp4` (composição `GOL-short-ap`). Vídeo relacionado: o longo do Gol.
+
+**Título:** O Gol foi de 42 pra 1.000 CAVALOS 🔥
+
+**Descrição:** O Gol nasceu com 42 cavalos e motor de Fusca. Depois veio o AP, e motor preparado hoje passa dos mil. A história completa tá no canal: GOL: o ERRO que virou o carro do BRASIL. Modelo 3D (Sketchfab, modificado): "Volkswagen Gol", de marcianozx (CC BY-NC 4.0). Foto: RL GNZLZ (CC BY-SA 2.0). #gol #motorap #golquadrado #turbo #shorts
+
+**Comentário fixado:** AP aspirado ou AP turbo? 👇 A história completa do Gol tá no canal.

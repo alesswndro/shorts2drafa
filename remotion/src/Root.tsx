@@ -45,6 +45,7 @@ import {RESPIRO, Topico, TOPICO_DUR, TOPICOS} from './longogol/Topico';
 import {Bloco10, BLOCO10_DUR} from './longogol/Bloco10';
 import {CapaGol, CapaGol2} from './longogol/Capa';
 import {parteDur, ParteTikTok} from './longogol/TikTok';
+import {SHORT_AP_DUR, ShortAP} from './longogol/ShortAP';
 import {TesteMapa} from './longogol/Mapa';
 import {PreviaRaioXAP} from './ap/PreviaRaioX';
 import {AP_DURATION, APVideo} from './ap/Video';
@@ -177,6 +178,7 @@ export const Root: React.FC = () => (
     <Composition id="GOL-bloco9" component={Bloco9} durationInFrames={Math.round(BLOCO9_DUR * 30)} fps={30} width={1920} height={1080} />
     <Composition id="GOL-bloco10" component={Bloco10} durationInFrames={Math.round(BLOCO10_DUR * 30)} fps={30} width={1920} height={1080} />
     {TOPICOS.map((_, i) => <Composition key={i} id={`GOL-topico${i + 1}`} component={Topico} defaultProps={{i}} durationInFrames={Math.round((TOPICO_DUR + RESPIRO[i]) * 30)} fps={30} width={1920} height={1080} />)}
+    <Composition id="GOL-short-ap" component={ShortAP} durationInFrames={SHORT_AP_DUR} fps={30} width={1080} height={1920} />
     {[0, 1, 2, 3, 4].map((i) => <Composition key={i} id={`GOL-tiktok-${i + 1}`} component={ParteTikTok} defaultProps={{i}} durationInFrames={parteDur(i)} fps={30} width={1080} height={1920} />)}
     <Composition id="GOL-capa-16x9" component={CapaGol} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="GOL-capa2-16x9" component={CapaGol2} defaultProps={{l1: 'MOTOR DE', l2: 'FUSCA?', selo: 'Nasceu errado...', cor2: true}} durationInFrames={1} fps={30} width={1920} height={1080} />
