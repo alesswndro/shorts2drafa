@@ -55,3 +55,8 @@ Arquivo: `remotion/out/longo-gol/short-ap/gol-short-ap.mp4` (composição `GOL-s
 **Descrição:** O Gol nasceu com 42 cavalos e motor de Fusca. Depois veio o AP, e motor preparado hoje passa dos mil. A história completa tá no canal: GOL: o ERRO que virou o carro do BRASIL. Modelo 3D (Sketchfab, modificado): "Volkswagen Gol", de marcianozx (CC BY-NC 4.0). Foto: RL GNZLZ (CC BY-SA 2.0). #gol #motorap #golquadrado #turbo #shorts
 
 **Comentário fixado:** AP aspirado ou AP turbo? 👇 A história completa do Gol tá no canal.
+
+## Capas com foto de verdade (02/01/2027)
+Motivo: 878 impressões e nenhum clique com a capa em raio-x. Código em `remotion/src/longogol/CapaFoto.tsx` (`GOL-capa-foto-a` e `-b`).
+- `gol-vermelho-16x9.png`: foto de Vfronza (CC BY-SA 4.0), recortada. Se usar, somar na descrição: "Foto da capa: Vfronza (CC BY-SA 4.0), modificada."
+- `gol-amarelo-16x9.png`: foto de divulgação da Volkswagen, em preto e branco, colorida por nós (o carro da foto é branco). Motor: quadro de um vídeo de terceiro já usado no longo.

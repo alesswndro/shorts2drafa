@@ -48,7 +48,7 @@ export const CapaGol: React.FC = () => {
 };
 
 // ── versão 2: oficina iluminada ao fundo, texto pesado em caixa alta e carro maior
-const pintaOficina = (w: number, h: number, chao: number, vid = false, cor2 = false) => {
+export const pintaOficina = (w: number, h: number, chao: number, vid = false, cor2 = false) => {
   const pinta = (g: CanvasRenderingContext2D) => {
     const gr = (y0: number, y1: number, ...cs: string[]) => {const q = g.createLinearGradient(0, y0, 0, y1); cs.forEach((c, i) => q.addColorStop(i / (cs.length - 1), c)); return q;};
     g.fillStyle = gr(0, chao, ...(cor2 ? ['#12606f', '#1f93a3', '#177585'] : ['#1b3a44', '#2f626c', '#234c56'])); g.fillRect(0, 0, w, chao);
