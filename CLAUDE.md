@@ -56,7 +56,7 @@ O kit do "Redline Garage" (`marca/redline-garage/`) foi descartado; fica só com
   - Texto em 2 linhas, MAIÚSCULO e pesado: a 1ª branca, a 2ª maior e em laranja. De preferência uma pergunta que dá curiosidade.
   - Etiqueta branca pequena embaixo com uma frase que provoca (ex.: "Nasceu errado..."), sem dado técnico. Sem emoji.
   - Carro grande em raio-x mostrando a peça do vídeo, que pode ser aumentada pra ler no celular.
-  - Referência: `nicho-carros/longo-gol/gol-16x9.png`, código `CapaGol2` com `cor2` em `remotion/src/longogol/Capa.tsx`. Conferir sempre em ~310 px de largura.
+  - Referência (versão raio-x): `remotion/out/longo-gol/rascunhos/capa-raiox-16x9.png`, código `CapaGol2` com `cor2` em `remotion/src/longogol/Capa.tsx`. Conferir sempre em ~310 px de largura.
   - Nome dos arquivos simples, sem "v2" nem "cor": `<video>-16x9.png` (longo), `<video>-9x16.png` (Short) e `<video>-3x4.png`. Versões antigas vão pra `rascunhos/`.
 
 ## Som
