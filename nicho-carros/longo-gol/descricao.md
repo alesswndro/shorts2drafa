@@ -56,7 +56,8 @@ Arquivo: `remotion/out/longo-gol/short-ap/gol-short-ap.mp4` (composição `GOL-s
 
 **Comentário fixado:** AP aspirado ou AP turbo? 👇 A história completa do Gol tá no canal.
 
-## Capas com foto de verdade (02/01/2027)
-Motivo: 878 impressões e nenhum clique com a capa em raio-x. Código em `remotion/src/longogol/CapaFoto.tsx` (`GOL-capa-foto-a` e `-b`).
-- `gol-vermelho-16x9.png`: foto de Vfronza (CC BY-SA 4.0), recortada. Se usar, somar na descrição: "Foto da capa: Vfronza (CC BY-SA 4.0), modificada."
-- `gol-amarelo-16x9.png`: foto de divulgação da Volkswagen, em preto e branco, colorida por nós (o carro da foto é branco). Motor: quadro de um vídeo de terceiro já usado no longo.
+## Capas novas (02/01/2027)
+Motivo: 878 impressões e nenhum clique com a capa em raio-x. Código em `remotion/src/longogol/CapaCine.tsx`. Falta o dono escolher.
+- `gol-rua-16x9.jpg` (`GOL-capa-rua`): foto inteira de RL GNZLZ (CC BY-SA 2.0), Gol 1992, com cor tratada e placa apagada. O crédito já está na descrição.
+- `gol-garagem-16x9.jpg` (`GOL-capa-cine`): Gol 3D de marcianozx (CC BY-NC 4.0), capô aberto e motor a ar em código.
+- Recusadas pelo dono: carro recortado no fundo da oficina (`CapaFoto.tsx`, `out/longo-gol/rascunhos/capa-foto-*`).

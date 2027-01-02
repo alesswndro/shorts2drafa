@@ -45,6 +45,7 @@ import {RESPIRO, Topico, TOPICO_DUR, TOPICOS} from './longogol/Topico';
 import {Bloco10, BLOCO10_DUR} from './longogol/Bloco10';
 import {CapaGol, CapaGol2} from './longogol/Capa';
 import {CapaGolFoto} from './longogol/CapaFoto';
+import {CapaGolCine, CapaGolRua} from './longogol/CapaCine';
 import {parteDur, ParteTikTok} from './longogol/TikTok';
 import {SHORT_AP_DUR, ShortAP} from './longogol/ShortAP';
 import {TesteMapa} from './longogol/Mapa';
@@ -186,6 +187,8 @@ export const Root: React.FC = () => (
     <Composition id="GOL-capa2-3x4" component={CapaGol2} defaultProps={{l1: 'MOTOR DE', l2: 'FUSCA?', selo: 'Nasceu errado...', cor2: true}} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="GOL-capa-foto-a" component={CapaGolFoto} defaultProps={{carro: 'vermelho' as const, l1: 'ELE NASCEU', l2: 'ERRADO', selo: 'E mesmo assim...'}} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="GOL-capa-foto-b" component={CapaGolFoto} defaultProps={{carro: 'primeiro' as const, l1: 'ELE NASCEU', l2: 'ERRADO', motor: 'Motor de Fusca'}} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="GOL-capa-cine" component={CapaGolCine} defaultProps={{l1: 'NASCEU', l2: 'ERRADO'}} durationInFrames={1} fps={30} width={1920} height={1080} />
+    <Composition id="GOL-capa-rua" component={CapaGolRua} defaultProps={{}} durationInFrames={1} fps={30} width={1920} height={1080} />
     <Composition id="GOL-capa-3x4" component={CapaGol} durationInFrames={1} fps={30} width={1080} height={1440} />
     <Composition id="GOL-fotos" component={TesteFotos} durationInFrames={300} fps={30} width={1920} height={1080} />
     <Composition id="GOL-foto-raiox" component={FotoCarro} defaultProps={{i: 2, raiox: true, w: 1920, h: 1080}} durationInFrames={1} fps={30} width={1920} height={1080} />
